@@ -28,7 +28,7 @@ with sync_playwright() as p:
     page.evaluate("document.body.classList.add('presenting'); document.getElementById('bar').style.display='none'; fit()")
     count = page.evaluate("document.querySelectorAll('.slide').length")
     for k in range(count):
-        page.evaluate(f'show({k})')
+        page.evaluate(f'show({k}, true)')
         page.wait_for_timeout(1500)
         png = page.screenshot(clip={'x': 0, 'y': 0, 'width': 1920, 'height': 1080})
         pages.append(Image.open(io.BytesIO(png)).convert('RGB'))

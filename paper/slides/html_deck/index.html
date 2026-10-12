@@ -21,6 +21,8 @@ body.presenting #bar:has(button:hover),body.presenting #bar:focus-within{opacity
 #stage{width:1920px;height:1080px;transform-origin:center center;box-shadow:0 1px 2px rgba(30,30,30,.06),0 8px 40px rgba(30,30,30,.08);background:var(--paper)}
 .slide{position:absolute;inset:0;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden}
 .slide:not(.on){display:none!important}
+.slide .build{opacity:0;transition:opacity .4s}
+.slide .build.shown{opacity:1}
 .slide p,.slide h1,.slide h2,.slide h3,.slide ul,.slide ol{margin:0}
 .slide ul{padding-left:1.1em} .slide li{margin:0 0 .25em}
 .slide hr{margin:0;border:0;height:0}
@@ -98,7 +100,7 @@ body.presenting #bar:has(button:hover),body.presenting #bar:focus-within{opacity
 <section class="slide" id="conclusion" style="background:#FBFAF7;color:#1E1E1E;font-family:'LM Roman 12', 'Times New Roman', serif;padding:128px 160px 160px;display:flex;flex-direction:column;gap:56px">
 <h2 style="font-family:'LM Roman 17', 'Times New Roman', serif;font-size:60px;font-weight:400;line-height:1.15;color:#1E1E1E">Conclusion</h2>
 <div style="display:flex;gap:80px"><div style="flex:1;display:flex;flex-direction:column;gap:18px"><p style="font-family:'LM Roman Caps', 'Times New Roman', serif;font-size:28px;letter-spacing:2px;color:#6E6A64;">What we showed</p><ul style="font-size:28px;line-height:1.35;color:#1E1E1E;display:flex;flex-direction:column;gap:16px"><li>To our knowledge, the first proof that the whole training trajectory of a canonical deep nonlinear feature-learning network compresses, from <i>n</i><span class="sup">2</span> to polylog(<i>n</i>) per layer</li><li>A definition of compression against seed variability: a lens in its own right</li><li>Two axes: time (Legendre) and the neuron population (Taylor, Harmonic)</li><li>Next: understanding. The compressed systems can still be opaque</li></ul></div><div style="flex:1;display:flex;flex-direction:column;gap:18px"><p style="font-family:'LM Roman Caps', 'Times New Roman', serif;font-size:28px;letter-spacing:2px;color:#6E6A64;">Limitations</p><ul style="font-size:28px;line-height:1.35;color:#1E1E1E;display:flex;flex-direction:column;gap:16px"><li>Small labels: an absolute constant, independent of width</li><li>Analytic activations: no ReLU, SELU or other kinks</li><li>Large width at fixed data</li><li>Initialisation-only in theory but not efficient; the efficient route rolls out the dense dynamics</li><li><i>In practice: unit labels work, and Legendre also tracks ReLU networks</i></li></ul></div></div>
-<p style="position:absolute;left:160px;bottom:118px;width:1600px;text-align:center;font-family:'LM Roman 12', 'Times New Roman', serif;font-style:italic;font-size:32px;line-height:1.35;color:#1E1E1E">To understand how networks learn, we may need to do what Carnot did: look for the law outside the engine.</p>
+<div class="build" style="position:absolute;left:160px;top:808px;width:1600px;display:flex;flex-direction:column;align-items:center;gap:28px"><hr style="width:120px;border-top:1px solid #1E1E1E"><p style="font-family:'LM Roman 12', 'Times New Roman', serif;font-style:italic;font-size:34px;line-height:1.35;text-align:center;color:#1E1E1E">To understand how networks learn, we may need to do what Carnot did: look for the law outside the engine.</p></div>
 <p style="position:absolute;right:160px;bottom:64px;width:200px;text-align:right;font-size:24px;color:#6E6A64">10</p>
 </section>
 <section class="slide" id="thanks" style="background:#FBFAF7;color:#1E1E1E;font-family:'LM Roman 12', 'Times New Roman', serif;padding:128px 160px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:28px">
@@ -207,10 +209,10 @@ const slides=[...document.querySelectorAll('.slide')],NOTES=["A short pre-read f
 const stage=document.getElementById('stage'),count=document.getElementById('count'),notes=document.getElementById('notes'),nb=document.getElementById('nb');
 let i=0;
 function fit(){const pr=document.body.classList.contains('presenting'),s=Math.min(innerWidth/1920,(innerHeight-(pr?0:48))/1080);stage.style.transform='translate(-50%,-50%) scale('+s+')';}
-function show(k){i=Math.max(0,Math.min(slides.length-1,k));slides.forEach((s,j)=>s.classList.toggle('on',j===i));count.textContent=(i+1)+' / '+slides.length;notes.innerHTML=NOTES[i]||'—';try{history.replaceState(null,'','#'+slides[i].id)}catch(e){}}
-document.getElementById('prev').onclick=()=>show(i-1);document.getElementById('next').onclick=()=>show(i+1);
+function show(k,built){i=Math.max(0,Math.min(slides.length-1,k));slides[i].querySelectorAll('.build').forEach(b=>b.classList.toggle('shown',!!built));slides.forEach((s,j)=>s.classList.toggle('on',j===i));count.textContent=(i+1)+' / '+slides.length;notes.innerHTML=NOTES[i]||'—';try{history.replaceState(null,'','#'+slides[i].id)}catch(e){}}
+function forward(){const b=slides[i].querySelector('.build:not(.shown)');if(b)b.classList.add('shown');else show(i+1)}function back(){show(i-1,true)}document.getElementById('prev').onclick=back;document.getElementById('next').onclick=forward;
 nb.onclick=()=>{notes.hidden=!notes.hidden;nb.setAttribute('aria-pressed',String(!notes.hidden));};
-addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();show(i+1)}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();show(i-1)}else if(e.key==='n'){nb.click()}else if(e.key==='f'){toggleFs()}else if(e.key==='Home')show(0);else if(e.key==='End')show(slides.length-1)});
+addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();forward()}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();back()}else if(e.key==='n'){nb.click()}else if(e.key==='f'){toggleFs()}else if(e.key==='Home')show(0);else if(e.key==='End')show(slides.length-1)});
 const fsb=document.getElementById('fs');
 function toggleFs(){try{if(document.fullscreenElement)document.exitFullscreen();else{const r=document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();if(r&&r.catch)r.catch(()=>{fsb.textContent='Use browser full screen'})}}catch(e){fsb.textContent='Use browser full screen'}}
 fsb.onclick=toggleFs;
