@@ -1,0 +1,401 @@
+#### Two source adapters with the original retained dimensions {#sec-initonly-adapters}
+
+Use the canonical source tolerance $\eta$ in
+@eq-compression-selected-tolerance and the tightened value
+
+$$
+\eta_0=\frac{\eta}{10^8(1+\beta^{3L}+\beta^{4L})^3}.
+$$ {#eq-initonly-source-tolerance}
+
+All positive numerical certificates may be replaced by conservative rational
+enclosures. An integer order specified by a real lower bound is implemented
+by computing a rational upper enclosure of width less than one and then
+taking its rational ceiling. This adds less than two to the requirement
+and avoids deciding equality between arbitrary computable real numbers.
+
+::: {#lem-initonly-adapters}
+#### Finite-precision source reconstruction
+
+The source routine of @lem-initonly-source supplies both selected source
+families to the tolerances of @lem-initonly-assembly. Taylor uses the
+declared-panel event already in @lem-compression-polynomial-source.
+Harmonic uses the intersection with its original whole-sphere event and
+the additional finite-list gate @eq-initonly-harmonic-width below.
+The source-dimension bounds preserve the parameter powers in
+@eq-compression-panel-size and @eq-compression-harmonic-size.
+:::
+
+::: {.proof}
+
+**Taylor.** In this paragraph put $M=m+p$ and $\lambda=\gamma/m$.
+Use exactly the capped disks and panels of
+@eq-compression-setup-capped-panels, and the real Chebyshev nodes of
+@eq-compression-setup-taylor-nodes with tolerance $\eta_0$. Thus
+
+$$
+\begin{split}
+J&\le1+\beta^{400L}\left[
+ (Y/\lambda)^2\sqrt{\log(en)}+
+ \lambda^{-1}\log(e+\log(en))\right],\\
+K&\ge\max\{8,2\log_2(64\beta^{6L}\sqrt n/\eta_0)\},
+\qquad N_s=J(K+1).
+\end{split}
+$$ {#eq-initonly-taylor-orders}
+
+The rounded upper choice of $K$ changes only its numerical count constant.
+Use forward vectors at all $M$ inputs and backward vectors at the $m$
+training inputs. Ask the source routine for Euclidean error at most
+$\eta_0/[8192(K+1)]$ per vector and round on a dyadic mesh whose total
+Euclidean error is no larger. The combined error is at most
+$\eta_0/[4096(K+1)]$. Form initialized images with the common
+rational contracted map used in @lem-initonly-assembly and its displayed
+entry-accuracy allowance. All these requests are polynomially small:
+the source norms and reconstruction masses grow polynomially in $n$.
+No later dense weight is used.
+
+The interpolation operator has norm at most $2K+1$ by the discrete cosine
+calculation in [Taylor from real source nodes](#sec-compression-setup-taylor). Its exact analytic tail is
+at most $\eta_0/16$, separately for a source and its original initialized
+image. Thus the reconstruction mass is $\mathcal A=2K+1$ and the
+combined nodal error is below
+$\eta_0/[256(1+\mathcal A)]$. The initialized-image errors satisfy
+$\|\widetilde W_0\widetilde g-W_0g\|_2
+\le8\|\widetilde g-g\|_2+2\epsilon_W\|g\|_2$;
+@lem-initonly-assembly pays both terms using this same mass. These
+are its exact input hypotheses, without requiring independent image
+approximation or treating rounded maps as the original maps.
+
+Add the constant, the at most $2m$ approximate initialized training
+feature/image vectors, and the initial first-preactivation vectors on the
+$M$ declared inputs, all at the same assembly tolerance. The bound is
+
+$$
+R=2m+M+1+2(M+m)N_s.
+$$ {#eq-initonly-taylor-rank}
+
+These vectors replace an input-span basis; no decision about the rank of
+unrounded data is needed. The panel-table realization and its energy
+identity are proved in @lem-initonly-assembly. At fixed parameters,
+$N_s,R=O([\log(en)]^{3/2})$. Squaring the displayed $J$ bound before
+suppressing constants gives the two terms
+$(Ym/\gamma)^4[\log(en)]^3$ and
+$(m/\gamma)^2[\log(en)]^2[\log(e+\log(en))]^2$ multiplied by
+$C(m+p)^2$; stored inputs add $C(m+p)d$. This is
+@eq-compression-panel-size, not a label-cap simplification.
+
+**Harmonic mode enumeration.** Now all quantities in this paragraph and
+the remaining proof are local to Harmonic. Put $\lambda=\gamma/m$,
+$T=32\log(en)/\lambda$, and take the whole-sphere source radii of
+@prp-compression-harmonic:
+
+$$
+r_t=\frac{\lambda}{\beta^{30L}Y^2\sqrt{(d+3)\log(en)}},\quad
+r_q=\frac1{\beta^{3L}\sqrt{(d+3)\log(en)}}.
+$$
+
+Choose rational inward radii and an upper source envelope
+
+$$
+\frac{r_t}{8T}\le a_T\le\frac{r_t}{4T},\qquad
+\frac{r_q}2\le r\le r_q,\qquad
+\beta^{6L}\sqrt n\le M_n\le2\beta^{6L}\sqrt n.
+$$
+
+For $d\ge2$ set
+
+$$
+\begin{gathered}
+b_d=2d-2,\quad D_d=2^{d+1}d^{d-2},\\
+P_T=\frac{18D_db_d!2^{b_d+1}}{a_Tr^{b_d+1}},\\
+\begin{aligned}
+2\log(16M_nP_T/\eta_0)&\le H_*\\
+ &\le2\log(16M_nP_T/\eta_0)+1,
+\end{aligned}\\
+\Lambda=\{(k,j,b):a_Tk+rj\le H_*,\ 1\le b\le h_j\},\\
+h_j={j+d-1\choose d-1}-{j+d-3\choose d-1}.
+\end{gathered}
+$$ {#eq-initonly-harmonic-modes}
+
+Take $H_*$ rational. Mode membership is then an exact rational decision.
+Let $N=|\Lambda|$, $p_t=\lfloor H_*/a_T\rfloor$,
+$J_x=\lfloor H_*/r\rfloor$, $H_{\rm sph}=\sum_{j\le J_x}h_j$, and
+$C_Y=2+\lceil\sqrt{\max_{j\le J_x}h_j}\rceil$. The last ceiling is an
+integer-square-root calculation. The proof of
+@lem-compression-harmonic-approximation applies at these smaller radii,
+separately to each base source and original initialized image. It gives
+coordinate tail $\eta_0/16$ and
+
+$$
+N\le\frac{2[H_*+a_T+(d-1)r]^d}{d!a_Tr^{d-1}}.
+$$ {#eq-initonly-harmonic-count}
+
+The exact basis has $|Y_{jb}(v)|\le\sqrt{h_j}<C_Y$, by the addition
+identity already proved there. The polynomial reconstruction mass is
+at most $NC_Y$ uniformly on the real interval and sphere.
+
+**One actual quadrature grid.** Use the positive angular and time rules
+of [Harmonic from positive coefficient quadrature](#sec-compression-setup-harmonic). Their weights, nodes, Jacobian and
+joint complex-domain justification are unchanged. In their formula take
+the inward radii above, and put
+
+$$
+\begin{gathered}
+A=\max(1,A_d),\quad B=1+\sqrt n M_n,\quad
+\epsilon=\frac{\eta_0}{1024NC_Y},\quad
+\epsilon_q=\frac{\epsilon}{2\sqrt n},\\
+a_t=a_T/2,\quad h=r/[2(d-1)],\quad
+\sigma=\operatorname{arsinh}(2h/\pi),\\
+B_{\rm int}=2M_n C_Y A
+ e^{a_tp_t+J_x(d-1)h}(\cosh h)^{(d-2)(d-1)/2}.
+\end{gathered}
+$$
+
+Here $A_d=\prod_{b=1}^{d-2}\pi/I_b$, $I_0=\pi,I_1=2$ and
+$I_b=(b-1)I_{b-2}/b$, as in the established quadrature proof. Choose
+orders by rational upper enclosures of
+
+$$
+\begin{aligned}
+N_t&\ge a_t^{-1}\log(1+4dB_{\rm int}/\epsilon_q),\\
+N_\varphi&\ge h^{-1}\log(1+4dB_{\rm int}/\epsilon_q),\\
+N_\theta&\ge\sigma^{-1}
+ \log\frac{8dB_{\rm int}}{\epsilon_q(1-e^{-\sigma})}\quad(d\ge3),\\
+N_x&=N_\varphi N_\theta^{d-2}\quad(d\ge3),\qquad
+N_x=N_\varphi\quad(d=2).
+\end{aligned}
+$$ {#eq-initonly-quadrature-orders}
+
+These specify the actual deterministic node list before Gaussian
+initialization. The Fourier-tail and positive Fejer-rule proof already
+given yields scalar coefficient error at most $\epsilon_q/2$.
+Consequently its Euclidean vector error is at most
+$\sqrt n\epsilon_q/2=\epsilon/4$. The factor $\sqrt n$ is paid
+in temporary quadrature accuracy, not in the retained mode count.
+
+**Growing-panel probability and origin computation.** Apply
+@lem-compression-polynomial-source at each width to the training list and
+these actual $N_x$ spatial inputs. For final failure allowance $\delta$,
+take $\rho=\min(\delta/2,1/8)$ and impose
+
+$$
+n\ge N_{\rm src}(m+N_x,\rho),
+$$ {#eq-initonly-harmonic-width}
+
+where @eq-compression-polynomial-source-width defines the right side
+explicitly. Request the original whole-sphere event at failure
+$\delta-\rho$. Their intersection has failure at most $\delta$;
+no independence is used. The source theorem is quantitative in its
+declared list size, so this is a finite-width application, not an exchange
+of a fixed-list limit and a growing-list limit.
+
+The gate is eventually satisfiable. The explicit mode/order formulas give
+
+$$
+\begin{gathered}
+N=O([\log(en)]^{3d/2+1}),\quad
+N_t=O([\log(en)]^{5/2}),\\
+N_x=O([\log(en)]^{3(d-1)/2}).
+\end{gathered}
+$$ {#eq-initonly-grid-growth}
+
+For verification, the cutoff is $O(\log(en))$,
+$a_T^{-1}=O([\log(en)]^{3/2})$, $r^{-1}=O(\sqrt{\log(en)})$,
+and the logarithms in @eq-initonly-quadrature-orders are
+$O(\log(en))$ because $a_tp_t+J_x(d-1)h\le H_*$.
+Also $\sigma\ge h/\pi$ and $1-e^{-\sigma}\ge\sigma/2$ at the
+existing scalar gates. Thus all constants in these estimates depend only
+on separately fixed parameters. Substitution into the displayed source
+gate bounds it by $B_0[\log(en)]^{320000s}$ for finite explicit
+$B_0$ and $s=3(d-1)/2$. This is less than $n$ eventually. More
+quantitatively, if $N_x\le C_x[\log(en)]^s$, put
+
+$$
+B_0=\left[
+\frac{\beta^{4000L}(1+\lambda^{-1})^8
+(m+d+u_\rho+1+C_x)^8}{\rho}\right]^{40000}.
+$$
+
+Then $n\ge\max\{4,4B_0^2,\exp(4(320000s)^2)\}$ suffices
+besides the scalar gates. Indeed $\log(1+x)\le\sqrt x$ for $x\ge0$
+(differentiate their difference), so each of the two factors is at most
+$\sqrt n$ with a factor-two margin for the integer enclosure. The
+unsimplified gate @eq-initonly-harmonic-width, not an unknown $C_x$, is
+the algorithm's certificate.
+
+At the declared nodes both forward and passive backward sources are
+computed by @lem-initonly-source. Passive labels are absent from the field.
+The passive backward coordinate bound need not equal the training bound:
+operator caps and readout RMS give
+$\|\delta^{(j)}\|_2/\sqrt n\le
+\beta(1+16Y\beta^{3L}/\lambda)(11\beta)^{L-j}$.
+Using its $\sqrt n$ coordinate conversion in the source subtraction costs
+only a polynomial-in-$n$ accuracy factor; it does not change the training
+field's Lipschitz bound. The detailed tube verification is in
+@lem-initonly-source. Thus the whole clock is certified on this finite list.
+It is not asserted to be a whole-sphere clock.
+
+**Rounding quadrature and basis arithmetic.** Ask the source routine for
+Euclidean node error at most $\delta_s=\epsilon/(32AC_Y)$, or any
+smaller allowance required by assembly. Prepare nonnegative dyadic spatial
+weights, basis values and time cosines with
+
+$$
+\begin{aligned}
+\sum_s|\widehat\omega_s-\omega_s|&\le\delta_w=\epsilon/(32BC_Y),\\
+|\widehat Y_{jb}(v_s)-Y_{jb}(v_s)|&\le\delta_Y=\epsilon/(32AB),\\
+|\widehat\chi_{ka}-\cos(2\pi ka/N_t)|&\le
+ \delta_\chi=\epsilon/(32ABC_Y).
+\end{aligned}
+$$ {#eq-initonly-quadrature-rounding}
+
+The exact spatial mass is at most $A$, not necessarily one after the
+Jacobian. Compute each weight to error at most $\delta_w/(2N_x)$,
+round on that mesh and clip at zero. Clipping cannot increase error from
+a positive weight, and the new mass is at most $2A$. Time weights
+$1/N_t$ are exact rational numbers. Replacing weights, basis values,
+cosines and samples in that order costs at most
+
+$$
+2BC_Y\delta_w+4AB\delta_Y+4ABC_Y\delta_\chi
+ +8AC_Y\delta_s\le9\epsilon/16.
+$$
+
+Together with quadrature error this is less than $\epsilon$. Round the
+coefficient vector on a dyadic coordinate mesh no larger than
+$\epsilon/\sqrt n$. Then
+
+$$
+\|\widetilde c_{kjb}-c_{kjb}\|_2\le2\epsilon,
+\qquad \|\widetilde c_{kjb}\|_2\le4BC_Y.
+$$ {#eq-initonly-coefficient-error}
+
+This is below the per-generator allowance
+$\eta_0/[256(1+\mathcal A)]$ of @lem-initonly-assembly, where the
+computable reconstruction bound is
+$\mathcal A=N\max_j\lceil\sqrt{h_j}\rceil<NC_Y$.
+
+The harmonic basis arithmetic is explicit in
+[Scalar geometry, global coefficients, and selection](#sec-compression-setup-geometry-cost). Here is a finite-bit bound for that
+existing recurrence, not an exact basis oracle. For degrees $l+s\le J_x$
+and intermediate dimension $d'$, its squared angular norm is a product of
+$O(J_x+1)$ positive rational factors of size $O((J_x+d)^2)$. The displayed
+norm ratios give, with $U=J_x+d+2$,
+
+$$
+3^{-J_x}\le N_{l,s}\le(4U^2)^{J_x},\qquad
+\sum|[z^k]C_s^\mu(z)|\le(8U)^s.
+$$
+
+The second inequality follows by induction from the two recurrence
+multipliers bounded by $4U$ and $3U$. Hence
+$\mathfrak B=(64U)^{4d(J_x+1)}$ bounds all intermediate real
+basis values and their unit perturbations. Positive rational norms are
+computed exactly, then inverse square roots by bisection; no division by
+a small sine is used. Bounds for arithmetic count and depth are
+
+$$
+\begin{split}
+S_g&=64d\left[\begin{aligned}
+ &1+(J_x+1)^2+H_{\rm sph}\\
+ &+N_\theta^2+N_t(p_t+1)+N_x(H_{\rm sph}+d)
+ \end{aligned}\right],\\
+D_g&=64\left[\begin{aligned}
+ &d(J_x+1)+d^2\\
+ &+\lceil\log_2(N_\theta+2)\rceil+1
+ \end{aligned}\right].
+\end{split}
+$$
+
+Absent polar quantities are replaced by one. Reduce trigonometric angles
+modulo their integer period rather than using long time-frequency
+recurrences. If $\delta_g$ is below every required scalar error, sufficient
+fractional bits are
+
+$$
+\left\lceil\log_2\frac{8(S_g+1)}{\delta_g}\right\rceil
+ +(D_g+2)\left\lceil\log_2(1+4\mathfrak B)\right\rceil,
+$$ {#eq-initonly-geometry-bits}
+
+plus $O(1)+\lceil\log_2\mathfrak B\rceil$ integer bits. To check it,
+each local error has at most $S_g+1$ ancestors, at most $D_g+1$
+successive operations, and amplification at most
+$(1+4\mathfrak B)^{D_g+1}$. Induction keeps every intermediate
+perturbation below one and the output error below $\delta_g/8$.
+Elementary bounded-argument sine/cosine series, Machin's arctangent formula
+for $\pi$, square-root bisection and range-reduced logarithm/exponential
+series compute the scalar operations with polynomial bit work.
+Evaluate $1-e^{-\sigma}$ by factoring out $\sigma$ in its convergent
+series, not by subtracting inaccurate near-unit values.
+
+Designed input nodes are exact computable angular expressions on the
+sphere. Coordinate rounding is included in the source routine's input
+budget. Alternatively, Cauchy bounds $2B/a_t$ and $2B/h$ show that
+each angular displacement at most
+$\delta_s/[16B(a_t^{-1}+(d-1)h^{-1})]$ changes a source by less
+than $\delta_s/8$. Real displaced angles still give sphere inputs.
+An uncontrolled off-sphere rounding is not used. Since
+$J_x=O([\log(en)]^{3/2})$ and logarithms of all requested
+accuracies are $O(\log(en))$, @eq-initonly-geometry-bits is
+$O([\log(en)]^3\log(e+\log(en)))$ for $d\ge2$.
+
+**Images, uniformity and dimension.** Use the same contracted initialized
+map $\widetilde W_0$ for all corresponding rational image generators.
+Choose its Euclidean operator accuracy below both the assembly allowance
+and $\epsilon_W=\epsilon/(8BC_Y)$. Since
+$\|\widetilde W_0\|\le8$ and
+$\|\widetilde W_0-W_0\|\le2\epsilon_W$, exact rational products give
+
+$$
+\|\widetilde W_0\widetilde c-W_0c\|_2
+ \le8\|\widetilde c-c\|_2+2\epsilon_W\|c\|_2
+ \le17\epsilon.
+$$
+
+The exact image coefficient is $W_0c$ because its constant map commutes
+with the integral. Both sources and images have independent analytic tails
+at most $\eta_0/16$, while coefficient errors sum with mass at most
+$NC_Y$. Thus their uniform coordinate approximation errors are below
+$\eta_0/8$. Exact pairing holds for the intermediate rational map;
+its defect relative to the original map is explicitly paid in assembly.
+The approximate numerical basis is discarded. The exact basis used in
+this error proof is not a hidden runtime oracle.
+
+Include the constant, approximate initialized training additions, and
+all $d$ first-map columns. Then $R=2m+d+1+4N$.
+The exact original radii satisfy
+
+$$
+\begin{gathered}
+\left(\frac{r_t}{4T}\right)^{-1}
+=128\beta^{30L}(Y/\lambda)^2\sqrt{d+3}[\log(en)]^{3/2},\\
+r_q^{-1}=\beta^{3L}\sqrt{(d+3)\log(en)}.
+\end{gathered}
+$$
+
+Inward rational radii change each inverse by at most two. Eventually
+$H_*+a_T+(d-1)r\le C\log(en)$; all other fixed-parameter dependence
+inside that cutoff is additive. Hence
+
+$$
+N\le C^d\beta^{CLd}\frac{(d+3)^{d/2}}{d!}
+ (Y/\lambda)^2[\log(en)]^{3d/2+1}.
+$$
+
+Squaring the rank, retaining its label factor, and using
+$(d+3)^d/(d!)^2\le(8e^2)^d/d^{d+1}$ gives exactly the order in
+@eq-compression-harmonic-size. The full first matrix is handled in
+@lem-initonly-assembly, not replaced by a finite-node table.
+
+**The two-point sphere.** For $d=1$ use its two inputs directly, so
+$N_x=2$. Choose rational
+$H_1\ge\log(128M_n/(a_T\eta_0))$ with additive slack at most one,
+$N_1=1+\lfloor H_1/a_T\rfloor$, $N=2N_1$, and $p_t=N_1-1$.
+There is only time quadrature: set $A=1,C_Y=3$, use
+$B_{\rm int}=2M_nC_Ye^{a_tp_t}$ and the time rule above with
+$d=1$, and the same sample/rounding allowances. The geometric tail is
+at most $6M_ne^{-H_1}/a_T\le3\eta_0/64<\eta_0/16$, and the
+total error is below $\eta_0/8$. There is no
+spatial basis computation. The finite event is for $m+2$ inputs,
+$N_1,N_t=O([\log(en)]^{5/2})$, and the retained count has exponent
+five, as asserted by the original formula.
+:::

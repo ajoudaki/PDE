@@ -1,0 +1,593 @@
+#### A clock based at initialization {#sec-initonly-clock}
+
+The following construction supplies the finite source values needed by both
+selected models. All constants introduced here are local to this construction.
+Constants in $O(\cdot)$ and $o(1)$ may depend on the separately fixed problem
+parameters and confidence, as in @prp-initonly-compiler.
+Write $\lambda=\gamma/m$, $S=16Y/\lambda$, and
+$T=32\log(en)/\lambda$. Condition on the event of
+@lem-compression-polynomial-source for a deterministic list of $M$ unit
+inputs containing the training inputs, at its stated sufficient width and
+failure allowance $\rho_{\rm fail}$. A list depending on $n$ must satisfy
+that finite width condition with its actual size $M$ at each width.
+The fixed-parameter estimates below permit
+$\log M=O(\log\log(en))$; this does not assert a uniform event
+over infinitely many widths. Use the capped radius $r=r_{\rm cap}$ and
+function $h$ of @eq-compression-setup-capped-panels. The complete domain
+proved in @lem-compression-src-panel-working, with the quantitative cap
+verified in the proof of @lem-compression-polynomial-source, is
+
+$$
+\mathcal D=\{x+iy:-h(0)\le x\le T+h(T)+r,
+                  \ |y|\le h(\max(x,0))\}.
+$$ {#eq-initonly-domain}
+
+The source bounds hold throughout this domain, including its negative-real
+corner. In particular, this use is of the proved domain, not an inference
+from the existence of a real panel cover. The source constants satisfy
+$\lambda\le\mathcal K$, $2\mathcal Kr\le1$, and
+$r^{-1}=O(\sqrt{\log(en)})$, by
+@eq-compression-src-k and @eq-compression-setup-capped-panels.
+
+::: {#lem-initonly-clock}
+##### An explicit origin clock
+
+Define
+
+$$
+\begin{gathered}
+\nu=\lambda/4,\quad v=\frac{\nu r}{1+2\mathcal Kr},\\
+a_c=r/16,\quad \alpha_c=v/16,\\
+A(s)=\alpha_c^{-1}\log(1+s/a_c),\\
+k(s)=\tanh(A(s)/2),\quad \kappa=k(T+a_c),\\
+\psi(\xi)=a_c\left[
+ \left(\frac{1+\kappa\xi}{1-\kappa\xi}\right)^{\alpha_c}-1\right],
+\\
+\xi(t)=k(t)/\kappa,\quad \delta_c=1-\xi(T).
+\end{gathered}
+$$ {#eq-initonly-clock}
+
+The principal power defines an injective holomorphic clock on
+$|\xi|<\kappa^{-1}$. It obeys $\psi(0)=0$, $\psi(\xi(t))=t$ for
+$0\le t\le T$, and maps a neighborhood of the closed unit disk into
+$\operatorname{int}\mathcal D$. Its nonconstant Taylor coefficients are
+nonnegative, and every radial image of a segment in the closed unit disk
+has physical length at most $T+a_c$.
+Moreover
+
+$$
+\begin{aligned}
+\log\frac1{\delta_c}&\le
+\frac{128}{\lambda r}\log(1+16T/r)\\
+&\quad +\log(1+\nu(T+2a_c))\\
+&=O(\sqrt{\log(en)}\log(e+\log(en))).
+\end{aligned}
+$$ {#eq-initonly-clock-gap}
+:::
+
+::: {.proof}
+Differentiation of $h$ gives
+$r/2\le h(0)\le r$, $h'(0)=v$,
+$0<h'\le\nu/(2\mathcal K)\le1/8$, and $h''>0$.
+Thus $h(x)\ge h(0)+vx$ for $x\ge0$ and
+$a_c/\alpha_c=(1+2\mathcal Kr)/\nu$.
+For $|\kappa\xi|<1$ the Möbius fraction in
+@eq-initonly-clock has real part
+$(1-|\kappa\xi|^2)/|1-\kappa\xi|^2>0$.
+Its logarithm has imaginary part in $(-\pi/2,\pi/2)$;
+$0<\alpha_c\le1/128$ proves injectivity after exponentiation and
+justifies the branch. Direct differentiation gives
+
+$$
+\psi'(\xi)=\frac{2\alpha_c\kappa(\psi(\xi)+a_c)}
+                         {1-\kappa^2\xi^2}\ne0.
+$$ {#eq-initonly-clock-derivative}
+
+Put $R=k(T+2a_c)/k(T+a_c)>1$. For $|\xi|\le R$ and
+$x+iy=\psi(\xi)$, the argument and modulus of the same fraction give
+$x>-a_c$, $x\le T+2a_c$, and
+
+$$
+|y|\le\tan(\pi\alpha_c/2)(x+a_c)
+ \le\frac v4(x+a_c)
+ \le\frac14h(\max(x,0)).
+$$ {#eq-initonly-clock-containment}
+
+Here $\tan(\pi\alpha_c/2)\le4\alpha_c$ follows from convexity of
+$\tan$ on $[0,\pi/4]$, and $va_c\le h(0)$ follows from the
+displayed bounds. Both real edges are strictly inside
+@eq-initonly-domain. In fact its distance from the image is at least
+$r/8$: a perturbation of that size leaves the real part between
+$-3r/16$ and $T+r/4$, and the vertical slack is at least
+$3h(0)/4-(1+1/8)r/8\ge3r/8-9r/64>0$.
+
+Write $\psi(\xi)+a_c=\sum_{j\ge0}u_j\xi^j$. Equation
+@eq-initonly-clock-derivative gives
+
+$$
+\begin{aligned}
+u_0&=a_c,\quad u_1=2\alpha_c\kappa a_c,\\
+u_{j+1}&=\frac{2\alpha_c\kappa}{j+1}u_j\\
+       &+\frac{\kappa^2(j-1)}{j+1}u_{j-1}\quad(j\ge1).
+\end{aligned}
+$$ {#eq-initonly-clock-recurrence}
+
+The coefficients are nonnegative. Absolute convergence on $|\xi|\le R$
+therefore bounds the length of $s\mapsto\psi(s\xi)$, $0\le s\le1$,
+by $\int_0^1|\xi|\psi'(s|\xi|)\,ds=\psi(|\xi|)$, which is at
+most $T+a_c$ on the unit disk and $T+2a_c$ on the radius-$R$ disk.
+
+For the inverse gap let $A_0=A(T)$, $A_1=A(T+a_c)$ and
+$\Delta_A=A_1-A_0$. The hyperbolic-tangent identity yields
+
+$$
+\delta_c=
+\frac{2e^{-A_0}(1-e^{-\Delta_A})}
+ {(1+e^{-A_0})(1-e^{-A_1})}
+\ge e^{-A_0}\frac{\Delta_A}{1+\Delta_A},\qquad
+\Delta_A\ge\frac{a_c}{\alpha_c(T+2a_c)}.
+$$ {#eq-initonly-positive-gap}
+
+The inequalities use $e^x\ge1+x$ and
+$\log(1+x)\ge x/(1+x)$. Taking logarithms, using
+$\alpha_c^{-1}\le128/(\lambda r)$ and $\alpha_c/a_c\le\nu$,
+proves @eq-initonly-clock-gap. The same argument with $T$ replaced by
+$T+a_c$ bounds $\log(1/(R-1))$ by
+$A(T+a_c)+\log(1+\alpha_c(T+3a_c)/a_c)$.
+:::
+
+#### A uniform complex tube, including passive backward sources {#sec-initonly-tube}
+
+Use precisely the mobility coordinates and complex field in
+@eq-compression-setup-field:
+
+$$
+\begin{aligned}
+\theta&=(W^{(1)}/\sqrt n,W^{(2)},\ldots,W^{(L)},W^{(L+1)}/\sqrt n),\\
+\|\theta\|^2&=\|W^{(1)}\|_F^2/n+
+ \sum_{j=2}^L\|W^{(j)}\|_F^2+\|W^{(L+1)}\|_2^2/n.
+\end{aligned}
+$$ {#eq-initonly-parameter-norm}
+
+Thus $\dot\theta=F(\theta)=-(2/m)\sum_a r_a\nabla_\theta f_n(x_a)$
+with $r_a=f_n(x_a)-y_a$. Complex differentiation uses algebraic
+transposes; all norms are ordinary complex Euclidean or Frobenius norms.
+
+::: {#lem-initonly-tube}
+##### Uniform tube and passive-source bounds
+
+The constants $H_j,B_j,P_j,\kappa_j(M),D_j(M),G,J_{\rm loc}(M)$ of
+@eq-compression-setup-complex-constants, with $s=t_2=\beta$ and
+$b=\beta-1$, and the radius $b_n$ and Lipschitz bound $L_n$ of
+@eq-compression-setup-restart-radius apply around every
+$\theta(t)$, $t\in\mathcal D$, using
+$M_c=2S\beta^{21L}\sqrt{\log(en)}$.
+Their orders are $b_n^{-1}=O(\sqrt{n\log(en)})$ and
+$L_n=O(\sqrt{\log(en)})$.
+
+For any requested forward or backward base source $G_0(\theta)$ on
+the declared list, valid common bounds on these balls are
+
+$$
+\begin{gathered}
+K_j=R_{\rm loc}(11\beta)^{L-j},\qquad
+M_q=\sqrt n\max_jK_j,\\
+B_G=1+\sqrt n\max_j(H_j+B_j),\\
+C_G=1+\sqrt n\max_j\{\beta P_j+D_j(M_q+M_c+1)\},\\
+\|G_0(u)-G_0(v)\|_2\le C_G\|u-v\|.
+\end{gathered}
+$$ {#eq-initonly-source-bounds}
+
+The passive sources have no effect on $F$ or $L_n$.
+:::
+
+::: {.proof}
+The finite-panel event supplies operator caps ten, readout RMS at most
+$S\beta^{3L}$, residual RMS at most $2Y$, preactivation imaginary parts
+below $3a/8$, and training carrier maximum at most $M_c$ on the full
+domain. These are exactly the endpoint hypotheses of the subtraction
+proof following @eq-compression-setup-complex-constants. On a radius-$b_n$
+ball, it bounds each preactivation change by $\sqrt nP_*b_n\le a/16$
+and each training carrier change by $\sqrt n\kappa_*(M_c)b_n\le1$.
+Operators stay below eleven, readout RMS below $R_{\rm loc}$, and
+residual RMS below $2Y+G$. Every parameter joining segment stays in
+the ball, and its scalar preactivation segments stay inside the convex
+half-strip. Hence the same subtraction proof gives the stated pairwise
+$L_n$ throughout each ball, regardless of whether its center is real.
+The recurrences are affine in $M_c$, proving the orders.
+
+For passive inputs, the finite downward recursion
+$k^{(L)}=W^{(L+1)}$,
+$\delta^{(j)}=(\phi^{(j)})'(z^{(j)})\odot k^{(j)}$,
+$k^{(j)}=W^{(j+1)\top}\delta^{(j+1)}$ is holomorphic on the same
+domain. Operator and derivative bounds give
+$\|k^{(j)}\|_2/\sqrt n\le K_j$ and
+$\|\delta^{(j)}\|_2/\sqrt n\le B_j$ on the balls. In particular
+$M_q$ is a valid passive coordinate bound; no passive
+$O(\sqrt{\log(en)})$ maximum is being assumed. In the subtraction of
+$\phi'(z)\odot k$, the changed gate costs
+$\beta M_q\|\Delta z\|_2$, the upper difference propagates by
+$11\beta$, and the changed mixer costs the upper response RMS.
+These are exactly the terms of $\kappa_j,D_j$, proving
+@eq-initonly-source-bounds. In particular $C_G=O(n)$.
+
+The real-part rectangle required for scalar approximation also holds
+uniformly. Let $H=\max_{0\le j\le L}\sqrt{Q^{(j)}_{11}}$ and put
+
+$$
+\begin{aligned}
+Z_*={}&2H\sqrt{2\log(64nML/\rho_{\rm fail})}\\
+     &+(S^2U_{\rm fin}/4)\sqrt{\log(en)}+\min(a,1)/8.
+\end{aligned}
+$$ {#eq-initonly-rectangle}
+
+The first term is the finite-list initialized Gaussian envelope in the
+proof of @lem-compression-polynomial-source. The real response bound
+$|\dot z_{b,i}^{(j)}|\le2(\|r\|_2/\sqrt m)SU_{\rm fin}\sqrt{\log(en)}$
+and $\int_0^\infty\|r\|_2/\sqrt m\,dt\le2Y/\lambda$
+give the second term. The complex-domain proof gives the last term
+as its negative-corner displacement bound, with a smaller bound on
+vertical segments. Thus the balls lie in
+$|\Re z|\le Z_*+a/16$, $|\Im z|<7a/16$.
+Since $\log M=O(\log\log(en))$,
+$Z_*=O(\sqrt{\log(en)})$.
+:::
+
+#### Stable computation of finite prefixes {#sec-initonly-source-arithmetic}
+
+::: {#lem-initonly-source}
+##### Source values from rounded coefficients at the origin
+
+Let $0<\varepsilon_s\le1$ with
+$\log(1/\varepsilon_s)=O(\log(en))$, and let $N_t$ deterministic
+real evaluation times belong to $[0,T]$. On the finite-panel event above,
+every requested forward or backward base vector at those times can be
+computed with Euclidean error at most $\varepsilon_s$ from the supplied
+initialization, fixed data and real activation values. No dense training
+step or dense field evaluation at a positive physical time is used.
+
+Put $\rho_c=1-\delta_c/2$, $q_c=\xi(T)/\rho_c$, and choose
+
+$$
+P=\max\left\{1,\left\lceil\frac2{\delta_c}
+          \log\frac{64(B_G+1)}{\varepsilon_s\delta_c}\right\rceil\right\}.
+$$ {#eq-initonly-order}
+
+This temporary order satisfies $P=n^{o(1)}$. The construction needs
+$O([\log(en)]^3)$ bits per arithmetic word. If $M,N_t$ are
+fixed powers of $\log(en)$, its arithmetic bit work and peak bit storage
+are $n^{2+o(1)}$, plus the actual costs of supplied numerical data and
+activation-value evaluation. Dense parameter coefficients are temporary;
+this statement concerns source construction, and supplies no finite-precision
+runtime guarantee for the selected system.
+:::
+
+::: {.proof}
+We first replace the activation by certified polynomials, then interpret
+each completed rounded prefix as the prefix of a nearby forced analytic
+solution. This gives bounds on the next arithmetic circuit before that
+circuit is run, and closes the precision argument by induction.
+
+Set $S_\psi=T+a_c$, $A_*=L_nS_\psi$, and choose
+
+$$
+\begin{gathered}
+\varepsilon_\theta=\min\{b_n/4,\varepsilon_s/(16C_G),1/4\},\qquad
+\zeta_F=\frac{\varepsilon_\theta e^{-A_*}}{8(1+S_\psi)},\\
+\varepsilon_0=\varepsilon_\theta e^{-A_*}/8,\qquad
+\varepsilon_r=\varepsilon_\theta e^{-A_*}/(8P).
+\end{gathered}
+$$ {#eq-initonly-tolerances}
+
+Use the explicitly defined $U_*,Q_\xi,C_F$ and $C_p$ in
+@eq-compression-setup-activation-tolerance, with the $Z_*$ in
+@eq-initonly-rectangle and with $M_q$ in @eq-initonly-source-bounds.
+Here $C_p=8\sqrt n\max\{U_*,\max_jQ_j(M_q)\}$ bounds Euclidean
+base-source substitution error, as is seen directly by multiplying the
+RMS subtraction estimates by $\sqrt n$. Replace its scalar tolerance by
+
+$$
+\epsilon=\min\{1,U_*^{-1},a/(5632\sqrt nU_*),Q_\xi^{-1},
+                    \zeta_F/C_F,\varepsilon_s/(16C_p)\}.
+$$ {#eq-initonly-activation-tolerance}
+
+All these recurrences are explicit in the supplied certificates, and
+their logarithms are $O(\log(en))$ except for the deliberately
+tighter $\zeta_F$, whose inverse logarithm is
+$O([\log(en)]^{3/2})$. Define $B,\tau_o,\tau_i,\Delta,M_\phi,C_a$
+and degree $D$ by @eq-compression-setup-activation-degree using this
+$\epsilon$. The real cosine samples of
+@eq-compression-setup-activation-polynomial define exact ideal polynomials
+$p_j$; let $F^p,G_0^p$ denote their field and source recursions.
+The ellipse proof in @lem-compression-setup-source-routine applies:
+the outer ellipse stays in the half-strip, the inner one contains the
+required $a/512$ disks around the rectangle, and
+$\Delta\ge a/(64B)$. The geometric restriction in
+@eq-initonly-activation-tolerance keeps polynomial preactivations in
+that approximation neighborhood. Consequently, on every ball,
+
+$$
+\|F^p-F\|\le\zeta_F,\qquad
+\|G_0^p-G_0\|_2\le\varepsilon_s/16,
+\qquad D=O([\log(en)]^2).
+$$ {#eq-initonly-activation-errors}
+
+Only $4L(D+1)$ real activation values are required. The approximation
+proof allows value error at most
+$\epsilon/[4C_a(D+1)e^{D\tau_i}]$; the arithmetic implementation below
+may request smaller error. Original high derivatives are not inputs:
+$p_j'$ is obtained by differentiating the polynomial coefficients.
+
+For a rounded parameter prefix define its exact recurrence defects by
+
+$$
+e_j=(j+1)\widehat\Theta_{j+1}
+ -[\xi^j]\left\{\psi'(\xi)F^p
+       \left(\sum_{i=0}^j\widehat\Theta_i\xi^i\right)\right\}.
+$$ {#eq-initonly-defect}
+
+Suppose $\|\widehat\Theta_0-\theta(0)\|\le\varepsilon_0$ and
+$\|e_j\|\le\varepsilon_r$ for $0\le j\le k<P$.
+These coefficients are exactly the first $k+2$ coefficients of a
+holomorphic solution on $|\xi|<\rho_c$ of
+
+$$
+U_k'=\psi'F^p(U_k)+E_k,\qquad
+E_k(\xi)=\sum_{j=0}^ke_j\xi^j,\qquad U_k(0)=\widehat\Theta_0.
+$$ {#eq-initonly-forced-prefix}
+
+Indeed, solve locally and continue along a radial segment until the
+first possible exit from the radius-$b_n$ tube. Before that exit,
+subtract the true equation for $\theta\circ\psi$. Integrating the norm
+inequality with coefficient $L_n|\psi'|$ gives, by its scalar integrating
+factor and @lem-initonly-clock,
+
+$$
+\|U_k-\theta\circ\psi\|
+\le e^{A_*}(\varepsilon_0+S_\psi\zeta_F+P\varepsilon_r)
+\le3\varepsilon_\theta/8<b_n/2.
+$$ {#eq-initonly-prefix-bound}
+
+The forcing integrates in $\xi$, so its contribution is at most
+$P\varepsilon_r$; no division by a small $\psi'$ occurs. The strict
+bound excludes exit, and boundedness on compact radial segments permits
+analytic ODE continuation. To verify holomorphy across rays, solve
+$\partial_sV=\xi\psi'(s\xi)F^p(V)+\xi E_k(s\xi)$ on $0\le s\le1$.
+Around each fixed $|\xi|<\rho_c$, finitely many local Picard iterations
+cover that segment; their uniform limits are analytic in $\xi$.
+Uniqueness near zero and then analytic continuation show that $V(1,\xi)$
+satisfies @eq-initonly-forced-prefix on the disk. Coefficient comparison
+is triangular, so @eq-initonly-defect proves equality of its coefficients
+with the rounded prefix through degree $k+1$.
+
+Here is a finite arithmetic implementation of the next step. Work in
+$\mathbb C[\xi]/(\xi^{k+1})$, evaluate the forward/backward network
+with $p_j,p_j'$, multiply by the clock derivative, take coefficient $k$,
+divide by $k+1$, and round. Recompute this circuit at every $k$; use
+schoolbook convolutions and Horner evaluation. For a scalar truncated
+series define $\|c\|_1=\sum_{i=0}^k|c_i|$. Then
+$\|ab\bmod\xi^{k+1}\|_1\le\|a\|_1\|b\|_1$.
+
+Assume the defects through $k-1$ have already been certified. The preceding
+argument gives $U_{k-1}$; at $k=0$ use the same argument with zero
+forcing. Every completed exact network intermediate in the next circuit
+is the corresponding series prefix evaluated on this analytic solution.
+The tube bounds, @eq-initonly-activation-errors and the finite products
+in @eq-compression-setup-field give a computable polynomial envelope
+$E\ge1$ for all their scalar coordinates, all parameter coordinates,
+and all fixed scalar inputs. One may obtain $E$ without observing a
+trajectory by inserting the bounds $11\sqrt n$, $R_{\rm loc}\sqrt n$,
+$Z_*+a$, $\sqrt nH_j+1$, $\sqrt nB_j+1$, $\beta+1$, $2Y+G+1$
+into those finite products and sums and taking the maximum of their
+absolute-value bounds. These are bounds for completed activation
+outputs; internal Horner values are bounded separately below.
+Thus Cauchy's coefficient formula gives the common series bound
+
+$$
+R_c=1+E(P+1)\rho_c^{-P},\qquad
+\log R_c=O(\log(en)).
+$$ {#eq-initonly-circuit-envelope}
+
+For the last assertion, @eq-initonly-order and
+$-\log(1-\delta_c/2)\le\delta_c$ show
+$P\log(1/\rho_c)=O(\log(en))$.
+The Chebyshev coefficients of $p_j$ are bounded by $3M_\phi$ and
+$\|T_i\|_{\rm coefficients,1}\le3^i$ by its three-term recurrence.
+Because $B\ge1$, the monomial coefficient norms of $p_j,p_j'$ are at
+most
+
+$$
+C_{\rm pol}=3M_\phi(D+1)^2 3^D.
+$$ {#eq-initonly-polynomial-envelope}
+
+The same recurrence converts the coefficients in $O(D^2)$ operations
+per layer. Horner intermediates at an argument of norm at most $R_c+1$
+have magnitude at most $(1+C_{\rm pol})(R_c+2)^{D+1}$.
+Subtracting consecutive Horner steps bounds output error by
+
+$$
+\begin{aligned}
+&8(D+1)(P+1)^2(1+C_{\rm pol})(R_c+2)^{2D+2}\\
+&\qquad\left(u+\|\Delta z\|_1
+             +\|\Delta p\|_{\rm coefficients,1}\right),
+\end{aligned}
+$$ {#eq-initonly-horner-error}
+
+when each scalar operation has absolute error at most $u$ and the
+argument error is at most one. A convolution has at most $(P+1)^2$
+products and additions; at each Horner step the old error is multiplied
+by at most $R_c+1$, the argument error by the displayed intermediate
+bound, and the new operation errors are added. Summing the resulting
+geometric progression proves this conservative bound.
+
+For clarity the precision can be chosen by an entirely finite majorant
+calculation. Group the circuit into matrix contractions, componentwise
+products, and scalar polynomial evaluations; there are at most $8L+20$
+successive groups. For contractions and products use their actual
+summation lengths and the product difference
+$ab-\widehat a\widehat b=(a-\widehat a)b+
+\widehat a(b-\widehat b)$; for polynomial groups use
+@eq-initonly-horner-error. Propagate a nonnegative error multiplier
+from unit input error through this finite graph, adding one at every
+rounded primitive operation and paying the factor $k+1$ and the
+$\sqrt{(L-1)n^2+n(d+1)}$ conversion at its output.
+Use $R_c+1$ as the bound for each perturbed completed group and the
+Horner bound for its internal nodes. Call the resulting multiplier
+$C_{\rm circ}\ge1$, maximized over $0\le k\le P$ and the source-output
+circuits. It is computed from displayed bounds and finite integer sizes,
+not from unknown intermediate values. The same computation supplies a
+maximum internal magnitude. The group count, summation lengths and
+@eq-initonly-horner-error imply
+
+$$
+\begin{gathered}
+\log C_{\rm circ}=O(D\log(en)),\\
+\log(1+\text{maximum internal magnitude})=O(D\log(en)).
+\end{gathered}
+$$ {#eq-initonly-circuit-loss}
+
+Maintain every completed group within one of its exact output by taking
+$u$ below the reciprocal of every intermediate multiplier in this same
+calculation. Strengthen it further so that
+$C_{\rm circ}u\le\min\{\varepsilon_r,\varepsilon_s\delta_c/64\}$.
+Input and activation-coefficient construction errors are assigned this
+same allowance, divided by their explicit coefficient counts; the
+Chebyshev conversion and cosine-sampling arithmetic are included.
+The initialized parameter error is assigned $\varepsilon_0$ in
+Euclidean norm. Hence sufficient integer and fractional bits together are
+
+$$
+\begin{aligned}
+b_{\rm source}
+ &=O\left(D\log(en)+A_*+\log(en)+\log(P+1)\right)\\
+ &=O([\log(en)]^3).
+\end{aligned}
+$$ {#eq-initonly-source-bits}
+
+This establishes $\|e_k\|\le\varepsilon_r$ at the next step. Induction
+starting at initialization now proves all the prefix assumptions used
+to derive @eq-initonly-circuit-envelope. In particular the proof never
+presumes that a rounded Taylor polynomial itself lies in the tube.
+It also never regards the entire deep network as an arbitrary polynomial
+of degree $D^L$: conditioning is paid one layer at a time.
+
+After degree $P$, compute the source coefficients by the same circuit.
+Their exact targets are the first $P+1$ coefficients of $G_0^p(U_{P-1})$,
+bounded on $|\xi|<\rho_c$ by $B_G+1$. The chosen degree ensures
+
+$$
+\begin{gathered}
+\frac{(B_G+1)q_c^{P+1}}{1-q_c}\le\varepsilon_s/32,\\
+\|G_0^p(U_{P-1})-G_0(\theta\circ\psi)\|_2\\
+ \le\varepsilon_s/16+3C_G\varepsilon_\theta/8<\varepsilon_s/8.
+\end{gathered}
+$$ {#eq-initonly-source-error}
+
+Here $1-q_c\ge\delta_c/2$ and $\log q_c\le-(1-q_c)$.
+Coefficient errors of Euclidean size at most
+$\varepsilon_s\delta_c/64$ sum to at most $\varepsilon_s/64$ on
+$[0,\xi(T)]$. Inverse-time evaluation and Horner evaluation may each
+use a further $\varepsilon_s/16$. Indeed Cauchy's coefficient bound
+and the differentiated geometric series bound the output polynomial
+derivative on $[0,\xi(T)+\delta_c/4]$ by
+$32(B_G+1)/\delta_c^2$. Thus inverse-clock error
+$\varepsilon_s\delta_c^2/[512(B_G+1)]$ suffices; clip a computed inverse
+below zero to zero, which can only reduce its error. If query coordinates
+are supplied approximately, first-layer error is at most
+$11\sqrt n\|\Delta v\|_2$ and the same forward/backward subtraction
+recurrences propagate it with polynomial-in-$n$ factors. Paying
+another $\varepsilon_s/16$ covers these errors while leaving the
+exact deterministic query list as the probability-theorem input.
+The sum of all stated error allowances is below $\varepsilon_s$.
+:::
+
+#### Scalar arithmetic and the setup ledger {#sec-initonly-costs}
+
+The clock and scalar preparation in @lem-initonly-source have finite
+algorithms at its stated precision. In @eq-initonly-clock-recurrence the
+two nonnegative weights have sum at most one, and
+$\sum u_j=T+2a_c$. If weights and updates have error at most $v_0$,
+their maximum coefficient error through $P$ is bounded by
+$e\{E_1+P[2(T+2a_c)+1]v_0\}$ whenever $2Pv_0\le1$.
+This follows by iterating
+$E_{j+1}\le(1+2v_0)E_j+[2(T+2a_c)+1]v_0$.
+Therefore clock coefficients to accuracy $\tau$ cost $O(P)$
+operations and
+$O(\log(P+1)+\log(1+T)+\log(1/\tau))$ accuracy bits after scalar
+parameter preparation. Set the clock's constant coefficient to zero
+exactly. Differentiation loses at most a factor $P(P+1)$, already
+included in the guarded circuit precision.
+
+Evaluate $k(s)=1-2e^{-A(s)}/(1+e^{-A(s)})$; compute the small gap from
+@eq-initonly-positive-gap using
+$\Delta_A=\alpha_c^{-1}\log(1+a_c/(T+a_c))$ and the factored series for
+$1-e^{-\Delta_A}$. This avoids determining it by subtracting rounded
+near-unit numbers. Parameter sensitivities are explicit:
+$|\partial_{\alpha_c}A|=A/\alpha_c$,
+$|\partial_{a_c}A|\le1/(\alpha_ca_c)$, and
+$|\partial_sA|\le1/(\alpha_ca_c)$; their growth is polynomial in
+$\log(en)$. Also $\kappa>1/2$, since $a_c\le1/(32\lambda)$,
+$T/a_c\ge1024$, and $\alpha_c\le1/128$.
+The total scalar allowance is consequently
+
+$$
+O\left(A(T+2a_c)+\log(P+1)+\log(1/\tau)
+                                      +\log(e+\log(en))\right)
+$$ {#eq-initonly-scalar-bits}
+
+bits, including enough exponent range to resolve the gaps from one.
+Certified upper enclosures followed by integer ceilings implement degree
+choices without deciding equality of real transcendental expressions;
+an enclosure of width below one adds less than two to a required order.
+Equivalently use a factor-two lower enclosure of $\delta_c$ in
+@eq-initonly-order. Both choices preserve its estimates.
+
+There is no uncharged elementary-function oracle: for $1\le v<2$,
+$\log v=2\sum_{j\ge0}y^{2j+1}/(2j+1)$ with
+$y=(v-1)/(v+1)\le1/3$ has a geometric tail. Binary range reduction
+handles other positive arguments and computes $\log2$ by the same series.
+Reduce exponentials to a bounded argument using an approximate multiple
+of $\log2$, allowing an error of one in that integer; their factorial
+Taylor remainder gives polynomial work in the requested bits. The
+factored exponential series handles a small $\Delta_A$. Bounded-angle
+sine and cosine series, square-root bisection, and
+$\pi=16\arctan(1/5)-4\arctan(1/239)$ with geometric arctangent series
+supply the cosine samples and their scalar geometry. Each operation has
+a known tail and is evaluated with guard bits for the finite summations.
+These algorithms cost a polynomial in the bit allowance. Deterministic
+activation envelopes and gap certificates are supplied, as in
+@prp-compression-efficient-setup; analyticity alone does not compute them
+or bound the cost of activation-value access.
+
+For a finite operation ledger let $B_0$ count the forward and backward
+input batches requested, so $B_0\le2M$, and put
+$N_{\rm par}=(L-1)n^2+n(d+1)$. Recomputed prefixes through degree $P$,
+followed by evaluations at $N_t$ times, require at most
+
+$$
+\begin{split}
+O\big(&L(n^2+nd)B_0(P+1)^3+LnB_0D(P+1)^3+LD^2\\
+     &+LnB_0(P+1)N_t+N_{\rm par}+Md+P+N_t\big)
+\end{split}
+$$ {#eq-initonly-source-work}
+
+primitive arithmetic operations. A safe peak storage bound, permitting
+streaming of the time evaluations, is
+
+$$
+O\big(N_{\rm par}(P+1)+LnB_0D(P+1)+LD^2+Md+P+N_t\big)
+$$ {#eq-initonly-source-memory}
+
+words. Keeping all samples adds $O(LnB_0N_t)$ words. Forming initialized
+images of all these samples adds $O(Ln^2B_0N_t)$ operations; applying
+initialized maps after coefficient accumulation can be cheaper and is
+charged in the relevant adapter. Schoolbook integer arithmetic and the
+scalar preparations above add polynomial factors in
+$b_{\rm source}$, giving $n^{2+o(1)}$ bit work and peak bits for the
+stated list and time counts. Add the actual work, descriptions and scratch
+of the $4L(D+1)$ requested activation values and supplied data access.
+Separately requested original initialized training features have their
+own $Lnm$ original value calls. The dense coefficient arrays, degree $P$,
+and evaluation tables are discarded after source construction; none is a
+retained runtime state. Rounded selection, initialization constraints and
+all-time integration of the selected system are separate statements.

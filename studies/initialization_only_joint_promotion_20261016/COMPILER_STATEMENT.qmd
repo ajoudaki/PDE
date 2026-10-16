@@ -1,0 +1,73 @@
+### Stable compilation from initialization {#sec-initonly-compilation}
+
+The preceding efficient routines advance disposable numerical anchors across
+physical training time. We now give another option: differentiate the
+initialized equations directly in one analytic clock, without advancing any
+dense physical-time anchor. Its larger temporary series is discarded after
+supplying the small source family already used by the selected models.
+The new guarantee concerns finite-precision compilation, not a new
+approximation rate or a finite-precision all-time integrator.
+
+The supplied inputs are the dense initialized matrices, training data,
+Taylor's declared passive inputs when applicable, and the activation,
+gap and source-domain certificates used above. Real input numbers and real
+activation values must be available to any requested absolute accuracy.
+Their actual evaluation work, description and peak scratch are added to
+the costs below. Analyticity alone does not supply an evaluator; no high
+activation derivatives, positive-time trained values, exact-real rank
+oracle or conformal-map oracle are computational inputs.
+
+::: {#prp-initonly-compiler}
+#### Initialization-only finite-precision compilation
+
+Under the setup of @thm-compression-headline, both Taylor and Harmonic admit
+an initialization-only compiler for supplied dense matrices. It takes no dense training steps
+and produces autonomous predictors with the original respective query
+domains, retained-coordinate bounds @eq-compression-panel-size and
+@eq-compression-harmonic-size, and
+
+$$
+\|f_{\rm model}-f_n\|_{\mathcal X}\le Y/n.
+$$
+
+The fitted limit is included. For every separately fixed admissible problem
+and confidence, the following sufficient bounds hold as width grows.
+
+| Quantity | Taylor | Harmonic |
+|:--|:--|:--|
+| Dense physical-time training steps | $0$ | $0$ |
+| Setup bit work | $n^{2+o(1)}$ | $n^{2+o(1)}$ |
+| Peak setup memory, in bits | $n^{2+o(1)}$ | $n^{2+o(1)}$ |
+| Maximum temporary bit length | $O([\log(en)]^3)$ | $O([\log(en)]^3+[\log(en)]^{3d/2+2})$ |
+| Bits per fixed retained numerical coefficient | $O(\log(en))$ | $O(\log(en))$ |
+
+Evaluator and supplied-data resources are charged as specified above. If
+each supplied-value evaluation has cost polynomial in requested precision,
+with fixed evaluator constants, the total setup work has the same width
+order. Setup constants may depend on every separately fixed problem
+parameter and confidence; they are not the activation/depth-only storage
+constant $C$.
+
+Taylor uses its existing finite-panel source event and polynomial
+sufficient-width qualification. Harmonic additionally uses
+@lem-compression-polynomial-source for its deterministic growing quadrature
+list, with the explicit gate below, and retains its eventual qualification.
+Neither an unchanged Harmonic numerical threshold nor a polynomial
+whole-sphere onset is claimed. The compiled arrays define the selected
+exact-real autonomous ODE with original supplied data; no indefinitely
+rounded runtime, raw-GD approximation, fixed-machine-precision performance,
+or near-linear implicit-Gaussian compiler follows from this proposition.
+:::
+
+The proof has three shared components: a clock inside the finite-query
+analytic domain, stable coefficients computed at its origin, and stable
+coordinate selection and nonlinear transfer. Only the source adapters
+differ. Taylor supplies real nodes on its existing adaptive panels and
+retains a first-preactivation table for the declared inputs. Harmonic
+computes its time--sphere coefficients and retains a genuine first-layer
+matrix, so inputs first seen after setup remain covered. Its finite-node
+clock is a computational device; the independent whole-sphere analytic
+theorem supplies the uniform query guarantee.
+
+All auxiliary orders, clocks, tolerances and matrix symbols below are local
+to their proof or construction. No global notation change is needed.

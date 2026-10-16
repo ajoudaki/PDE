@@ -1,0 +1,102 @@
+#### Completing the compiler and its cost bounds {#sec-initonly-completion}
+
+::: {.proof}
+We prove @prp-initonly-compiler by combining the preceding three lemmas.
+Choose the same comparison tolerance as the selected-model theorem and
+the tightened tolerance @eq-initonly-source-tolerance. The adapters specify
+all deterministic queries, source counts, polynomial orders and scalar
+accuracies before inspecting Gaussian initialization. Their finite-list
+source event supplies the clock and the stable origin recurrence. The
+rational assembly lemma then produces the autonomous predictor with error
+$Y/n$, including the fitted limit. Its retained-state counts are exactly
+the original parameter powers, not estimates obtained by using the label
+cap to absorb powers of $Y$ or $m/\gamma$.
+
+Here is a combined operation ledger, keeping the internal orders visible.
+In this paragraph $P,D$ are the temporary clock and activation degrees in
+@lem-initonly-source; $R$ is the source rank allowance in the relevant
+adapter. Taylor uses $M=m+p$, $B=2m+p$, and $N_s=J(K+1)$.
+Harmonic uses $M=m+N_x$, $B=2M$, and $N_s=N_t$. Put
+
+$$
+\begin{aligned}
+W_{\rm source}={}&L(n^2+nd)B(P+1)^3\\
+ &+LnBD(P+1)^3+LD^2+LnB(P+1)N_s\\
+ &+(L-1)n^2+n(d+1)+Md+P+N_s,\\
+V_{\rm source}={}&[(L-1)n^2+n(d+1)](P+1)\\
+ &+LnBD(P+1)+LD^2+Md+P+N_s.
+\end{aligned}
+$$ {#eq-initonly-total-source-cost}
+
+These are arithmetic work and peak word storage, respectively. They include
+the dense initialization, temporary parameter coefficients and streamed
+source evaluations; they are not retained-model sizes. Constants in these
+operation counts are absolute; scalar evaluation work is itemized below.
+Taylor may retain its source vectors, adding $O(LnBN_s)$ words, or stream
+them directly into the generator arrays. Its initialized images and final
+assembly are paid by @eq-initonly-assembly-work and
+@eq-initonly-assembly-memory.
+
+For Harmonic, accumulate all $N$ coefficients while streaming through the
+$N_tN_x$ samples, rather than retaining that sample table. Besides the
+source and assembly costs, this takes
+
+$$
+O(LnN_tN_xN)
+$$
+
+arithmetic operations and $O(LnN)$ accumulator words. Apply the initialized
+maps after accumulation, which costs $O(Ln^2N)$ operations and is already
+included in the assembly ledger. For $d\ge2$, the explicit geometry
+recurrence and positive rules of [Scalar geometry, global coefficients, and selection](#sec-compression-setup-geometry-cost) take
+
+$$
+\begin{aligned}
+O\big(&N_\theta^2+N_xd[(J_x+1)^2+H_{\rm sph}]
+                          +N_t(p_t+1)\big)\quad&\text{operations},\\
+O\big(&d(J_x+1)^2+N_x(H_{\rm sph}+d+1)
+                          +N_t(p_t+1)\big)\quad&\text{words}.
+\end{aligned}
+$$ {#eq-initonly-total-geometry-cost}
+
+Absent polar orders are replaced by one. In dimension one only the two
+spatial inputs and time cosines remain. These are conservative stored-basis
+bounds; streaming basis values can reduce memory further.
+
+Every scalar operation has the finite implementation proved above.
+Schoolbook integer arithmetic, with a conservative cubic allowance for
+rational reduction, converts each arithmetic ledger into bit work by
+multiplying by the cube of its corresponding maximum word length. Source
+arithmetic needs $O([\log(en)]^3)$ bits; geometry needs
+$O([\log(en)]^3\log(e+\log(en)))$ when $d\ge2$; rational assembly
+needs @eq-initonly-assembly-precision. Retained rounded coefficients use
+@eq-initonly-final-bits. The source degree $P=n^{o(1)}$, while all retained
+orders, quadrature orders and rational-assembly dimensions are powers of
+$\log(en)$ at separately fixed parameters. The ledgers therefore give
+$n^{2+o(1)}$ setup bit work and peak bits for both constructions. Their
+largest temporary word lengths are precisely the two bounds in
+@prp-initonly-compiler: for Harmonic, assembly dominates the extra geometry
+logarithm, including at $d=1$, where no spatial geometry is performed.
+
+Add the actual evaluation work and peak scratch for the $4L(D+1)$ real
+activation values used by the polynomial compiler and the $Lnm$ original
+activation values used for the initialized training features. Add also the
+work, description and peak scratch for the supplied initialized matrices,
+training data, passive data and scalar certificates at the accuracies
+specified above. These terms cannot be bounded from analyticity alone.
+With fixed evaluators of polynomial precision cost they preserve the stated
+width order. Arbitrary real retained data remain supplied objects; the
+logarithmic-bit claim applies to compiled fixed numerical coefficients,
+not to an invented finite description of arbitrary input reals.
+
+No physical-time anchor was advanced: all dense network-dependent source
+coefficients were computed by the triangular recurrence at $\xi=0$.
+Evaluating that single polynomial at other clock coordinates is not a
+dense training rollout. All its temporary arrays are discarded after
+assembly. Conversely, this construction is not a certificate that a fixed
+number of nearly coincident physical-time samples would recover the same
+information, nor that ordinary fixed-machine-precision arithmetic suffices.
+The result closes the finite-bit, initialization-only setup question at the
+stated asymptotic precision, without changing the autonomous runtime or
+making a finite-precision claim for its infinite training horizon.
+:::
