@@ -644,8 +644,9 @@ separately. Dense mixers, source bases, coefficient vectors and
 coefficient-compilation scratch are not retained by the runtime.
 The construction itself uses the finite source spaces only through
 its initial arrays. The next compiler establishes initialization-jet
-provenance; \Cref{cp:initialization} supplies separate efficient numerical
-implementations of the same source-to-runtime interface.
+provenance. \Cref{cp:initialization} supplies efficient exact-real rollout
+implementations; \Cref{cp:initialization-only} supplies finite-precision
+initialization-only setup with a separately proved stable assembly.
 \end{proof}
 
 \subsection{Finite initialized jets suffice}
@@ -661,8 +662,9 @@ Any finite list of their integrals against specified polynomial time--sphere
 bases, or derivatives at real anchors in $[0,T]$, can be approximated to
 arbitrary positive accuracy using finitely many derivatives of the dense ODE
 and passive recursions at time zero, with exact initialized-image pairing.
-No later dense state or trajectory sample is needed; no bound on
-initialization time or working storage is asserted.
+No later dense state or trajectory sample is needed. This general existence
+statement asserts no work or storage bound; the quantitative compiler of
+\Cref{cp:initialization-only} uses the additional expanding-domain estimates.
 \end{proposition}
 \begin{proof}
 We first prove the continuation assertion that makes initialized jets

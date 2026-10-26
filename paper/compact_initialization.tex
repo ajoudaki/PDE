@@ -1,5 +1,5 @@
-% Self-contained proof of cp:initialization, stated in compact.tex.
-\section{Efficient initialization of the selected models}
+% Self-contained proof of cp:initialization, stated in main.tex.
+\section{Efficient rollout initialization of the selected models}
 \label{cp:init:proof}
 
 We prove \Cref{cp:initialization} by computing disposable source values
@@ -1206,9 +1206,11 @@ Discard anchors, generators, bases, schedules, activation polynomials,
 transcripts and factors; retain exactly the inventory and optimizer of
 \Cref{cp:selected}. Selection uses the computed span and bound $R$,
 so accidental rank deficiencies need not survive approximation.
-Exact initialized additions preserve the Gram and pairing. Finite-precision
-values, ranks, barrier comparisons or infinite-time evolution would need
-new perturbation results: these are real-coordinate and operation counts.
+Exact initialized additions preserve the Gram and pairing. The bounds in
+this section count exact-real operations and coordinates.
+\Cref{cp:initonly:proof} separately supplies perturbation and rational-selection
+arguments for finite-precision initialization-only setup; neither construction
+provides indefinitely rounded runtime evolution.
 The setup covers $T=32\ell/\lambda$, not merely a short physical prefix.
 Dense Euler at step $h$ costs $\Theta(mP_dT/h)$ before assembly;
 the fixed-parameter Taylor/Harmonic setup ratios are

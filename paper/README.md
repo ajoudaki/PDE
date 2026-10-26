@@ -11,13 +11,24 @@ builders. The approved 2026-10-11 update transfers the reviewed Chapter 9
 polynomial-width and efficient-initialization results into the compact paper.
 The main theorem incorporates polynomial sufficient widths for Legendre and
 Taylor. The nonlinear feature-learning theorem follows it directly, then the
-initialization proposition gives both supplied-dense and fresh-implicit-Gaussian
-setup costs for Harmonic and Taylor. Storage, error,
+initialization propositions give both a finite-precision, zero-training-step
+compiler for supplied dense matrices and the existing supplied-dense and
+fresh-implicit-Gaussian rollout costs for Harmonic and Taylor. Storage, error,
 label, activation, optimizer and query-domain qualifications are preserved.
+
+The 2026-10-16 initialization-only addition transfers the established
+Chapter 9 result into the same manuscript. It gives `n^(2+o(1))` setup bit
+work and peak bit memory at separately fixed problem parameters and
+confidence, with data/activation evaluation charged explicitly. Temporary
+word precision and fixed retained-coefficient precision are separate.
+Taylor keeps its finite-panel polynomial width qualification; Harmonic
+adds its explicit growing-quadrature-list source gate and remains eventual.
+The compressed runtime is still exact-real, and the experiments still use
+offline rollout setup. No empirical initialization-only result is asserted.
 
 The manuscript is split into a main paper and an appendix. The main paper
 reads **Introduction → Setup and main results → Experiments → Related work →
-Discussion → references** (about 16 pages); the appendix (`appendix.tex`)
+Discussion → references** (17 pages); the appendix (`appendix.tex`)
 holds the proof roadmap, all proofs, the NTH benchmark, experimental
 protocols with additional experiments, and the earlier illustrations. The 2026-10-11 literature
 rewrite frames compression as identifying sufficient memory for deep nonlinear
@@ -39,9 +50,12 @@ The later figure-only addition leaves that proof content unchanged and appends
 24 pages of existing static illustrations (113 pages at that stage). The symbol
 table now omits the count column while retaining every symbol and definition.
 The earlier introduction/discussion update added two pages, for 115 pages.
-The current expanded literature framing and bibliography produce 122 pages.
-The main/appendix split with the new experiments section gives 129 pages:
-a 16-page main paper and the appendix from page 17.
+The expanded literature framing and bibliography produced 122 pages at that
+stage. The main/appendix split with the experiments section then gave 129 pages:
+a 16-page main paper and the appendix from page 17. The initialization-only
+addition now gives **146 pages**, with the main paper through page 17 and the
+appendix beginning on page 18. Proposition 2.3 states the new compiler on
+page 8; Appendix I (pages 89–104) supplies its self-contained proof and ledgers.
 
 ## Reading and source structure
 
@@ -76,7 +90,12 @@ a 16-page main paper and the appendix from page 17.
 - `compact_width.tex`: complete quantitative source, actual dense lower,
   third-order Legendre approximation and polynomial-onset proofs.
 - `compact_initialization.tex`: complete supplied-dense and implicit-Gaussian
-  setup proofs, including finite-order time and peak-memory ledgers.
+  exact-real rollout proofs, including finite-order time and peak-memory ledgers.
+- `compact_initialization_only.tex`: the shared origin-clock, finite-precision
+  coefficient and stable-selection proofs for zero-dense-step setup, with
+  Taylor/Harmonic source adapters and explicit bit-cost ledgers. It reuses
+  the existing analytic, fitting and comparison lemmas; it has no book or
+  study-file dependency at compile time or in its mathematical proof.
 - `compact_fitting.tex`, `compact_foundations.tex`, `compact_legendre.tex`,
   `compact_selected.tex`: shared fitting and analytic estimates, Legendre
   compression, and the Harmonic/Taylor selected-coordinate constructions.
@@ -90,7 +109,7 @@ a 16-page main paper and the appendix from page 17.
 - `references.bib`: literature bibliography.
 
 Retained-state constants depend only on activation and fixed depth; the
-initialization proposition separately states its fixed-parameter computational
+initialization propositions separately state their fixed-parameter computational
 constant convention. All three
 headline constructions have compression error divided by actual independent
 dense-run discrepancy tending to zero in probability, on the same promised
@@ -112,12 +131,15 @@ The following distinctions are intentional:
 - Taylor denotes the finite-panel, cubic-logarithmic real-coordinate
   construction. Its passive inputs, but not their labels, are available at
   setup. It tracks a coupled dense reference with the same selected nonlinear
-  runtime as Harmonic. The initialization-jet compiler remains an alternative
-  without an efficient work bound; the numerical initializers now have both
-  near-linear and near-quadratic bounds. They compute across the required
-  finite horizon, not just a short physical-time prefix. Arithmetic is exact
-  real, with supplied activation envelopes and population-gap certificates;
-  no finite-bit or empirical-speedup claim is made.
+  runtime as Harmonic. The general finite-jet existence lemma makes no work
+  claim by itself. The new initialization-only compiler instead uses the
+  expanding analytic domain and proves finite-bit near-quadratic setup,
+  without advancing dense physical time. The separate rollout initializers
+  retain both near-linear and near-quadratic exact-real bounds and compute
+  across the required finite horizon, not just a short physical-time prefix.
+  Certificates and supplied-value evaluators are explicitly qualified.
+  Neither route proves an indefinitely rounded runtime, a near-linear
+  finite-bit implicit-Gaussian compiler or an empirical speedup.
 - The older independent-reference finite-word construction is called the
   **seeded decoder** in the historical figure captions. Its words and bits must not be
   confused with the new Taylor model's real-coordinate count.
@@ -156,22 +178,30 @@ From `paper/`, use a fresh study-owned output directory to keep auxiliary
 files out of the manuscript folder:
 
 ```bash
-paper_build_dir=$(mktemp -d ../data/generated/headline_threefold_upgrade_20261011/paper_build.XXXXXX)
+paper_build_dir=$(mktemp -d ../data/generated/initialization_only_joint_promotion_20261016/paper_build.XXXXXX)
 latexmk -pdf -interaction=nonstopmode -halt-on-error \
   -outdir="$paper_build_dir" main.tex
 ```
 
-The current 122-page publication is `paper/main.pdf`, built in
-`data/generated/compression_literature_positioning_20261011/revision_build/`.
-The introduction occupies pages 1–3, related work and its table pages 8–11,
-and discussion pages 11–12; proofs start on page 12. The source-preservation
-and citation-review checks are recorded in the
+The current **146-page** publication is `paper/main.pdf`, built in
+`data/generated/initialization_only_joint_promotion_20261016/paper-integration.04V4lX/build/`.
+The introduction occupies pages 1–3, related work begins on page 11,
+discussion on page 14, and the appendix on page 18. The new initialization
+proposition is on page 8 and its proof is Appendix I, pages 89–104.
+Two fresh independent scoped reviews passed for the new proof and its
+interfaces. The final build has no unresolved references or citations,
+duplicate labels, or overflowing boxes; nonblocking legacy macro and float
+warnings remain. The exact preservation checks, source mapping, review
+coverage and build record are in the
+[initialization integration study](../studies/initialization_only_joint_promotion_20261016/README.md).
+
+The earlier 122-page literature revision is retained in
+`data/generated/compression_literature_positioning_20261011/revision_build/`;
+its source-preservation and citation checks remain in the
 [literature study](../studies/compression_literature_positioning_20261011/README.md).
-The latest editorial revision updates the abstract, result-first introduction,
-reduced-regime literature and discussion without changing theorem statements
-or proofs. The requested modern experimental section remains pending verification
-of its saved figure inputs; the existing final gallery is unchanged. The modern
-plotting entry point's main digit panels use 8×8 Digits, not raw MNIST.
+The modern experiments section and final gallery are included in the current
+paper, unchanged by this initialization update. Its main digit panels use
+8×8 Digits, not raw MNIST, and do not test the initialization-only compiler.
 
 The preceding 115-page build, including the earlier introduction and
 related-work discussion, is in

@@ -50,9 +50,13 @@ $O((\log n)^{3d+2})$ coordinates for all inputs on the sphere, and Taylor
 uses $O((\log n)^3)$ for a finite input panel declared at setup; $n$ is
 dense width and $d$ input dimension. Legendre provides an intermediate
 reduction to $n^{5/4+o(1)}$ moving coordinates while retaining fixed dense
-mixers. The guarantees are exact-real statements that hold at arbitrary
+mixers. The prediction guarantees concern exact-real dynamics at arbitrary
 fixed depth under analytic activation regularity, a positive initial
-feature-Gram gap, and a width-independent small-label condition. Under
+feature-Gram gap, and a width-independent small-label condition.
+A finite-precision compiler prepares Harmonic and Taylor from initialization
+without dense training steps, with $n^{2+o(1)}$ setup bit work at fixed
+problem parameters and separately charged input/activation evaluation.
+Under
 additional nondegeneracy
 assumptions, an early-time theorem separates the compressed predictions
 from affine predictors and the reference's frozen initial kernel, and
@@ -124,6 +128,11 @@ matrix information by response-history moments, using $n^{5/4+o(1)}$ moving
 coordinates and keeping the fixed dense mixers. The main theorem exposes
 the data and geometry dependence; the polylogarithmic counts include fixed
 coefficients and working arrays, not just trainable coordinates.
+These states can also be prepared without first training the dense learner.
+An initialization-only compiler has $n^{2+o(1)}$ setup bit work and peak
+bit memory at fixed problem parameters, with input and activation evaluation
+charged separately. Its precision bounds concern preparation of the reduced
+system, not indefinite numerical integration of its subsequent dynamics.
 
 \paragraph{The contract: deep, nonlinear, and feature-learning.}
 The target keeps three ingredients together: at least two hidden layers,
@@ -309,8 +318,8 @@ All data, $m,d,L,\gamma,Y$, and activations are fixed separately as $n$ grows.
 Throughout the stated bounds, $C>0$ depends only on activations and depth, never on
 $n,m,d,\gamma,Y$ or a passive-panel size. Its value may change between occurrences.
 All other constants are defined in the statement or proof using them.
-Initialization costs use a separate fixed-parameter big-$O$ convention,
-specified in \Cref{cp:initialization}; its constants are not the
+Initialization costs use a separate fixed-parameter asymptotic convention,
+specified in \Cref{cp:initialization-only,cp:initialization}; its constants are not the
 activation-and-depth-only storage constant $C$.
 
 \paragraph{Query domains and probability.}
@@ -416,12 +425,13 @@ copies, and working arrays. Their predictions additionally satisfy
  \label{cp:absolute}
 \end{equation}
 at every fixed confidence for sufficiently large width, with the same
-storage orders. One theoretical initializer uses the dense initialization,
-training data, and finitely many initialization derivatives; no later trained
-weight or dense trajectory is an input. The efficient alternatives in
+storage orders. The initialization-only compiler of
+\Cref{cp:initialization-only} uses the dense initialization and training
+data, with no later trained weight or dense trajectory as input and no
+dense physical-time steps. The rollout alternatives in
 \Cref{cp:initialization} compute disposable numerical continuations from the
-initial data. Subsequent compressed evolution is an autonomous nonlinear
-system with the stated retained state in either case.
+same initial information. Subsequent compressed evolution is an autonomous
+nonlinear system with the stated retained state in either case.
 
 For Legendre and Taylor, the sufficient width is polynomial: for every
 $0<\varepsilon,\delta<1$, the stated sizes and
@@ -446,7 +456,68 @@ condition, query domains and physical optimizers are unchanged.
 
 \subsection{Efficient initialization}
 
-\begin{proposition}[Efficient initialization]
+The following computational bounds hold with $m,d,p,L,\beta,\gamma,Y$,
+the data and confidence fixed separately. Their implicit constants may
+depend on all these quantities, unlike the storage constant $C$.
+Activation envelopes and positive gap/source-domain certificates are supplied;
+their computation is not included. Nonprimitive evaluators contribute
+their actual work, descriptions and peak scratch.
+
+For finite-precision setup, each supplied real datum and real activation
+value must be available to requested absolute accuracy. Analyticity by
+itself does not supply such an evaluator. No high activation derivative,
+trained-reference value, exact rank oracle or conformal-map oracle is
+supplied to this compiler.
+
+\begin{proposition}[Initialization without a dense rollout]
+\label{cp:initialization-only}
+Under \Cref{cp:headline}, Harmonic and Taylor admit compilers for supplied
+dense matrices that take zero dense physical-time training steps. At every
+fixed confidence and sufficiently large width, they preserve the respective
+query domains, retained-coordinate bounds, complete-trajectory error $Y/n$
+and \eqref{cp:relative}. Setup bit work and peak setup memory in bits are
+both $n^{2+o(1)}$, plus the evaluator resources specified above. Sufficient
+word lengths are
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+& Taylor & Harmonic\\
+\midrule
+Maximum temporary bits
+& $O([\log(en)]^3)$
+& $O([\log(en)]^3+[\log(en)]^{3d/2+2})$\\
+Fixed retained numerical coefficient
+& $O(\log(en))$ & $O(\log(en))$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Taylor retains its finite-panel polynomial sufficient-width qualification.
+Harmonic intersects its sphere event with the growing quadrature-list gate
+\eqref{cp:initonly:harmonic-width} and retains its eventual qualification;
+neither an unchanged numerical threshold nor polynomial whole-sphere onset
+is asserted.
+\end{proposition}
+
+If supplied-value evaluations have polynomial cost in requested precision,
+with fixed evaluator constants, their inclusion preserves the stated width
+order. The coefficient bit bound does not assign finite descriptions to
+arbitrary original real data. The compiled arrays define the exact-real
+autonomous ODE: this is not a fixed-machine-precision or indefinitely
+rounded runtime guarantee, a raw-GD approximation, or a near-linear
+implicit-Gaussian compiler.
+
+The mechanism is an analytic change of clock. The admissible complex-time
+domain widens as learning slows; mapping a disk into that domain makes one
+series based at initialization sufficient. Its coefficients are computed
+directly from the initialized equations, not by subtracting nearby dense
+trajectory samples to estimate high derivatives. Weighted coefficient
+bounds control rounding, and a selection rule with a strict margin avoids
+unstable exact-rank decisions. The larger temporary series is discarded
+after it supplies the original small response space. This separates the
+work needed to discover the memory from the memory needed to learn.
+\Cref{cp:initonly:proof} gives the shared construction and full bit ledger.
+
+\begin{proposition}[Efficient rollout initialization]
 \label{cp:initialization}
 Under \Cref{cp:headline}, Harmonic and Taylor admit the following exact-real
 initializers, at every fixed confidence and sufficiently large width.
@@ -468,8 +539,7 @@ Taylor & Fresh implicit Gaussian
 \end{center}
 All four initializers preserve the corresponding retained-state bound,
 the complete-trajectory error $Y/n$, and \eqref{cp:relative}.
-The constants in this table may depend on the separately fixed
-$m,d,p,L,\beta,\gamma,Y$ and confidence. The implicit version is coupled to a
+The implicit version is coupled to a
 fresh ordinary Gaussian dense reference; it is not a subquadratic conversion
 of supplied matrices or a prescribed entrywise seed.
 \end{proposition}
@@ -477,13 +547,14 @@ of supplied matrices or a prescribed entrywise seed.
 The operation model charges scalar arithmetic, comparisons, square roots,
 elementary functions, real activation values and Gaussian samples as
 primitives. Nonprimitive evaluators add their actual work, description and
-scratch. Activation envelopes and a positive population-gap certificate are
-supplied; computing them is not included. No high activation derivatives or
+scratch, as above. No high activation derivatives or
 trained-reference values are inputs. These initializers compute through
 $T=32(m/\gamma)\log(en)$, not merely a short physical-time prefix, then
 discard their working structures. The compressed model starts at time zero.
-The original initialization-jet compiler remains an alternative without an
-efficient work bound. The proof in \Cref{cp:init:proof} and finite-order
+Unlike \Cref{cp:initialization-only}, these are rollout bounds in exact-real
+operations. The more general existence-only initialized-jet construction
+in \Cref{cp:jets} remains available separately. The proof in
+\Cref{cp:init:proof} and finite-order
 ledgers in \Cref{cp:init:sec:costs} separate all parameter dependencies,
 retained storage and setup memory. Taylor uses the polynomial source and
 accuracy gates above without an additional qualitative source threshold;
@@ -492,8 +563,9 @@ Harmonic retains its eventual source-width qualification.
 These are sufficient sizes, not optimality claims. Dense itself has
 $(L-1)n^2+n(d+1)$ weight coordinates. Data storage is additional to the
 Legendre moving-state count. Coordinate counts alone do not bound precision
-or preprocessing time; \Cref{cp:initialization} supplies separate arithmetic
-and peak-memory bounds, not a finite-precision guarantee.
+or preprocessing time. \Cref{cp:initialization} bounds exact-real rollout
+work and memory; \Cref{cp:initialization-only} additionally bounds the bit
+cost and precision of compilation, not infinite-time numerical integration.
 The finite-panel theorem makes no accuracy promise on inputs first supplied
 after initialization. Zero labels give the stationary zero predictor instead.
 The sharp literal-array cost of a frozen-top neural tangent hierarchy is
@@ -523,7 +595,8 @@ disposable numerical rollout of the dense dynamics over the training
 horizon, in the spirit of the supplied-matrix initializer of
 \Cref{cp:initialization}; the compressed model then evolves autonomously
 from time zero. The experiments therefore test the fidelity of the
-autonomous reduced learner, not setup cost. Protocols, cost measurements
+autonomous reduced learner, not setup cost or the initialization-only
+compiler of \Cref{cp:initialization-only}. Protocols, cost measurements
 and further experiments are in \Cref{cp:app:experiments}.
 
 \begin{figure}[t]
@@ -921,23 +994,27 @@ is the scientifically preferred object.
 \paragraph{Scope and the next questions.}
 Extending the complete-trajectory result to unrestricted labels or nonsmooth activations
 such as exact ReLU remains open. So do optimal state counts, practical
-finite-precision guarantees, and a similarly small Taylor construction
+finite-precision runtime guarantees, and a similarly small Taylor construction
 supporting arbitrary inputs first supplied after setup. The theorem does
 not establish improved risk against unknown labels; the experiments in
 \Cref{cp:experiments} are finite-width evidence under their stated
 protocols, not certificates of its asymptotic exponents.
 
 Retained state and the work needed to construct it are distinct.
-Initialization derivatives establish that later trained weights need not
-be supplied to the compiler. The efficient alternatives in
-\Cref{cp:initialization} instead compute and discard numerical
-continuations from the initial data. At fixed problem parameters their
-work is quadratic in width times a polylogarithm for supplied matrices,
-or linear in width times a polylogarithm for a fresh implicitly sampled
-Gaussian reference. The latter is not a subquadratic conversion of an
-arbitrary supplied dense matrix. These are exact-real arithmetic bounds,
-not a claim of automatic practical speedup. They make the representation
-constructive without conflating a small learner with free preparation.
+\Cref{cp:initialization-only} closes the gap between initialization-only
+information and efficient preparation: it compiles the selected models in
+$n^{2+o(1)}$ bit work and peak bit memory without a dense rollout, with
+the stated evaluator qualification. The larger temporary coefficient
+calculation is not retained by the learner. This is a finite-precision
+setup theorem, not evidence that the compiler is practical at a given width.
+The separate rollout alternatives in \Cref{cp:initialization} have
+exact-real work quadratic in width times a polylogarithm for supplied
+matrices, or linear in width times a polylogarithm for a fresh implicitly
+sampled Gaussian reference. The latter is neither a subquadratic conversion
+of arbitrary supplied matrices nor a finite-bit near-linear compiler.
+Together these results distinguish small dynamical memory, its preparation,
+and its subsequent numerical simulation rather than treating any of them
+as free.
 
 \bibliographystyle{plain}
 \bibliography{references}

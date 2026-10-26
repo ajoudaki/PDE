@@ -15,6 +15,10 @@ geometry-preserving selection and one corrected nonlinear optimizer; only
 their finite source bases differ (\Cref{cp:selected-section}). Numerical
 source construction and a two-direction Gaussian sampler prove
 \Cref{cp:initialization} (\Cref{cp:init:proof}).
+An origin-based clock, rounded coefficient arithmetic and stable selection
+then give the initialization-only finite-bit compiler of
+\Cref{cp:initialization-only} (\Cref{cp:initonly:proof}), reusing the same
+source spaces and nonlinear comparison.
 \Cref{sec:nonlinear-learning-proof} proves the nonlinear feature-learning
 theorem. A last-layer innovation and a deterministic analytic estimate give
 a dense lower bound at a training input, and \Cref{cp:assembly} combines
@@ -29,14 +33,15 @@ records the experimental protocols and additional experiments, and
 \input{compact_width}
 \input{compact_selected}
 \input{compact_initialization}
+\input{compact_initialization_only}
 \input{compact_feature_learning}
 
 \section{Assembly of the headline theorem}
 \label{cp:assembly}
 \begin{proof}[Proof of \Cref{cp:headline}]
 The preceding constructions provide the stated retained counts and the
-initialization-jet provenance alternative; the efficient alternatives have
-their own execution proofs. Here we first verify the original asymptotic
+initialization-jet provenance alternative; the efficient rollout and
+initialization-only compilers have their own execution proofs. Here we first verify the original asymptotic
 comparison with actual dense variability, not an upper certificate. The
 quantitative width refinement uses its separately proved finite dense lower
 bound rather than claiming polynomial onset for the sharper coefficient
