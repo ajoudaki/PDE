@@ -28,15 +28,96 @@ or making labels grow with width does not answer that target.
 Only theoretical analysis and bounded proof checking are performed. No
 simulation, empirical search, promotion or Git commit is authorized or done.
 
+On 2026-10-13 the user explicitly enlarged the activation-search branch to
+allow smooth activations outside the bounded-complex-strip class and different
+nonlinear activations in the two hidden layers. The result immediately below
+uses that permission. The original compression-class contract above is not
+silently enlarged, and no compression theorem is changed.
+
 ## Current results
+
+### Three-input positive resolution by a fixed activation pair, 2026-10-13
+
+The current headline and exact scope are in
+[THREE_INPUT_RESOLUTION_20261013.md](THREE_INPUT_RESOLUTION_20261013.md).
+For the explicitly authorized activation-search question, the positive
+terminal outcome is now proved: a single fixed nonlinear activation pair
+gives exponential fitting for **every three pairwise nonparallel sphere
+inputs and every fixed label vector**, without a small-label bound or input
+linear-independence requirement.
+
+The activations are
+\[
+ \phi_1(z)=
+ \frac{\int_0^z e^{-e^{s^4}}\,ds}{\int_0^\infty e^{-e^{s^4}}\,ds},
+ \qquad \phi_2(z)=z+\arctan z.
+\]
+Both derivatives are strictly positive at every finite real argument.
+All dense weight blocks train with the unchanged canonical mobilities
+\((n,1,n)\), independent Gaussian hidden initialization, and exactly zero
+initial readout. No layer or selected coefficient is frozen.
+
+For each fixed admissible dataset there is \(c>0\), independent of width
+and time, such that with probability tending to one,
+\[
+ \mathcal L_n(t)\le\mathcal L_n(0)e^{-ct}\qquad(t\ge0).
+\]
+At every finite width on the same event, all parameters converge to finite
+limits and the limiting predictions equal the labels. The constants may be
+extremely unfavorable. This is not a guarantee for every initialization or
+for every finite width.
+
+The complete proof is
+[THREE_POSITIVE_ACTIVATION_20261013.md](THREE_POSITIVE_ACTIVATION_20261013.md).
+It protects a positive fraction of naturally sampled first-layer features
+by a stopped-row estimate; the activation's very fast derivative tail
+overcomes the trajectory bound for arbitrary fixed label size. The
+cohort radius is fixed from data and labels before width grows. This gives
+a high-probability event, not an engineered or asymptotically rare
+initialization basin.
+
+The full isolated reconstruction passed:
+[THREE_POSITIVE_ACTIVATION_CHECK_20261013.md](THREE_POSITIVE_ACTIVATION_CHECK_20261013.md).
+It also verifies the time-zero exponential corollary in the headline.
+A separate check of the stopping argument, rate, and quantifiers is
+[THREE_STRICT_TAIL_RATE_CHECK_20261013.md](THREE_STRICT_TAIL_RATE_CHECK_20261013.md).
+The root read and reconstructed the full proof and these checks.
+
+Actual feature learning is additionally established in
+[THREE_ACTIVATION_FEATURE_MOTION_20261013.md](THREE_ACTIVATION_FEATURE_MOTION_20261013.md):
+for every fixed nonzero label vector and every \(n\ge3\), both hidden feature
+matrices have nonzero second time derivatives almost surely, while their
+first derivatives vanish at zero readout. This is a finite-width nonzero-motion
+statement, not an asserted uniform lower bound on normalized displacement.
+The root and the isolated reviewer reconstructed this lemma as well; the
+supplemental verdict is recorded in the same full check linked above.
+
+**Boundary:** the first activation is entire and has bounded derivatives on
+the real line, but not on any horizontal complex strip. Thus this resolves
+the newly authorized smooth-activation search, not tanh/tanh or the original
+bounded-strip activation/compression question. No existing small-label
+compression hypothesis is removed. The prior tanh landscape and
+convergence-or-escape results below retain their narrower conclusions.
+
+The parallel negative searches are recorded in
+[THREE_NEGATIVE_ACTIVATION_20261013.md](THREE_NEGATIVE_ACTIVATION_20261013.md)
+and [THREE_RATE_BOUNDARY_20261013.md](THREE_RATE_BOUNDARY_20261013.md);
+their unproved reachability or sign premises are not negative counterexamples.
+The preliminary exactly saturated construction is checked in
+[THREE_SATURATED_RATE_CHECK_20261013.md](THREE_SATURATED_RATE_CHECK_20261013.md);
+the final theorem above instead has strictly positive activation derivatives.
+All checks are internal, not promotion or formal verification. No
+experiments, staging, commit, or maintained-book change was performed.
 
 ### Stronger positive push: arbitrary input triangles, 2026-10-11
 
 The new synthesis is
 [POSITIVE_PUSH_RESULT.md](POSITIVE_PUSH_RESULT.md). The two requested
-terminal outcomes remain open: unconditional arbitrary-label Gaussian
-fitting, or a fixed-data nonfitting event whose probability stays positive
-as width grows. This continuation does not change the integrated
+terminal outcomes in the tanh/original bounded-strip setting remain open:
+unconditional arbitrary-label Gaussian fitting, or a fixed-data nonfitting
+event whose probability stays positive as width grows. The newly authorized
+broader activation-search branch is resolved by the 2026-10-13 theorem above.
+This earlier continuation does not change the integrated
 compression result, its small-label assumption, or the maintained book.
 
 There is a new deterministic landscape theorem. For the fully trained
