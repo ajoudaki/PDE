@@ -1,0 +1,406 @@
+\documentclass[aspectratio=169,12pt]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs}
+\usetheme{default}
+\usecolortheme{dove}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize items}[circle]
+\setbeamercolor{background canvas}{bg=white}
+\setbeamercolor{normal text}{fg=black,bg=white}
+\setbeamercolor{frametitle}{fg=black}
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamersize{text margin left=8mm,text margin right=8mm}
+\newcommand{\currenttime}{}
+\newcommand{\slidetime}[1]{\gdef\currenttime{#1}}
+\newcommand{\talknotes}[1]{}
+\newcommand{\scope}[1]{\par\vspace{2mm}{\footnotesize\color{black!75}#1\par}}
+\newcommand{\placeholder}[1]{\par\vspace{3mm}\noindent\fcolorbox{black!30}{black!3}{\parbox{0.95\linewidth}{\footnotesize\textbf{Visual placeholder:} #1}}\par}
+\setbeamertemplate{footline}{%
+  \leavevmode\hbox to \paperwidth{\hspace{8mm}\scriptsize Content draft\hfill\currenttime\hspace{6mm}\insertframenumber/\inserttotalframenumber\hspace{8mm}}\vspace{2mm}}
+\title{What must a model remember to keep learning?}
+\subtitle{Compressing Global Dynamics of Deep Nonlinear Feature Learning}
+\author{Amir Joudaki \and Thomas Hofmann}
+\date{Sample talk: 24 minutes + 1 minute buffer}
+\hypersetup{pdftitle={Compression of learning: content draft},pdfauthor={Amir Joudaki and Thomas Hofmann}}
+
+\begin{document}
+
+\begin{frame}{What must a model remember to keep learning?}
+\slidetime{0:00--1:30}
+\textbf{How does a model learn?}
+\begin{itemize}
+\item Past training is written into its present weights.
+\item How much of that record must learning carry forward?
+\end{itemize}
+\placeholder{Training history $\longrightarrow$ present state $\longrightarrow$ future learning. How small can the present state be?}
+\vfill
+{\small\textit{Compressing Global Dynamics of Deep Nonlinear Feature Learning}\par
+Amir Joudaki and Thomas Hofmann}
+\end{frame}
+\talknotes{
+How does a model learn?
+
+We can write an equation for every weight. That tells us how to simulate the system. But understanding a dynamical system also means identifying which information governs its future.
+
+The network's present weights already contain the consequences of its past training. It does not need to consult a recording of all its previous weights. The question is whether this present record is unnecessarily large.
+
+Could a much smaller state retain enough information to continue the same learning process?
+
+That is our motivation for compression. If we can discard most of the microscopic description while preserving how learning unfolds, we have identified a smaller set of quantities in which to study learning itself.
+
+\textit{Delivery: Pause after the opening question. Point to the present state, rather than the history, when asking what can be compressed.}
+}
+
+\begin{frame}{Predicting now and continuing to learn}
+\slidetime{1:30--3:00}
+\begin{itemize}
+\item Same predictions now; different responses to training.
+\item Preserve the complete \textbf{prediction trajectory}.
+\item The compact state determines its own next update.
+\end{itemize}
+\placeholder{Two predictors agree at one instant and then diverge. Dense and compressed learners stay close throughout training.}
+\vfill
+\scope{The promise is conditional on a fixed training task, protocol, and query domain.}
+\end{frame}
+\talknotes{
+A model's current predictions do not determine how those predictions will change. Two parameter configurations can agree on the inputs we observe and still respond differently to the next training update.
+
+So compressing a fitted function does not answer our question.
+
+We want a compact learner: a state that computes its current responses, uses them to update itself, and keeps following the dense network throughout training, including its fitted limit.
+
+This also makes the scientific question precise. We fix the training problem and training protocol, and specify which inputs we promise to answer. Within that contract, how much state is sufficient?
+
+The target is the complete prediction trajectory. We do not require a reconstruction of every dense weight or every individual neuron.
+
+\textit{Visual cue: Contrast agreement at a point with agreement along an evolving curve. The reduced learner needs no live dense reference after setup.}
+}
+
+\begin{frame}{Keep depth, nonlinearity, and feature learning}
+\slidetime{3:00--5:00}
+\begin{itemize}
+\item Kernel theories give simple learning dynamics.
+\item Population and response theories retain feature adaptation.
+\item Can one finite dense learner have a \textbf{small autonomous state}?
+\end{itemize}
+\placeholder{Two width-$n$ hidden layers, linked by an $n\times n$ interaction matrix. Depth introduces a quadratic interface.}
+\vfill
+\scope{Reference: fully connected network; Gaussian hidden weights; zero readout; square-loss gradient flow in the paper's scaling. Any fixed depth with at least two hidden layers.}
+\end{frame}
+\talknotes{
+We already have powerful mathematical descriptions of learning.
+
+Kernel theory gives clean prediction dynamics with fixed features. Mean-field theory, tensor programs, and dynamical response theories describe regimes with feature adaptation. Deep-linear models reveal rich learning dynamics and sometimes admit exact reduced descriptions.
+
+Our target brings three ingredients together: depth, nonlinear dependence on the input, and feature learning that persists as width grows.
+
+Depth creates a concrete difficulty. With one hidden layer and fixed input dimension, each neuron has a fixed number of incoming coordinates. Between two wide hidden layers, we have a width-by-width interaction matrix.
+
+Describing that matrix by an operator or an evolving distribution is valuable. But we still need to exhibit a small finite state that can advance the learner.
+
+We study a fully connected network with Gaussian hidden weights, zero initial readout, and a specified gradient flow. The reference is one ordinary finite dense realization.
+
+\textit{Emphasis: The contribution is the combination of guarantees, not priority for feature learning, closed equations, or trajectory matching individually.}
+}
+
+\begin{frame}{A small state follows the complete prediction trajectory}
+\slidetime{5:00--7:30}
+{\small Dense width $n$; input dimension $d$; all other problem parameters fixed.}
+\vspace{2mm}
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Method & Promised inputs & \textbf{Total retained coordinates}\\
+\midrule
+Taylor & Declared finite panel & $O((\log n)^3)$\\[1mm]
+Harmonic & Entire input sphere & $O((\log n)^{3d+2})$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\vspace{-2mm}
+\[
+\frac{\text{compression error}}{\text{independent-dense discrepancy}}
+\xrightarrow[n\to\infty]{\mathbb P}0
+\]
+{\small Both errors maximize over promised inputs and all training times, including the fitted limit. Evolution is autonomous after setup.}
+\vfill
+\scope{Analytic activations; positive initial feature-Gram gap; sufficiently small labels fixed independently of width. Exact-real counts include fixed arrays and workspace.}
+\end{frame}
+\talknotes{
+Here is the main result.
+
+For this deep nonlinear training system, a state growing quadratically with width can be replaced by an autonomous state growing only as a power of the logarithm of width.
+
+Taylor makes a promise on inputs declared during setup. Those include passive query inputs whose labels are never supplied. Harmonic makes the broader promise of covering the entire input sphere.
+
+These are total retained-state counts. They include fixed coefficients and working arrays, as well as evolving coordinates.
+
+The accuracy benchmark is also important. Independently initialized dense networks disagree. Our compressed learner follows its particular dense reference with error that becomes negligible compared with that actual disagreement.
+
+Both errors cover the complete prediction trajectory, including the fitted limit. This is a comparison between trajectory norms, rather than a ratio asserted at each individual time.
+
+The strongest restriction is a conservative small-label condition. The labels remain fixed as width grows; we are not making the learning signal disappear by shrinking the labels with width. The experiments will test what happens far outside this sufficient condition.
+
+\textit{Delivery: Explain the two query promises, then the fraction. Do not read the asymptotic exponents aloud in detail.}
+}
+
+\begin{frame}{Feature learning survives the reduction}
+\slidetime{7:30--9:00}
+\begin{itemize}
+\item Compressed predictions separate from \textbf{every affine predictor}.
+\item They separate from the reference's \textbf{frozen initial kernel}.
+\item Every dense hidden layer changes its features.
+\end{itemize}
+\vspace{4mm}
+\textbf{The certified signals persist as width grows.}
+\placeholder{Three properties: depth, a nonlinear input--output map, and changing hidden features.}
+\vfill
+\scope{Early-time certificates under additional nondegeneracy assumptions. The approximation guarantee extends through fitting.}
+\end{frame}
+\talknotes{
+A small state would tell us less if the learning process had collapsed to a simpler regime.
+
+We therefore test nonlinear prediction and feature learning separately.
+
+The compressed predictor separates from every affine function of the input. It also separates from the dense reference's own frozen initial-kernel predictor. With our zero initial readout, that frozen-kernel predictor is exactly what we get by training only the readout on the initial features.
+
+Meanwhile, every hidden layer of the dense reference changes its features.
+
+Under the additional assumptions, these effects have lower bounds that remain positive at fixed early times as width grows. Their magnitude can depend on the problem, but width does not erase them.
+
+These are early-time activity certificates. The compression guarantee extends throughout training and through fitting.
+
+Now the central question becomes: why is such a reduction possible?
+
+\textit{Assumption detail if needed: Each activation is nonaffine; no two training inputs are parallel or antiparallel. Taylor may add at most four predeclared unlabeled witness inputs.}
+}
+
+\begin{frame}{Weights accumulate forward--backward interactions}
+\slidetime{9:00--10:45}
+\begin{itemize}
+\item \textbf{Forward:} how the network represents an input.
+\item \textbf{Backward:} how changes propagate toward the output.
+\item Updates accumulate their error-weighted interactions.
+\end{itemize}
+\vspace{4mm}
+\textbf{The matrix records a history of interactions.}
+\placeholder{Forward and backward streams meet at a layer interface. Each training instant deposits a contribution into the learned matrix.}
+\end{frame}
+\talknotes{
+Look at what training actually writes into a hidden weight matrix.
+
+Each update pairs activity arriving from the layer below with a backward response arriving from the layer above, weighted by the current training error. Over time, the learned part of the matrix accumulates these encounters.
+
+This gives us another way to describe what the matrix remembers. We can study the response histories that generate its updates, and the interactions between those histories.
+
+There is a useful connection to the way physics searches for reduced descriptions. For a complicated material, we might seek a few evolving internal variables that preserve how it responds to being driven.
+
+Here we can identify the candidate memory directly: the forward and backward responses that write the learning dynamics.
+
+The important question becomes how complicated those responses actually are.
+
+\textit{Visual cue: Turn attention from individual matrix entries to the two response streams. The analogy is only an organizing picture, not an extra theorem.}
+}
+
+\begin{frame}{Regular histories need few memory coordinates}
+\slidetime{10:45--12:45}
+\begin{itemize}
+\item Represent both response histories using shared modes.
+\item Update their moments as learning proceeds.
+\item Shared orthogonality cancels mixed approximation errors.
+\end{itemize}
+\placeholder{Retained and omitted modes on each side. In accumulated pairings, the two mixed terms vanish; the remaining error pairs the two omitted parts.}
+\vfill
+\scope{Legendre illustrates this memory reduction. It reduces moving state while retaining the fixed dense mixers.}
+\end{frame}
+\talknotes{
+Imagine two long recordings with structured, regular shapes. Instead of storing every instant, we represent each recording through a collection of history moments.
+
+There is a particularly useful reason to represent the two histories in the same modes.
+
+When we compute their accumulated interaction, retained modes on one side are orthogonal to omitted modes on the other. The two mixed contributions cancel. The remaining approximation error involves information omitted from both histories.
+
+So preserving their shared structure gives us a stronger approximation than treating the two errors independently.
+
+Legendre makes this idea concrete. Its memory variables keep being updated by the reconstructed learner's own responses. The learner reads its memory, produces new responses, and writes those responses back into memory.
+
+This reduces the moving matrix information substantially. It still keeps every neuron and the initialized dense mixers, so it does not yet deliver the polylogarithmic total-state result.
+
+For that, we need to understand the geometry across neurons as well. These are shared structural insights; Harmonic and Taylor are not literally a second compressor applied to a Legendre runtime.
+}
+
+\begin{frame}{Preserve response interactions on fewer coordinates}
+\slidetime{12:45--14:45}
+\begin{itemize}
+\item Relevant responses admit a small common representation.
+\item Select neuron coordinates; calibrate their interactions.
+\item Keep nonlinear activations in the evolving learner.
+\end{itemize}
+\placeholder{A wide response family, selected neuron coordinates, and a small interaction metric. After setup, only the compact nonlinear learner remains.}
+\vfill
+\scope{Taylor and Harmonic share a custom nonlinear dynamics. The selected model is not ordinary training of a narrower dense network.}
+\end{frame}
+\talknotes{
+The proof establishes that the relevant response families, including the actions of the initialized matrices, can be approximated in a small common space.
+
+The difficult point is to control how intricate these families become during training and as width grows. Analytic regularity gives rapidly improving approximations. With its width dependence accounted for, the accuracy we need can be achieved using a number of coordinates that grows polylogarithmically.
+
+We then select actual neuron coordinates and equip them with a calibrated inner product that preserves the relevant interactions.
+
+Selection matters because the activation acts on each coordinate separately. Arbitrarily mixing neurons would generally change what applying the nonlinearity means.
+
+Harmonic and Taylor use different source spaces for their different input promises, but share this compact nonlinear dynamics.
+
+This is a specially constructed learner, with small matrices, interaction metrics, and a corrected readout. Its features and backward responses continue changing. Once its initial arrays have been built, the large construction machinery is discarded.
+
+\textit{Delivery: Describe calibration as preserving the overlaps that the update needs. Do not suggest that individual neurons are identical or that every dense matrix has low rank.}
+}
+
+\begin{frame}{The compact learner must control its own feedback}
+\slidetime{14:45--16:45}
+\begin{itemize}
+\item Approximation changes responses and future updates.
+\item Preserve the stabilizing structure of training.
+\item Bound amplification by remaining learning activity.
+\end{itemize}
+\vspace{3mm}
+\textbf{Infinite time can contain finite total updating.}
+\placeholder{Dense and compressed feedback loops. Physical time continues; accumulated learning activity approaches a finite ceiling.}
+\scope{Compress the responses. Preserve their interactions. Control the feedback.}
+\end{frame}
+\talknotes{
+The decisive step is showing that the reduced system remains faithful while producing its own future.
+
+A small error in a response changes the next update. That changes future responses. We therefore have a feedback problem.
+
+A generic error estimate treats every feedback term as potentially destabilizing. It can produce a bound that grows exponentially with time, which cannot explain fidelity through convergence.
+
+Our comparison preserves the stabilizing sign of the training dynamics. In the selected model, a readout correction also maintains consistency between training predictions and the evolving errors, allowing a leading feedback term to cancel.
+
+The remaining amplification is governed by how much learning activity remains. Under the theorem's assumptions, the residual decays and total residual-driven activity is finite.
+
+Physical time can continue forever while the amount of additional updating becomes arbitrarily small.
+
+Those are the three ideas to remember: compress the responses, preserve their interactions, and control the feedback. Together they turn a small response representation into an autonomous learner.
+
+\textit{Visual cue: The discrepancy remains bounded; do not draw it necessarily converging to zero.}
+}
+
+\begin{frame}{Faithful dynamics beyond the proved label regime}
+\slidetime{16:45--19:15}
+{\small Width-4096 dense references; unit-scale labels.}
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Task & Taylor learned count & Error below dense-seed discrepancy\\
+\midrule
+Sphere & About $1/46$ of dense & About $4\times$ smaller\\
+Digits & About $1/15$ of dense & About $8\times$ smaller\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small Including fixed arrays: approximately \textbf{4--12$\times$ less total storage}.}
+\placeholder{Accuracy versus learned storage, with independent-dense benchmark and narrow-dense, low-rank, and frozen-feature controls. Optional trajectory reveal.}
+\vfill
+\scope{Endpoint at $t=32$; 8 training and 30 predeclared unlabeled query inputs; 3 coupled references. Sources use a disposable dense rollout; reduced evolution is autonomous.}
+\end{frame}
+\talknotes{
+The theory has a conservative small-label condition. Here we use unit-scale labels.
+
+First, read the dotted line in the planned accuracy figure. It measures disagreement between independently initialized dense networks. The vertical axis measures disagreement with the coupled dense reference, rather than prediction error against ground-truth labels.
+
+Taylor falls below the dense-seed benchmark on both tasks with a small fraction of the learned coordinates.
+
+Small dense networks at the learned sizes used by Taylor remain above the benchmark. The tested low-rank and frozen-feature controls also remain well above it. The representation and its dynamics matter; reducing the parameter count alone does not reproduce this result.
+
+Fixed arrays are additional to the plotted learned count. Including them, the reported total-storage reduction is about four- to twelve-fold.
+
+The trajectory figure also shows fidelity across the recorded training times for selected configurations.
+
+One setup detail is essential: these response spaces were built using a disposable dense rollout. The compressed model then restarted from time zero and evolved autonomously. These experiments test the fidelity of the reduced learner. This implementation is slower than dense training.
+
+\textit{Figure references: paper/figures/exp\_accuracy.pdf; optional exp\_trajectory.pdf. Small-dense and low-rank controls are compared with the first reference; do not imply every control averages three coupled references.}
+}
+
+\begin{frame}{More width, slowly growing memory}
+\slidetime{19:15--21:00}
+\begin{itemize}
+\item Dense width: \textbf{512 $\longrightarrow$ 16,384}.
+\item Dense learned state: approximately \textbf{1,000$\times$ growth}.
+\item Taylor learned state: approximately \textbf{5--6$\times$ growth}.
+\end{itemize}
+\placeholder{Learned storage versus dense width. The dense curve rises steeply; the smallest passing Taylor models grow much more slowly.}
+\vfill
+\scope{Criterion: worst recorded trajectory error below independent-dense discrepancy. Three seeds per width, 65 recorded times. Learned coordinates shown; fixed arrays and setup are additional.}
+\end{frame}
+\talknotes{
+Now increase the width of the dense reference.
+
+This is a demanding comparison because wider independent dense networks become closer to each other. The compression must become more accurate to stay below their discrepancy.
+
+For each width, we select the smallest tested model that meets that criterion over the recorded trajectory.
+
+Across this range, the dense parameter count increases about a thousandfold. Taylor's learned state increases about fivefold on the circle and sixfold on digits.
+
+At the largest width, its learned count is roughly a thousandth of the dense count.
+
+Five doublings do not determine an asymptotic logarithmic exponent. The direct observation is already striking: maintaining fidelity to an increasingly wide network requires much less additional evolving state than the dense parameterization suggests.
+
+\textit{Figure reference: paper/figures/exp\_storage.pdf. Avoid centering the fitted logarithmic exponents; these are descriptive finite-range fits.}
+}
+
+\begin{frame}{What does the retained state reveal about learning?}
+\slidetime{21:00--22:30}
+\begin{itemize}
+\item Which retained interactions govern feature formation?
+\item How far does the mechanism extend?
+\item How small can a sufficient state become?
+\end{itemize}
+\vspace{4mm}
+\textbf{One sufficient memory, with its mechanism still to explore.}
+\placeholder{Enlarge the compact state; highlight interactions and time scales as objects for investigation.}
+\vfill
+\scope{Open: general label scales; exact ReLU; finite precision; optimal state size.}
+\end{frame}
+\talknotes{
+We have constructed one sufficient state. We have not identified the unique or smallest one, and its coordinates do not automatically come with a semantic interpretation.
+
+But we now have a smaller dynamical system in which to ask mechanistic questions.
+
+Which interactions between forward and backward responses organize representation formation? Which memory components matter at different stages of learning? Can a further reduction expose a simpler mechanism?
+
+There are also clear extension questions. The theorem does not yet cover unrestricted labels or exact ReLU. Practical precision and construction cost need their own analysis.
+
+The experiments suggest that the mechanism can survive beyond the conservative theorem regime. Understanding that gap is itself a scientific opportunity.
+}
+
+\begin{frame}{A smaller state in which to understand learning}
+\slidetime{22:30--24:00}
+\textbf{What must a model remember to keep learning?}
+\vspace{3mm}
+\begin{itemize}
+\item Deep nonlinear feature learning survives.
+\item Total retained state can be polylogarithmic in width.
+\item Autonomous predictions remain faithful through fitting.
+\end{itemize}
+\vspace{4mm}
+\textbf{A compact state preserving response interactions can suffice.}
+\placeholder{Return to the opening picture: the large parameter state now has a small autonomous companion following its prediction trajectory.}
+\end{frame}
+\talknotes{
+We began with a question about understanding learning: what information must the system carry forward?
+
+For this canonical deep nonlinear setting, we can give a constructive answer. A compact state can preserve the relevant response interactions and continue the learning process autonomously.
+
+It follows a particular finite dense network, through fitting, at an accuracy finer than the discrepancy between independent dense runs. And the behavior it preserves includes nonlinear feature learning.
+
+This establishes a separation between the size of the microscopic parameterization and the size of a sufficient dynamical description.
+
+That is why I regard the result as a foundational step. It gives us a smaller state in which to investigate how learning happens.
+
+The next question is which interactions inside that state explain the formation of a representation.
+
+\textit{Delivery: Finish here. The planned talk ends at 24 minutes, leaving one minute of breathing room within a 25-minute slot.}
+}
+
+\end{document}
