@@ -1,0 +1,2248 @@
+{
+  "sample": "C22",
+  "packet_sha256": "a9f4926de09656a4d684353eb09313f1e0f0a3b5e19fbd3f008f61f38bee0027",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "substantive_user_indices": [
+      2,
+      10,
+      12,
+      18,
+      22,
+      26,
+      31,
+      35,
+      41,
+      46,
+      48,
+      55,
+      61,
+      68,
+      75,
+      77,
+      79,
+      87,
+      90,
+      93,
+      96,
+      98,
+      105,
+      108,
+      110,
+      115,
+      121,
+      123,
+      127,
+      129,
+      131,
+      133,
+      135,
+      138,
+      141,
+      144,
+      146,
+      153,
+      157,
+      159,
+      161,
+      164,
+      167,
+      169,
+      171,
+      174,
+      181,
+      189,
+      195,
+      202,
+      210,
+      217,
+      219,
+      227,
+      234,
+      240,
+      246,
+      254,
+      256,
+      265,
+      270,
+      273,
+      275,
+      279,
+      285,
+      291,
+      294,
+      297,
+      299,
+      301,
+      303,
+      306,
+      312,
+      321,
+      323,
+      325,
+      332,
+      339,
+      342,
+      347,
+      350,
+      359,
+      362,
+      370,
+      377,
+      386,
+      392,
+      395,
+      398,
+      400,
+      405,
+      410,
+      414,
+      416,
+      424,
+      426,
+      428,
+      430,
+      433,
+      435,
+      437,
+      439,
+      441,
+      443,
+      445,
+      447,
+      449,
+      451,
+      459,
+      461,
+      465,
+      472,
+      475
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      32,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      42,
+      43,
+      44,
+      45,
+      47,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      56,
+      57,
+      58,
+      59,
+      60,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      76,
+      78,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      88,
+      89,
+      91,
+      92,
+      94,
+      97,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      106,
+      107,
+      109,
+      111,
+      112,
+      113,
+      114,
+      116,
+      117,
+      118,
+      119,
+      120,
+      122,
+      124,
+      125,
+      126,
+      128,
+      130,
+      132,
+      134,
+      136,
+      137,
+      139,
+      140,
+      142,
+      143,
+      145,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      154,
+      155,
+      156,
+      158,
+      160,
+      162,
+      163,
+      165,
+      166,
+      168,
+      170,
+      172,
+      173,
+      175,
+      176,
+      177,
+      178,
+      179,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      190,
+      191,
+      192,
+      193,
+      194,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      218,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      235,
+      236,
+      237,
+      238,
+      239,
+      241,
+      242,
+      243,
+      244,
+      245,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      255,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      266,
+      267,
+      268,
+      271,
+      272,
+      274,
+      276,
+      277,
+      278,
+      280,
+      281,
+      282,
+      283,
+      284,
+      286,
+      287,
+      288,
+      289,
+      290,
+      292,
+      293,
+      295,
+      296,
+      298,
+      300,
+      302,
+      304,
+      305,
+      307,
+      308,
+      309,
+      310,
+      311,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      322,
+      324,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      333,
+      335,
+      336,
+      337,
+      338,
+      340,
+      343,
+      344,
+      345,
+      346,
+      348,
+      349,
+      351,
+      352,
+      353,
+      354,
+      355,
+      356,
+      357,
+      358,
+      360,
+      361,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      371,
+      372,
+      373,
+      374,
+      375,
+      376,
+      378,
+      379,
+      380,
+      381,
+      382,
+      383,
+      384,
+      385,
+      387,
+      388,
+      389,
+      390,
+      393,
+      394,
+      396,
+      397,
+      399,
+      401,
+      402,
+      403,
+      404,
+      406,
+      407,
+      408,
+      409,
+      411,
+      412,
+      413,
+      415,
+      417,
+      418,
+      419,
+      420,
+      421,
+      422,
+      423,
+      425,
+      427,
+      429,
+      431,
+      432,
+      434,
+      436,
+      438,
+      440,
+      442,
+      444,
+      446,
+      448,
+      450,
+      452,
+      453,
+      454,
+      455,
+      456,
+      457,
+      458,
+      460,
+      462,
+      463,
+      464,
+      466,
+      467,
+      468,
+      469,
+      470,
+      473,
+      474,
+      476,
+      477
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "Setup bodies excluded as instructed. All 40 reading pages were read fully. Initial batch output truncation affecting pages 11-12 and page 17 was repaired by full separate rereads.",
+      "Scientific assertions, historical executions and claimed reviews were treated as conversation evidence, not independently verified. No linked artifacts or external sources were consulted."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C22-001",
+      "signal_indices": [
+        10
+      ],
+      "context_before_indices": [],
+      "initial_user_index": 2,
+      "assistant_answer_indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "followup_user_index": 10,
+      "other_context_indices": [
+        11
+      ],
+      "signal_type": [
+        "clarification",
+        "clarity_request"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After an extensive report on convergence and hidden geometry, the user asked what the potential actually was and requested extreme clarity. The next answer identified ordinary loss as the potential and separated it from auxiliary geometry.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When reporting a potential or other central research object, identify it explicitly before discussing mechanisms and consequences.",
+          "future_trigger": "A research answer has several geometric quantities, but the user asked for one named object.",
+          "response_change": "Lead with the formula and a plain statement of what was and was not proved for that object.",
+          "persistence_reason": "The user needed a direct identification after a technically detailed report, suggesting a reusable presentation need.",
+          "scope": "Mathematical result reports with potentially confusable central and auxiliary objects.",
+          "uncertainty": "This does not require every later explanation to be short; the immediate problem was identification."
+        }
+      ],
+      "availability_after_index": 10,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-002",
+      "signal_indices": [
+        18
+      ],
+      "context_before_indices": [
+        11
+      ],
+      "initial_user_index": 12,
+      "assistant_answer_indices": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "followup_user_index": 18,
+      "other_context_indices": [
+        19,
+        20,
+        21
+      ],
+      "signal_type": [
+        "praise_with_target",
+        "explanation_request"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user called the extension to every separation angle great and asked for a careful explanation of the new potential.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "A clearly stated extension beyond a very narrow reference family can be valuable even while an explicitly different restriction remains open.",
+          "future_trigger": "Reporting a rigorous restricted generalization after a narrow initial theorem.",
+          "response_change": "Explain the new covered family, remaining restriction, and mechanism in recognizable terms.",
+          "persistence_reason": "The positive reaction has an identifiable target: a concrete strengthened theorem and potential.",
+          "scope": "This potential investigation; not a general preference for any particular theorem type.",
+          "uncertainty": "Praise could concern the scientific discovery rather than the response style; no permanent research objective is inferred."
+        }
+      ],
+      "availability_after_index": 18,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-003",
+      "signal_indices": [
+        22
+      ],
+      "context_before_indices": [
+        17
+      ],
+      "initial_user_index": 18,
+      "assistant_answer_indices": [
+        19,
+        20,
+        21
+      ],
+      "followup_user_index": 22,
+      "other_context_indices": [
+        23,
+        24,
+        25
+      ],
+      "signal_type": [
+        "explicit_preference",
+        "correction"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After the potential explanation introduced several scalar abbreviations, the user requested a self-contained explanation including the neural-network setup, canonical notation, and only absolutely necessary symbols.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Use a self-contained setup, canonical symbols, and a minimal auxiliary vocabulary in mathematical explanations.",
+          "future_trigger": "Explaining a neural-network theorem or potential whose formulas rely on earlier definitions.",
+          "response_change": "State the model, populations, metric and target, then define only abbreviations that materially shorten the argument.",
+          "persistence_reason": "The user gave an emphatic, directly reusable instruction about explanatory form.",
+          "scope": "Mathematical explanations, especially this neural-network closure; canonical source conventions still matter.",
+          "uncertainty": "The amount of setup should follow the requested scope rather than repeat an entire network setup in every short reply."
+        }
+      ],
+      "availability_after_index": 22,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-004",
+      "signal_indices": [
+        35
+      ],
+      "context_before_indices": [
+        30
+      ],
+      "initial_user_index": 31,
+      "assistant_answer_indices": [
+        32,
+        33,
+        34
+      ],
+      "followup_user_index": 35,
+      "other_context_indices": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "signal_type": [
+        "correction",
+        "conceptual_clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The assistant stressed a counterexample to monotone same-class attraction. The user clarified that the target was a mixed potential permitting component distances to move against their naive directions.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Do not treat failure of componentwise monotonicity as a refutation of a proposed aggregate progress principle.",
+          "future_trigger": "The user proposes a combined geometric potential while individual hidden distances exhibit contrary motion.",
+          "response_change": "Test the combined derivative and use component counterexamples to stress-test its design, rather than answering a stronger componentwise claim.",
+          "persistence_reason": "The correction distinguishes the user's intended mechanism from a tempting but different claim.",
+          "scope": "Research discussions about aggregate Lyapunov or geometric mechanisms.",
+          "uncertainty": "The user's belief about universal convergence was a research hypothesis, not a fact or durable preference."
+        }
+      ],
+      "availability_after_index": 35,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-005",
+      "signal_indices": [
+        41
+      ],
+      "context_before_indices": [
+        34
+      ],
+      "initial_user_index": 35,
+      "assistant_answer_indices": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "followup_user_index": 41,
+      "other_context_indices": [
+        42,
+        43,
+        44,
+        45
+      ],
+      "signal_type": [
+        "persistence_request",
+        "goal_correction"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After another conditional three-input result, the user asked for substantially more effort toward an actual exponentially decaying, loss-controlling potential and allowed general monotone comparisons with loss.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When a requested theorem remains conditional, keep the missing obligation central and pursue it rather than treating the conditional certificate as completion.",
+          "future_trigger": "A research objective asks for a complete convergence result but a derived certificate assumes the difficult future estimate.",
+          "response_change": "Continue independent routes against that exact estimate and report progress relative to it.",
+          "persistence_reason": "The user explicitly rejected stopping at the current proof gap.",
+          "scope": "This authorized research program, with honest stopping conditions and no promise that an open theorem must be true.",
+          "uncertainty": "The requested exponential target is task-specific and revised the broader initial allowance; it is not a standing preference for exponential rates."
+        }
+      ],
+      "availability_after_index": 41,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        46,
+        48
+      ],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-006",
+      "signal_indices": [
+        48
+      ],
+      "context_before_indices": [
+        41,
+        45
+      ],
+      "initial_user_index": 46,
+      "assistant_answer_indices": [
+        47
+      ],
+      "followup_user_index": 48,
+      "other_context_indices": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "signal_type": [
+        "correction",
+        "scope_control"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user allowed another configuration if three inputs proved problematic. The assistant immediately broadened the search; the user corrected that interpretation and retained three inputs as the primary target unless there was a reason to switch.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Treat conditional permission to broaden a research problem as a fallback, not an immediate change of target.",
+          "future_trigger": "The user says another candidate is acceptable if the current candidate has a substantive issue.",
+          "response_change": "Continue the present target and state the obstruction that would justify exercising the fallback.",
+          "persistence_reason": "The immediate correction teaches how to interpret optional flexibility without losing intent.",
+          "scope": "Research target management; subsequent explicit scope expansions override this local choice.",
+          "uncertainty": "This is not a permanent preference for three samples or two-dimensional inputs."
+        }
+      ],
+      "availability_after_index": 48,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        219
+      ],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-007",
+      "signal_indices": [
+        55,
+        61
+      ],
+      "context_before_indices": [
+        54
+      ],
+      "initial_user_index": 55,
+      "assistant_answer_indices": [
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "followup_user_index": 61,
+      "other_context_indices": [
+        62,
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      "signal_type": [
+        "praise_with_target",
+        "method_guidance"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user praised the restricted theorem, proposed perturbing a solved configuration to discover the form of missing terms, and called the resulting first-order analysis brilliant before asking it be followed through.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Engage a user-proposed proof mechanism through explicit missing interactions and sufficient estimates, rather than only agreeing that it may help.",
+          "future_trigger": "The user offers a perturbation-based design idea for an incomplete potential.",
+          "response_change": "Derive what the idea changes in the actual full dynamics, including previously unused layers, and show the remaining closure obligation.",
+          "persistence_reason": "The praise targeted concrete mathematical consequences of the proposed method.",
+          "scope": "The current research method, not a mandate to perturb every mathematical problem.",
+          "uncertainty": "Later feedback says the design step was only partially performed; praise here must not be treated as validation of the full approach."
+        }
+      ],
+      "availability_after_index": 61,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        68,
+        75
+      ],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-008",
+      "signal_indices": [
+        75
+      ],
+      "context_before_indices": [
+        67
+      ],
+      "initial_user_index": 68,
+      "assistant_answer_indices": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "followup_user_index": 75,
+      "other_context_indices": [
+        76,
+        77,
+        78,
+        79
+      ],
+      "signal_type": [
+        "correction",
+        "frustration",
+        "intent_clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The assistant supplied second-order response formulas for the existing potential. The user asked whether the point had been understood: perturbations were intended to inspire and correct the potential's form so its flow decay survives, not merely differentiate the old potential.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Distinguish analysis of an existing candidate from using that analysis to design and prove a corrected candidate.",
+          "future_trigger": "A user asks for perturbation calculations as a correction-and-inspiration stage toward a general construction.",
+          "response_change": "Expand the defect in the desired time-evolution inequality, identify terms to cancel, and construct corrections whose derivatives absorb them.",
+          "persistence_reason": "The user explicitly taught the difference and expressed frustration at a polished answer to the wrong task.",
+          "scope": "Potential design and analogous constructive research tasks.",
+          "uncertainty": "First and second response formulas remain useful ingredients; the lesson is about their role, not rejection of them."
+        }
+      ],
+      "availability_after_index": 75,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        77,
+        79
+      ],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-009",
+      "signal_indices": [
+        90
+      ],
+      "context_before_indices": [
+        78
+      ],
+      "initial_user_index": 79,
+      "assistant_answer_indices": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "followup_user_index": 90,
+      "other_context_indices": [
+        87,
+        88,
+        89,
+        91,
+        92
+      ],
+      "signal_type": [
+        "status_request",
+        "progress_calibration"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After corrected potential formulas and definitions, the user said the central missing idea still seemed unresolved and asked which strong result had actually been obtained.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Make the increase in proved problem coverage explicit; elaborate local constructions are not automatically progress on the original global claim.",
+          "future_trigger": "A long research search produces increasingly sophisticated conditional formulas without enlarging the proven initialized family.",
+          "response_change": "Lead status reports with what new cases are unconditionally settled and which original obligation remains.",
+          "persistence_reason": "The user's question directly tests substantive progress rather than formula sophistication.",
+          "scope": "Long mathematical investigations with accumulating auxiliary results.",
+          "uncertainty": "The user did not say all local results were worthless; avoid inferring that only universal theorems have value."
+        }
+      ],
+      "availability_after_index": 90,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-010",
+      "signal_indices": [
+        98
+      ],
+      "context_before_indices": [
+        97
+      ],
+      "initial_user_index": 98,
+      "assistant_answer_indices": [
+        99,
+        100,
+        101,
+        102,
+        103,
+        104
+      ],
+      "followup_user_index": 105,
+      "other_context_indices": [
+        106
+      ],
+      "signal_type": [
+        "method_guidance"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user gave a detailed plan to study extreme input configurations and hitting times in order to infer the growth order required of a hypothetical potential, separating initial learning and small-loss asymptotics.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When using limiting examples to design an unknown mathematical object, connect them to necessary scaling and keep transient delay separate from terminal rate.",
+          "future_trigger": "The user asks to infer a potential's form from extremal or nearly pathological examples.",
+          "response_change": "Analyze actual hitting times, derive only justified necessary growth, and seek matching upper estimates before calling the scaling sharp.",
+          "persistence_reason": "The interaction contains explicit methodological teaching applicable to related design problems.",
+          "scope": "This research program and analogous asymptotic design; not a standing preference for extremal-case work.",
+          "uncertainty": "The proposed configurations were suggestions, and the method's broad usefulness is a hypothesis rather than validated memory."
+        }
+      ],
+      "availability_after_index": 98,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-011",
+      "signal_indices": [
+        110
+      ],
+      "context_before_indices": [
+        104
+      ],
+      "initial_user_index": 105,
+      "assistant_answer_indices": [
+        106,
+        107,
+        109
+      ],
+      "followup_user_index": 110,
+      "other_context_indices": [
+        108,
+        111,
+        112,
+        113,
+        114
+      ],
+      "signal_type": [
+        "correction",
+        "source_boundary"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "When an acronym was not located, the assistant mentioned a historical study filename. The user clarified that the intended source was an established-book chapter and explicitly said not to look at studies.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Keep source discovery within the user's declared authoritative corpus when a name or acronym fails to match.",
+          "future_trigger": "A request refers to an established-book concept whose current chapter title may differ.",
+          "response_change": "Search current authoritative content and expanded terminology; do not substitute historical study material merely because its filename matches.",
+          "persistence_reason": "The user directly corrected the source-selection boundary.",
+          "scope": "This repository's established book and source-scoped reading tasks.",
+          "uncertainty": "The reply is an async question-answer wrapper containing direct human text; it does not establish whether the acronym identification was scientifically correct."
+        }
+      ],
+      "availability_after_index": 110,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-012",
+      "signal_indices": [
+        121
+      ],
+      "context_before_indices": [
+        114
+      ],
+      "initial_user_index": 115,
+      "assistant_answer_indices": [
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "followup_user_index": 121,
+      "other_context_indices": [
+        122
+      ],
+      "signal_type": [
+        "confusion",
+        "explicit_notation_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user said u and u_a for inputs were confusing, asked to use x, and requested the whole answer again with that notation.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Use x for neural-network inputs and retain normalization explicitly rather than introducing a second input symbol without necessity.",
+          "future_trigger": "Explaining input-indexed neural-network or closure equations.",
+          "response_change": "Write x and x_a consistently, put scaling inside formulas, and rewrite the affected explanation coherently.",
+          "persistence_reason": "The user named a concrete source of confusion and a preferred familiar convention.",
+          "scope": "Neural-network input notation, subject to explicit source notation requirements.",
+          "uncertainty": "This does not authorize silently changing the maintained book's notation contract."
+        }
+      ],
+      "availability_after_index": 121,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-013",
+      "signal_indices": [
+        123
+      ],
+      "context_before_indices": [
+        122
+      ],
+      "initial_user_index": 123,
+      "assistant_answer_indices": [
+        124,
+        125,
+        126
+      ],
+      "followup_user_index": 127,
+      "other_context_indices": [],
+      "signal_type": [
+        "self_containment_request"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After a long reformulation that still referred to earlier derivations, the user asked for a fully self-contained description of the autonomous dynamics. The assistant supplied fixed Gaussian variables, constants, initialization, state and equations.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For a complete dynamical specification, include fixed laws and initialization constants as well as evolution equations.",
+          "future_trigger": "The user asks for the complete autonomous model after several partial reformulations.",
+          "response_change": "Write one closed system whose coefficients and state can be understood without following earlier links.",
+          "persistence_reason": "The request highlights missing context across a multi-turn technical explanation.",
+          "scope": "Full model specifications; short local clarification may not need the full setup.",
+          "uncertainty": "This is partly an immediate deliverable request, so broader persistence is uncertain."
+        }
+      ],
+      "availability_after_index": 123,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-014",
+      "signal_indices": [
+        127
+      ],
+      "context_before_indices": [
+        126
+      ],
+      "initial_user_index": 127,
+      "assistant_answer_indices": [
+        128
+      ],
+      "followup_user_index": 129,
+      "other_context_indices": [
+        130,
+        131,
+        132
+      ],
+      "signal_type": [
+        "explicit_preference",
+        "presentation_guidance"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user requested phi and phi-prime notation and the most compact, elegant system description using fields or vectors and expectations or integrals instead of scattered scalar quantities.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Prefer canonical activation notation and compact structured objects that reveal the dynamics without unnecessary scalar aliases.",
+          "future_trigger": "Describing a population neural-network system with repeated activations and many auxiliary quantities.",
+          "response_change": "Define phi once, use phi-prime, and organize the state as fields/vectors/matrices with a small set of clearly connected equations.",
+          "persistence_reason": "The request describes explanatory style rather than merely a theorem to prove.",
+          "scope": "Mathematical system descriptions; do not force extreme compactness at the expense of explicit types.",
+          "uncertainty": "The phrase about phi is typo-laden; the assistant interpreted it as replacing tanh and sech-squared by phi and phi-prime."
+        }
+      ],
+      "availability_after_index": 127,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-015",
+      "signal_indices": [
+        129,
+        131
+      ],
+      "context_before_indices": [
+        126
+      ],
+      "initial_user_index": 127,
+      "assistant_answer_indices": [
+        128
+      ],
+      "followup_user_index": 129,
+      "other_context_indices": [
+        130,
+        132
+      ],
+      "signal_type": [
+        "confusion",
+        "repeated_clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After a field type R4 to R2 appeared, the user asked why that was its shape, then asked whether the two output components corresponded to input dimensions.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Explain the semantic meaning of a field's domain and output coordinates when introducing population notation.",
+          "future_trigger": "A random population field is written as a function of frozen Gaussian marks into a weight space.",
+          "response_change": "Distinguish neuron-label coordinates, input coordinates and number of training examples, with one component-level formula.",
+          "persistence_reason": "Two successive questions exposed a specific translation burden in abstract type notation.",
+          "scope": "Population-field teaching; not evidence that the user cannot understand typed notation generally.",
+          "uncertainty": "The second question is ordinary conceptual clarification; no dissatisfaction is inferred."
+        }
+      ],
+      "availability_after_index": 131,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-016",
+      "signal_indices": [
+        159
+      ],
+      "context_before_indices": [
+        152
+      ],
+      "initial_user_index": 153,
+      "assistant_answer_indices": [
+        154,
+        155,
+        156
+      ],
+      "followup_user_index": 159,
+      "other_context_indices": [
+        157,
+        158,
+        160
+      ],
+      "signal_type": [
+        "confusion",
+        "dependency_visibility"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The scalar density system separately defined velocities v1 and v2. The user thought they were unused; the assistant highlighted their position inside the transport terms and then substituted them.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Make the role of an auxiliary field visibly connected to the equation that uses it.",
+          "future_trigger": "Presenting transport equations whose named velocity appears nested inside divergence or products.",
+          "response_change": "Place the definition next to its use, explain the individual-versus-distribution interpretation, or substitute it when that makes the dependency clearer.",
+          "persistence_reason": "The user could not see how the separately defined objects participated in the system.",
+          "scope": "Teaching nested mathematical systems.",
+          "uncertainty": "The symbols were mathematically used; the issue was readability, not an established formula defect."
+        }
+      ],
+      "availability_after_index": 159,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-017",
+      "signal_indices": [
+        164
+      ],
+      "context_before_indices": [
+        160
+      ],
+      "initial_user_index": 161,
+      "assistant_answer_indices": [
+        162,
+        163
+      ],
+      "followup_user_index": 164,
+      "other_context_indices": [
+        165,
+        166
+      ],
+      "signal_type": [
+        "correction",
+        "compactness_request"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked to substitute all auxiliary quantities. After receiving very long nested integrals, the user asked for rigorous compression and elegance; the assistant used a single loss functional and its transport gradient flow.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "After eliminating aliases, recover compactness through meaningful mathematical structure rather than leaving a wall of nested expressions.",
+          "future_trigger": "A fully expanded formula has become hard to parse while the user still needs a closed description.",
+          "response_change": "Define one central functional and express the evolution through its clearly defined derivatives.",
+          "persistence_reason": "The refinement shows that eliminating notation was a means to clarity, not a demand for maximum literal expansion.",
+          "scope": "This dynamical-system explanation and analogous nested functional descriptions.",
+          "uncertainty": "The user did not explicitly assess the final functional formulation, so its success is not independently established."
+        }
+      ],
+      "availability_after_index": 164,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-018",
+      "signal_indices": [
+        167,
+        169
+      ],
+      "context_before_indices": [
+        166
+      ],
+      "initial_user_index": 167,
+      "assistant_answer_indices": [
+        168
+      ],
+      "followup_user_index": 169,
+      "other_context_indices": [
+        170
+      ],
+      "signal_type": [
+        "explicit_representation_request",
+        "confusion"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user requested the loss formula as integrals rather than expectations, then asked where mu appeared. The assistant identified the outer data measure and distinguished it from evolving populations.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When writing nested population formulas as integrals, identify every integration measure and distinguish fixed data law from moving population laws.",
+          "future_trigger": "A technical explanation contains nested expectations or several probability measures.",
+          "response_change": "Use the requested integral form and label the outer, middle and inner variables and measures directly.",
+          "persistence_reason": "The user's follow-up showed that a measure placed only at the far right was easy to miss.",
+          "scope": "This integral formulation; do not infer a universal ban on expectation notation, which the user had earlier allowed.",
+          "uncertainty": "Changing to integrals was a contextual presentation request rather than a global permanent preference."
+        }
+      ],
+      "availability_after_index": 169,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-019",
+      "signal_indices": [
+        189
+      ],
+      "context_before_indices": [
+        179
+      ],
+      "initial_user_index": 181,
+      "assistant_answer_indices": [
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188
+      ],
+      "followup_user_index": 189,
+      "other_context_indices": [
+        190,
+        191,
+        192,
+        193,
+        194
+      ],
+      "signal_type": [
+        "rejection_of_conditional_completion",
+        "scope_correction"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user explicitly rejected another conditional three-input result as hiding complexity, requested assumptions on data and prescribed initialization, allowed singular excluded configurations, and insisted on genuine independent three-point constraints.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Do not present a future-trajectory condition or a redundant sample replication as the requested unconditional extension.",
+          "future_trigger": "A convergence theorem is meant to start from prescribed initialization and add genuinely independent fitting constraints.",
+          "response_change": "State data-based exclusions, prove entry and persistence obligations, and label any remaining certificate as incomplete.",
+          "persistence_reason": "The user gave an emphatic account of why the previous result did not meet the scientific objective.",
+          "scope": "This research task; a conditional theorem may still be useful as an intermediate result or when explicitly requested.",
+          "uncertainty": "The statement that all conditional results are useless should not be generalized outside this context."
+        }
+      ],
+      "availability_after_index": 189,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        195
+      ],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-020",
+      "signal_indices": [
+        202
+      ],
+      "context_before_indices": [
+        194
+      ],
+      "initial_user_index": 195,
+      "assistant_answer_indices": [
+        196,
+        197,
+        198,
+        199,
+        200,
+        201
+      ],
+      "followup_user_index": 202,
+      "other_context_indices": [
+        203
+      ],
+      "signal_type": [
+        "praise_with_target"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked for a stronger unconditional result, received a proved moving loss-floor obstruction, called it very cool, and asked whether it transferred to the full closure.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "A rigorous negative result that tests the actual initialized dynamics can satisfy a request for substantive progress even when the desired positive theorem fails.",
+          "future_trigger": "An affirmative research target meets a concrete obstruction in the exact model.",
+          "response_change": "Pursue and clearly report the obstruction with representability, initialization and reachability scope, rather than forcing a positive claim.",
+          "persistence_reason": "The user positively reacted to a contrary result and immediately used it to direct the next investigation.",
+          "scope": "This scientific program; not a general preference for negative results.",
+          "uncertainty": "Praise may chiefly reflect the mathematical novelty rather than reporting style."
+        }
+      ],
+      "availability_after_index": 202,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-021",
+      "signal_indices": [
+        219
+      ],
+      "context_before_indices": [
+        218
+      ],
+      "initial_user_index": 219,
+      "assistant_answer_indices": [
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226
+      ],
+      "followup_user_index": 227,
+      "other_context_indices": [],
+      "signal_type": [
+        "method_guidance",
+        "scope_update"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user endorsed two negative investigations, added slow beginning versus slow end, explicitly allowed three-dimensional sphere inputs, and asked that proven protections found during failed negative searches be preserved.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "In an adversarial research search, record a proved reason a candidate cannot fail as a potentially constructive result, while separating it from mere lack of a counterexample.",
+          "future_trigger": "A proposed failure mechanism is ruled out analytically while exploring hard configurations.",
+          "response_change": "Preserve the protection lemma and state whether it establishes convergence or only excludes that mechanism.",
+          "persistence_reason": "The user explicitly requested this form of two-sided research accounting.",
+          "scope": "This proof search; dimensional expansion was explicit and superseded the earlier conditional broadening limit.",
+          "uncertainty": "The user's phrase that it practically means a positive case requires mathematical qualification; absence of a found negative is not proof."
+        }
+      ],
+      "availability_after_index": 219,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-022",
+      "signal_indices": [
+        234
+      ],
+      "context_before_indices": [
+        226
+      ],
+      "initial_user_index": 227,
+      "assistant_answer_indices": [
+        228,
+        229,
+        230,
+        231,
+        232,
+        233
+      ],
+      "followup_user_index": 234,
+      "other_context_indices": [
+        235
+      ],
+      "signal_type": [
+        "goal_refinement",
+        "nontriviality_check"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The assistant produced a positive-loss plateau caused by same-label antipodes. The user observed that this architectural impossibility was unsurprising and asked whether it was the only cause.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When the scientific target is optimization failure, distinguish a trivial representational obstruction from a compatible-data dynamical obstruction.",
+          "future_trigger": "An example plateaus because labels violate an explicit symmetry of the architecture.",
+          "response_change": "Identify the unavoidable loss floor and continue the requested necessity or compatible-data analysis rather than treating that example as the deeper resolution.",
+          "persistence_reason": "The user explicitly challenged whether the example answered the intended nontrivial question.",
+          "scope": "Research about learning failures and plateau classification.",
+          "uncertainty": "The user did not deny the example's correctness or all usefulness."
+        }
+      ],
+      "availability_after_index": 234,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-023",
+      "signal_indices": [
+        273
+      ],
+      "context_before_indices": [
+        268
+      ],
+      "initial_user_index": 270,
+      "assistant_answer_indices": [
+        271,
+        272
+      ],
+      "followup_user_index": 273,
+      "other_context_indices": [
+        274
+      ],
+      "signal_type": [
+        "correction",
+        "recency_scope"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked about the latest negative result for equal weights. The assistant illustrated an older independent-input construction, and the user corrected that they already understood it and wanted the dependent-input extension.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Answer with the latest requested extension and specify exactly which claim was extended, rather than repeating an older example.",
+          "future_trigger": "The conversation contains related existence, instability and basin results with different assumptions.",
+          "response_change": "Lead with the changed hypothesis and matching theorem; move older examples to supporting context only if needed.",
+          "persistence_reason": "The correction explicitly identified redundant repetition and the missing scope distinction.",
+          "scope": "Multi-stage technical investigations.",
+          "uncertainty": "The word negative was ambiguous across several results; clarify the actual proposition rather than assuming the label."
+        }
+      ],
+      "availability_after_index": 273,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-024",
+      "signal_indices": [
+        275
+      ],
+      "context_before_indices": [
+        274
+      ],
+      "initial_user_index": 275,
+      "assistant_answer_indices": [
+        276,
+        277,
+        278
+      ],
+      "followup_user_index": 279,
+      "other_context_indices": [],
+      "signal_type": [
+        "sanity_check",
+        "proof_discrimination"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked whether the same argument would make zero-loss basins exceptional too, explaining that such a result would reveal a weak method. The assistant compared curvature and an open fitting basin.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Use a meaningful positive control to test whether a proof mechanism genuinely distinguishes the intended bad case.",
+          "future_trigger": "A claimed exclusion or thinness theorem might apply indiscriminately to successful and failed outcomes.",
+          "response_change": "Check the same hypotheses on the successful case and explain which sign, instability or structural condition differs.",
+          "persistence_reason": "The user explicitly articulated the discriminating purpose of the sanity check.",
+          "scope": "Mathematical reviews and research arguments about basins or mechanisms.",
+          "uncertainty": "This is a methodological hypothesis inferred from one specific control, not a demand for a control in every proof."
+        }
+      ],
+      "availability_after_index": 275,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-025",
+      "signal_indices": [
+        291
+      ],
+      "context_before_indices": [
+        290
+      ],
+      "initial_user_index": 291,
+      "assistant_answer_indices": [
+        292,
+        293
+      ],
+      "followup_user_index": 294,
+      "other_context_indices": [],
+      "signal_type": [
+        "scope_check",
+        "reachability_check"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked whether any nonparallel bad states had actually been shown reachable from canonical initialization. The assistant answered no and separated existing equilibria, selected trajectories and canonical training.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "State reachability from the specified initialization separately from existence of an ambient bad state.",
+          "future_trigger": "Reporting counterexamples or bad equilibria in an initialized learning problem.",
+          "response_change": "Include an explicit status for canonical trajectory selection before implying training failure.",
+          "persistence_reason": "The user asked a targeted question about a distinction that changes the practical meaning of the result.",
+          "scope": "This deterministic population model and analogous initialized algorithms.",
+          "uncertainty": "The question itself is not evidence of dissatisfaction or a permanent research preference."
+        }
+      ],
+      "availability_after_index": 291,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-026",
+      "signal_indices": [
+        294
+      ],
+      "context_before_indices": [
+        293
+      ],
+      "initial_user_index": 294,
+      "assistant_answer_indices": [
+        295,
+        296
+      ],
+      "followup_user_index": 297,
+      "other_context_indices": [],
+      "signal_type": [
+        "completeness_check",
+        "claim_calibration"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked whether there was a comprehensive finite list of configurations with positive-measure bad basins or only partial constructions. The answer distinguished stationary loss candidates, realizable bad states and proved basin size.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Clearly label whether a classification is exhaustive, sufficient, candidate-only, or about a different object.",
+          "future_trigger": "A report uses finite enumerations or several counterexamples near an unresolved classification question.",
+          "response_change": "State what is comprehensively enumerated and which realizability, attraction or reachability claims remain unproved.",
+          "persistence_reason": "The user directly tested completeness and the difference between rigorous partial results and a full classification.",
+          "scope": "Research inventories and classification results.",
+          "uncertainty": "This does not mean partial rigorous theorems should be called guesses."
+        }
+      ],
+      "availability_after_index": 294,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-027",
+      "signal_indices": [
+        297
+      ],
+      "context_before_indices": [
+        296
+      ],
+      "initial_user_index": 297,
+      "assistant_answer_indices": [
+        298
+      ],
+      "followup_user_index": 299,
+      "other_context_indices": [],
+      "signal_type": [
+        "terminology_confusion"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked what the table phrase bad point-convergent basins are null below meant. The assistant unpacked null, point convergence and the limiting-loss threshold.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Avoid compressed technical labels without spelling out the probability event and threshold they denote.",
+          "future_trigger": "Presenting a compact theorem table with terms such as null, point-convergent or below a loss level.",
+          "response_change": "Define the event in ordinary language and distinguish probability zero from emptiness.",
+          "persistence_reason": "The user singled out unexplained shorthand that hid the theorem's meaning.",
+          "scope": "Probability and dynamical-systems explanations.",
+          "uncertainty": "One vocabulary question does not imply a general lack of mathematical background."
+        }
+      ],
+      "availability_after_index": 297,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-028",
+      "signal_indices": [
+        299
+      ],
+      "context_before_indices": [
+        296,
+        298
+      ],
+      "initial_user_index": 299,
+      "assistant_answer_indices": [
+        300
+      ],
+      "followup_user_index": 301,
+      "other_context_indices": [],
+      "signal_type": [
+        "claim_scope_clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After learning that no nonparallel positive-measure bad basin was proved, the user asked what the negative result actually was. The assistant named the universal strict-saddle claim that the construction falsified.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Name the exact proposition a counterexample disproves and avoid using negative result as shorthand for stronger training failure.",
+          "future_trigger": "A counterexample obstructs a proof route but not the desired almost-everywhere or canonical convergence claim.",
+          "response_change": "Give the falsified universal statement with initialization and measure quantifiers, alongside the still-open stronger claims.",
+          "persistence_reason": "The user's question revealed ambiguity in what the earlier negative label signified.",
+          "scope": "Mathematical counterexample reports.",
+          "uncertainty": "No user verdict on the corrected answer is available; the candidate is about the demonstrated ambiguity."
+        }
+      ],
+      "availability_after_index": 299,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-029",
+      "signal_indices": [
+        325
+      ],
+      "context_before_indices": [
+        320,
+        322
+      ],
+      "initial_user_index": 323,
+      "assistant_answer_indices": [
+        324
+      ],
+      "followup_user_index": 325,
+      "other_context_indices": [
+        326,
+        327,
+        328,
+        329,
+        330,
+        331
+      ],
+      "signal_type": [
+        "correction",
+        "counterfactual_scope"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user proposed assuming that a special input configuration reaches a bad equilibrium and testing whether tiny input noise breaks that connection. The assistant reframed it as determining which equilibria canonical training reaches; the user corrected that direct attack.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Preserve a user's conditional premise and proposed indirect proof route instead of substituting the original hard problem.",
+          "future_trigger": "The user says assume a difficult connection exists, then analyze its fragility under perturbation.",
+          "response_change": "Take the connection as a hypothesis and analyze the entire perturbed trajectory relative to its moving basin.",
+          "persistence_reason": "The immediate correction precisely distinguishes the intended conditional argument from direct reachability analysis.",
+          "scope": "Proof-search and counterfactual mechanism discussions.",
+          "uncertainty": "The premise was explicitly assumed for investigation, not established by the user or assistant."
+        }
+      ],
+      "availability_after_index": 325,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-030",
+      "signal_indices": [
+        359
+      ],
+      "context_before_indices": [
+        346
+      ],
+      "initial_user_index": 347,
+      "assistant_answer_indices": [
+        348,
+        349,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358
+      ],
+      "followup_user_index": 359,
+      "other_context_indices": [
+        350,
+        360,
+        361
+      ],
+      "signal_type": [
+        "praise_with_target"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The assistant proved a broad no-suboptimal-local-minimum theorem while also rejecting a literal fixed-direction curvature claim. The user called the result amazing and strong, then asked about higher closure orders.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "A broad proved theorem can be the valuable outcome of a user's conjecture even when its literal formulation fails.",
+          "future_trigger": "A proposed local geometric criterion is false but a natural stronger-in-consequence landscape statement can be established.",
+          "response_change": "Report the proved consequence, its exact scope and the failed literal criterion distinctly.",
+          "persistence_reason": "The praise clearly targets a substantive general result rather than agreement with every proposed argument.",
+          "scope": "This landscape investigation; not a mandate to replace user questions with other theorems.",
+          "uncertainty": "The positive reaction could be wholly scientific and gives limited evidence about general response preferences."
+        }
+      ],
+      "availability_after_index": 359,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-031",
+      "signal_indices": [
+        398
+      ],
+      "context_before_indices": [
+        394
+      ],
+      "initial_user_index": 395,
+      "assistant_answer_indices": [
+        396,
+        397
+      ],
+      "followup_user_index": 398,
+      "other_context_indices": [
+        399,
+        400
+      ],
+      "signal_type": [
+        "confusion",
+        "direct_answer_request"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked whether the modified noisy theorem really implied zero loss at infinite time. After a long answer on time conventions, the user said there had been no clear yes or no. A short scoped yes followed, and the user replied that they now understood.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Lead a binary theorem-status question with a direct answer and the minimum scope qualification, then explain caveats.",
+          "future_trigger": "The user asks whether a stated process unconditionally converges or not.",
+          "response_change": "Begin yes for this algorithm or not proved for that flow, without burying the answer in timing subtleties.",
+          "persistence_reason": "The correction and subsequent understanding identify a concrete successful presentation change.",
+          "scope": "Binary scope or guarantee questions; never remove necessary distinctions between algorithms.",
+          "uncertainty": "The user did not ask for all mathematical explanations to be yes/no or terse."
+        }
+      ],
+      "availability_after_index": 398,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        400
+      ],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-032",
+      "signal_indices": [
+        405
+      ],
+      "context_before_indices": [
+        399
+      ],
+      "initial_user_index": 400,
+      "assistant_answer_indices": [
+        401,
+        402,
+        403,
+        404
+      ],
+      "followup_user_index": 405,
+      "other_context_indices": [
+        406,
+        407,
+        408,
+        409,
+        410,
+        411,
+        412,
+        413
+      ],
+      "signal_type": [
+        "correction",
+        "consolidation_scope"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user requested the main established results with superseded versions removed. The assistant listed only the latest study and omitted older landscape, instability and basin theorems. The user identified those important omissions and asked whether they had been missed.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Consolidate the full authorized investigation, removing genuinely superseded statements rather than excluding older work by recency.",
+          "future_trigger": "The user asks for the complete surviving result inventory after a long multi-stage research conversation.",
+          "response_change": "Check earlier headline theorems, compare hypotheses before declaring supersession, and account for all important independent results.",
+          "persistence_reason": "The user explicitly corrected a narrow recap that omitted valued earlier results.",
+          "scope": "Summarizing this authorized conversation; do not infer permission to cross separate study boundaries in a differently scoped task.",
+          "uncertainty": "The later full-accounting request at 410 reinforces completeness but is the same correction episode."
+        }
+      ],
+      "availability_after_index": 405,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        410
+      ],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-033",
+      "signal_indices": [
+        424
+      ],
+      "context_before_indices": [
+        415
+      ],
+      "initial_user_index": 416,
+      "assistant_answer_indices": [
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "followup_user_index": 424,
+      "other_context_indices": [
+        425
+      ],
+      "signal_type": [
+        "correction",
+        "requested_variable"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user requested a speed guarantee in time. After a theorem mainly in proposal count k, the user asked for the relation between k and t and said they wanted loss for a given t.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Express a requested convergence guarantee in the user's requested clock and make any count-to-time assumptions explicit.",
+          "future_trigger": "A rate proof counts proposals or successful stages while the question asks for physical or elapsed time.",
+          "response_change": "Give L(t) directly, define the exact schedule and distinguish assigned proposal duration from the original physical gradient-flow clock.",
+          "persistence_reason": "The user explicitly corrected the independent variable of the answer.",
+          "scope": "Rate and complexity explanations; preserve genuine distinctions rather than merely renaming a counter t.",
+          "uncertainty": "The theorem's scientific validity and actual runtime were not independently verified in this audit."
+        }
+      ],
+      "availability_after_index": 424,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-034",
+      "signal_indices": [
+        426,
+        428
+      ],
+      "context_before_indices": [
+        425
+      ],
+      "initial_user_index": 426,
+      "assistant_answer_indices": [
+        427
+      ],
+      "followup_user_index": 428,
+      "other_context_indices": [
+        429
+      ],
+      "signal_type": [
+        "guarantee_check",
+        "praise_with_target"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked whether strictly positive fixed rate constants were actually proved. The assistant explained their data-based definitions and independence from future trajectory assumptions; the user called that a breakthrough.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When claiming an exponential guarantee, make positivity and fixedness of its constants proved obligations rather than hidden assumptions.",
+          "future_trigger": "A convergence statement features lambda or gamma whose dependence could undermine the guarantee.",
+          "response_change": "State what constants depend on, what they do not depend on, and which positivity claims were established.",
+          "persistence_reason": "The user's enthusiasm followed this exact clarification about proved constants.",
+          "scope": "This optimizer theorem and related rate claims.",
+          "uncertainty": "Later surprise about restricted hidden evolution limits any conclusion that the full algorithm was already understood or endorsed."
+        }
+      ],
+      "availability_after_index": 428,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        430
+      ],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-035",
+      "signal_indices": [
+        430
+      ],
+      "context_before_indices": [
+        423,
+        425
+      ],
+      "initial_user_index": 426,
+      "assistant_answer_indices": [
+        427,
+        429
+      ],
+      "followup_user_index": 430,
+      "other_context_indices": [
+        428,
+        431,
+        432,
+        433,
+        434
+      ],
+      "signal_type": [
+        "surprise",
+        "material_limitation"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After praising the rate guarantee, the user was surprised that hidden-layer evolution had been restricted. The assistant then explained paused flow and a deliberately short interval keeping total hidden movement near initialization.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Put optimizer changes that materially enable a theorem next to its headline guarantee, before the user can interpret it as a result for ordinary training.",
+          "future_trigger": "A modified training theorem relies on pausing, freezing, confinement or a carefully selected schedule.",
+          "response_change": "State which blocks move in each phase and the restriction that proves conditioning, alongside the claimed rate.",
+          "persistence_reason": "The surprised question shows that a major scientific limitation was not salient enough in the earlier presentation.",
+          "scope": "Comparisons of modified algorithms with gradient flow or SGD.",
+          "uncertainty": "The user did not reject alternating training once clarified; do not infer a permanent ban on frozen phases."
+        }
+      ],
+      "availability_after_index": 430,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        433,
+        451
+      ],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-036",
+      "signal_indices": [
+        435,
+        439
+      ],
+      "context_before_indices": [
+        434
+      ],
+      "initial_user_index": 435,
+      "assistant_answer_indices": [
+        436
+      ],
+      "followup_user_index": 439,
+      "other_context_indices": [
+        437,
+        438,
+        440,
+        441,
+        442
+      ],
+      "signal_type": [
+        "self_containment_request",
+        "brevity_request"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user requested a clear self-contained perturbation explanation. After the long construction and a runnability exchange, the user explicitly requested a compact, simple, clear form and said not the long answer.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For a repeated explanation of an already established algorithm, give its defining update and acceptance rule with only essential symbol definitions.",
+          "future_trigger": "The user asks to restate a construction compactly after receiving the full derivation.",
+          "response_change": "Provide one update, one accept/reject condition and one sentence about the next training phase.",
+          "persistence_reason": "The user gave a direct correction about excessive length for this restatement.",
+          "scope": "Concise algorithm restatements after context is already established.",
+          "uncertainty": "This does not supersede earlier requests for complete self-contained derivations; the desired length depends on the local request."
+        }
+      ],
+      "availability_after_index": 439,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-037",
+      "signal_indices": [
+        443,
+        445,
+        447,
+        449
+      ],
+      "context_before_indices": [
+        440,
+        442
+      ],
+      "initial_user_index": 443,
+      "assistant_answer_indices": [
+        444
+      ],
+      "followup_user_index": 445,
+      "other_context_indices": [
+        446,
+        448,
+        450
+      ],
+      "signal_type": [
+        "repeated_clarification",
+        "algorithm_semantics"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked what h and Delta were, whether ordinary flow ran during evaluation, whether only readout trained then, and whether accepted or rejected trials resumed from the old or new state.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Explain a stochastic optimizer as explicit phases with clock, frozen blocks and state transitions, including rejection rollback and accepted-state continuation.",
+          "future_trigger": "An algorithm alternates proposal evaluation and gradient flow with several timing parameters.",
+          "response_change": "Give the state before the trial, proposed state, rejection outcome and accepted resume point, and distinguish a jump from continuous training.",
+          "persistence_reason": "Several local questions show that formulas alone left executable control flow unclear.",
+          "scope": "Algorithms with acceptance decisions and paused or alternating dynamics.",
+          "uncertainty": "These were ordinary clarifications, not evidence of dissatisfaction or a general preference for pseudocode."
+        }
+      ],
+      "availability_after_index": 449,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-038",
+      "signal_indices": [
+        465
+      ],
+      "context_before_indices": [
+        450
+      ],
+      "initial_user_index": 451,
+      "assistant_answer_indices": [
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458
+      ],
+      "followup_user_index": 465,
+      "other_context_indices": [
+        459,
+        460,
+        461,
+        462,
+        463,
+        464,
+        466,
+        467,
+        468,
+        469,
+        470
+      ],
+      "signal_type": [
+        "limiting_guarantee_check"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user praised a near-gradient-flow construction but pointed out that its guaranteed decay rate weakened as the perturbation vanished, and asked whether the rate could stay nonzero in that limit.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When claiming a small-modification limit, track whether the promised benefit survives the same limit.",
+          "future_trigger": "A modified algorithm approaches a baseline as epsilon tends to zero while its convergence constant also depends on epsilon.",
+          "response_change": "Display rate, prefactor and startup delay dependence together and separate a fixed eventual exponent from a uniform from-start bound.",
+          "persistence_reason": "The user directly identified a potentially vacuous tradeoff in the advertised approximation.",
+          "scope": "Parameterized optimizer and perturbation guarantees.",
+          "uncertainty": "The nonvanishing-rate objective is research-specific; it is not evidence that geometry-dependent or small rates are always unacceptable."
+        }
+      ],
+      "availability_after_index": 465,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-039",
+      "signal_indices": [
+        472
+      ],
+      "context_before_indices": [
+        464
+      ],
+      "initial_user_index": 465,
+      "assistant_answer_indices": [
+        466,
+        467,
+        468,
+        469,
+        470
+      ],
+      "followup_user_index": 472,
+      "other_context_indices": [
+        473,
+        474
+      ],
+      "signal_type": [
+        "anti_loophole_instruction",
+        "tradeoff_audit"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked whether the delay could grow more slowly, but explicitly warned against cheating by letting another quantity blow up as epsilon shrinks. The assistant began auditing what epsilon controlled and the chosen schedule.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Audit all coupled costs and parameter meanings before advertising an asymptotic improvement.",
+          "future_trigger": "A nicer dependence on one parameter can be obtained by changing a schedule, prefactor, force scale or approximation guarantee.",
+          "response_change": "Hold the comparison contract fixed and show hidden blowups, correction strength, delay and computational or timing costs alongside the improved expression.",
+          "persistence_reason": "The user explicitly requests an adversarial check against cosmetic parameter improvements.",
+          "scope": "Asymptotic algorithm design and scientific guarantees.",
+          "uncertainty": "The analysis was interrupted before review completed; no successful improved regime is established by this interaction."
+        }
+      ],
+      "availability_after_index": 472,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        475
+      ],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C22-040",
+      "signal_indices": [
+        475
+      ],
+      "context_before_indices": [
+        472,
+        473,
+        474
+      ],
+      "initial_user_index": 475,
+      "assistant_answer_indices": [
+        476,
+        477
+      ],
+      "followup_user_index": null,
+      "other_context_indices": [],
+      "signal_type": [
+        "stop_request"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked to gracefully stop during ongoing derivations. The assistant stopped, saved a checkpoint and clearly marked the latest review incomplete.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "On a request to gracefully stop sustained research, cease substantive pursuit and preserve a concise checkpoint with unfinished validation plainly identified.",
+          "future_trigger": "The user asks to stop while analytical work or reviews remain active.",
+          "response_change": "Stop further investigation, save current work and report what is unfinished without presenting unchecked results as complete.",
+          "persistence_reason": "The word gracefully suggests retaining recoverable state rather than dropping the work silently.",
+          "scope": "Stopping the current task; this does not create an ongoing preference to stop future research early.",
+          "uncertainty": "No later user reaction is present, so acceptance of the checkpoint format is not observed."
+        }
+      ],
+      "availability_after_index": 475,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "No subsequent user reaction is available."
+      ]
+    }
+  ]
+}

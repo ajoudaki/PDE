@@ -1,0 +1,220 @@
+{
+  "sample": "C17",
+  "packet_sha256": "afd6cf0d3890d031f33550f0766a4b11cd017c7ac63907b388955c16e8bfad14",
+  "extractor_role": "coordinator",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3
+    ],
+    "substantive_user_indices": [
+      2,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      19,
+      21,
+      23,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "All three reading pages were read in a single complete, nontruncated output. Coordinator had prior audit context; not a blind extraction.",
+      "Historical scientific and verification claims are not independently validated, and referenced study files were not opened."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C17-001",
+      "signal_indices": [
+        16
+      ],
+      "context_before_indices": [],
+      "initial_user_index": 2,
+      "assistant_answer_indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "followup_user_index": 16,
+      "other_context_indices": [
+        17
+      ],
+      "signal_type": [
+        "explanation_request"
+      ],
+      "signal_attribution": "direct human request or reaction; polished opening contract is adopted user-role text of uncertain composition",
+      "interaction_summary": "After a completion/commit report centered on a controlled expansion, an unresolved sign and a promotion proposal, the user requested a plain, clear, concise and self-contained account of the question, achievement and limitations.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Translate a research-completion report into the scientific question, actual answer and remaining limitation before procedural details.",
+          "future_trigger": "The user asks what a substantial research effort achieved or receives a result report with several technical milestones.",
+          "response_change": "Lead with the question studied, what the result does and does not establish, and its practical scope; let commits and review status support that account.",
+          "persistence_reason": "The human explicitly specified the desired explanatory organization after the initial technical result report.",
+          "scope": "Research reporting; concise does not mean omitting the scientific substance.",
+          "uncertainty": "This is a follow-up request, not an explicit negative evaluation. The original report already disclosed the open sign, so do not infer concealed uncertainty."
+        }
+      ],
+      "availability_after_index": 16,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": [
+        "This is a follow-up request, not an explicit negative evaluation. The original report already disclosed the open sign, so do not infer concealed uncertainty."
+      ]
+    },
+    {
+      "local_id": "C17-002",
+      "signal_indices": [
+        18
+      ],
+      "context_before_indices": [
+        15
+      ],
+      "initial_user_index": 16,
+      "assistant_answer_indices": [
+        17
+      ],
+      "followup_user_index": 18,
+      "other_context_indices": [
+        19
+      ],
+      "signal_type": [
+        "meaning_clarification"
+      ],
+      "signal_attribution": "direct human request or reaction; polished opening contract is adopted user-role text of uncertain composition",
+      "interaction_summary": "The user asked what the claimed unique training-loss result meant. The next answer clarified that it was a unique matching time rather than unique weights or predictions.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Name the object of a uniqueness claim and distinguish it from nearby objects the reader might reasonably infer.",
+          "future_trigger": "A result report uses uniqueness or another technical property for a derived matching construction.",
+          "response_change": "State exactly what is unique and provide a concrete interpretation before using the claim as a comparison tool.",
+          "persistence_reason": "The clarification exposes a specific ambiguity that could recur in explanations of research guarantees.",
+          "scope": "Mathematical result explanation, not a new theorem or permanent preference for an example format.",
+          "uncertainty": "Ordinary conceptual clarification without explicit dissatisfaction. The next answer is not independently mathematically audited."
+        }
+      ],
+      "availability_after_index": 18,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": [
+        "Ordinary conceptual clarification without explicit dissatisfaction. The next answer is not independently mathematically audited."
+      ]
+    },
+    {
+      "local_id": "C17-003",
+      "signal_indices": [
+        24
+      ],
+      "context_before_indices": [
+        2,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "initial_user_index": 22,
+      "assistant_answer_indices": [
+        23
+      ],
+      "followup_user_index": 24,
+      "other_context_indices": [
+        25,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "signal_type": [
+        "explicit_dissatisfaction"
+      ],
+      "signal_attribution": "direct human request or reaction; polished opening contract is adopted user-role text of uncertain composition",
+      "interaction_summary": "After confirming that the partial comparison did not prove one model better, the user said the work had essentially achieved nothing. The assistant acknowledged not answering the main scientific question and overemphasizing reviews/promotion. The user then explicitly authorized continuing to full resolution.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Assess partial work against the scientific outcome the user cares about; completed reviews and a promotion-ready partial theorem do not by themselves satisfy that outcome.",
+          "future_trigger": "A bounded study produces sound infrastructure or a reduction but leaves the decisive question unresolved.",
+          "response_change": "Headline the unresolved central outcome and what the partial work buys; avoid using procedural completion to imply the main question has been answered. Respect the actual current stopping contract and seek or follow explicit continuation instructions.",
+          "persistence_reason": "The user directly rejected the practical value of the partial endpoint after several attempts to understand what had been established.",
+          "scope": "Research value and completion reporting. The opening contract explicitly allowed a bounded unresolved outcome, so this is not a rule to ignore limits or promise proof of every open problem.",
+          "uncertainty": "The initial assistant report already disclosed the unresolved sign, and the user later changed the continuation mandate. This supports a framing/value-calibration hypothesis, not proof that the earlier bounded stop was unauthorized."
+        }
+      ],
+      "availability_after_index": 24,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        26
+      ],
+      "confidence": "medium",
+      "limitations": [
+        "The initial assistant report already disclosed the unresolved sign, and the user later changed the continuation mandate. This supports a framing/value-calibration hypothesis, not proof that the earlier bounded stop was unauthorized."
+      ]
+    }
+  ]
+}

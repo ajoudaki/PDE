@@ -1,0 +1,550 @@
+{
+  "sample": "C02",
+  "packet_sha256": "bb2a059e0e53d12b5e959dc7806120b4c33e76788079abc37402333bd358b325",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "substantive_user_indices": [
+      2,
+      8,
+      15,
+      17,
+      20,
+      28,
+      36,
+      39,
+      51,
+      54,
+      56,
+      58,
+      60,
+      62,
+      67,
+      71,
+      79,
+      84,
+      95,
+      97,
+      103,
+      109,
+      113,
+      116
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      37,
+      38,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      52,
+      53,
+      55,
+      57,
+      59,
+      61,
+      63,
+      64,
+      65,
+      66,
+      68,
+      69,
+      70,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      80,
+      81,
+      82,
+      83,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      96,
+      98,
+      99,
+      100,
+      101,
+      102,
+      104,
+      105,
+      106,
+      107,
+      108,
+      110,
+      111,
+      112,
+      114,
+      117,
+      118,
+      119
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "All seven reading pages were read completely in bounded outputs, including messages split across page boundaries; every page byte count and SHA-256 matched page_manifest.json.",
+      "An initial oversized packet dump was truncated. Its non-setup discussion was subsequently read completely through all seven bounded reading pages, repairing that truncation.",
+      "Setup bodies at indices 1, 7, and 115 were excluded from the discussion reading view as instructed.",
+      "Index 116 is a codex_delegation request originating from another agent/chat, not independently attributable human feedback. It and assistant indices 117-119 were read, but no personal-preference candidate was inferred from that diagnostic assignment.",
+      "Historical scientific and execution assertions were treated as transcript evidence and were not independently verified; no linked sources, attachments, other chats, or other studies were accessed."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C02-001",
+      "signal_indices": [
+        17
+      ],
+      "context_before_indices": [
+        6,
+        14
+      ],
+      "initial_user_index": 15,
+      "assistant_answer_indices": [
+        16,
+        18,
+        19,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "followup_user_index": 17,
+      "other_context_indices": [
+        20,
+        28
+      ],
+      "signal_type": [
+        "correction",
+        "request_for_deeper_grounding"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After recovering archived code, the user asked whether to organize the project by file type or research problem. The assistant immediately recommended a hybrid package/studies architecture. The user said it might be too early to make that judgment and asked for careful reading of the detailed reports and inspection of the experiments and simulations first. The assistant acknowledged the correction and undertook a deeper review before presenting another recommendation.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Ground major research-project organization recommendations in a substantive understanding of the reports, scientific branches, and actual code dependencies before presenting a confident design.",
+          "future_trigger": "The user asks for a structural or strategic judgment about a research repository whose substantive reports and implementations have only been inventoried or spot-checked.",
+          "response_change": "First inspect the distinct reports and relevant experimental entry points, identify the actual scientific relationships and dependencies, and explain the evidence supporting the proposed structure; mark any earlier suggestion as provisional.",
+          "persistence_reason": "The user directly corrected the timing and evidential basis of the recommendation, rather than merely selecting a different folder name.",
+          "scope": "Research-repository architecture and similarly consequential organization choices; reading should stay within the authorized source scope and avoid redundant material.",
+          "uncertainty": "The amount of reading needed will depend on the decision. This does not establish that every routine file move requires a complete scientific audit."
+        }
+      ],
+      "availability_after_index": 17,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "The later approval at 28 concerns the overall audit and recommendation, not a separate evaluation of every reading or code-inspection step."
+      ]
+    },
+    {
+      "local_id": "C02-002",
+      "signal_indices": [
+        20
+      ],
+      "context_before_indices": [
+        17,
+        18,
+        19
+      ],
+      "initial_user_index": 20,
+      "assistant_answer_indices": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "followup_user_index": 28,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_preference",
+        "efficiency_constraint"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The assistant reported that many files were exact duplicates and proposed reading distinct versions once. The user approved that check and explicitly said not to reread exact or near-exact duplicates because of wasted cost. The assistant described hash-based and content-overlap deduplication and continued with distinct material. The next user message approved proceeding with the restructuring after the complete audit.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Avoid spending reading effort on exact or near-exact duplicate documents; focus on distinct content and meaningful changes.",
+          "future_trigger": "A corpus contains repeated releases, copied reports, renamed exports, or successive documents with heavy overlap.",
+          "response_change": "Inventory exact duplicates first, compare likely near-duplicates for substantive differences, read the distinct material once, and inspect revisions or withdrawn interpretations without rereading whole copies unnecessarily.",
+          "persistence_reason": "The user stated this as an obvious cost-saving working preference, explicitly connecting duplicate reading to wasted cost.",
+          "scope": "Duplicate-heavy research/document review. Near-duplicate status should not erase scientifically meaningful corrections, new evidence, or supersession information.",
+          "uncertainty": "No numerical similarity threshold or general permission to skip unfamiliar material was supplied. The followup at 28 does not isolate satisfaction with deduplication from satisfaction with the overall review."
+        }
+      ],
+      "availability_after_index": 20,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C02-003",
+      "signal_indices": [
+        54
+      ],
+      "context_before_indices": [
+        27,
+        28,
+        35,
+        50,
+        53
+      ],
+      "initial_user_index": 54,
+      "assistant_answer_indices": [
+        55
+      ],
+      "followup_user_index": 56,
+      "other_context_indices": [
+        57,
+        58,
+        59
+      ],
+      "signal_type": [
+        "correction",
+        "frustration",
+        "explicit_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After the implemented cleanup introduced releases, runs, docs, tools, tests, and a maintained src package, the user called the repository overengineered and confusing. They liked studies as the independent research units, questioned what tools and tests meant, and challenged the value of src when experiments did not reuse it. The assistant agreed that the curated package added another apparent canonical copy and proposed a simpler study-centered layout.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For this research project, avoid introducing software-package layers and directory concepts whose benefits are not realized by the actual studies.",
+          "future_trigger": "A proposed research cleanup would add top-level packages, tests/tools directories, separate release/run hierarchies, or several document subdirectories.",
+          "response_change": "Check which experiments actually import any proposed shared code, count the navigation and duplicate-source cost, and prefer the smallest study-centered structure that supports the current research work.",
+          "persistence_reason": "The user explicitly described confusion caused by the organization and questioned an unused abstraction, giving a criterion that can guide future cleanup proposals.",
+          "scope": "Research repositories and their present usage. This is not a blanket rejection of shared code or testing when those serve real experiments.",
+          "uncertainty": "The feedback targeted a specific oversized layout. Later discussion allowed justified shared code and further internal cleanup, so specific prohibited folder names should not be stored as permanent rules."
+        },
+        {
+          "lesson": "When organizational machinery is proposed, explain its concrete research purpose in familiar terms rather than assuming engineering directory names are self-explanatory.",
+          "future_trigger": "A repository recommendation introduces names such as tools, tests, releases, or an extra canonical source package to this user.",
+          "response_change": "Explain what the user would do there and why that location is necessary; remove concepts that cannot be tied to a clear research action.",
+          "persistence_reason": "The user specifically said they did not understand tools and tests in this layout and linked that confusion to excess complexity.",
+          "scope": "Explaining project structure, not a conclusion about the user's general technical competence.",
+          "uncertainty": "The unfamiliarity may have concerned the purpose of these particular directories, not the general concepts of software tests or tools."
+        }
+      ],
+      "availability_after_index": 54,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        60,
+        62,
+        67,
+        79,
+        84
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The assistant's explanation that src was not imported is part of the historical answer and was not verified in the current repository. The subsequent messages refine the desired layout rather than establish a universal ban on those concepts."
+      ]
+    },
+    {
+      "local_id": "C02-004",
+      "signal_indices": [
+        56
+      ],
+      "context_before_indices": [
+        54,
+        55
+      ],
+      "initial_user_index": 56,
+      "assistant_answer_indices": [
+        57
+      ],
+      "followup_user_index": 58,
+      "other_context_indices": [],
+      "signal_type": [
+        "confusion",
+        "clarification_request"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "In an abbreviated proposed directory tree, the user interpreted generalization, activation controls, and other study folders as possibly outside studies and asked why. The assistant explained that they were all siblings inside studies and replaced the abbreviation with an explicit tree using connector lines. The following user question concerned the special internal structure shown for operator_pde.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Make directory nesting and sibling relationships explicit in proposed filesystem trees.",
+          "future_trigger": "Presenting a repository layout with several peer studies or mixing an expanded folder with abbreviated siblings.",
+          "response_change": "Use an unambiguous tree with connector lines or equally explicit indentation and show the shared parent for all siblings, especially when selectively expanding one branch.",
+          "persistence_reason": "The user's question reveals a concrete presentation ambiguity that a small formatting choice can prevent in future structure discussions.",
+          "scope": "Directory-tree explanations; it does not establish a broader preference for one diagram style.",
+          "uncertainty": "This may have been a one-off formatting misunderstanding. There is no explicit user evaluation of the corrected tree, and the next question should not be treated as dissatisfaction with it."
+        }
+      ],
+      "availability_after_index": 56,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "No explicit acceptance or rejection of the corrected hierarchy display is available."
+      ]
+    },
+    {
+      "local_id": "C02-005",
+      "signal_indices": [
+        58,
+        60
+      ],
+      "context_before_indices": [
+        55,
+        56,
+        57
+      ],
+      "initial_user_index": 58,
+      "assistant_answer_indices": [
+        59
+      ],
+      "followup_user_index": 60,
+      "other_context_indices": [
+        61
+      ],
+      "signal_type": [
+        "rationale_request",
+        "positive_feedback",
+        "clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked why operator_pde alone was shown with a more intricate internal structure and whether that was inherited or chosen by the assistant. The assistant said it was its own choice, motivated by the rerun, and recommended avoiding special treatment without a real need. The user said they liked the new design and then asked about a uniform structure for studies; that uniformity proposal was reconsidered shortly afterward.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Distinguish inherited research organization from newly invented structure and give an evidence-based reason when one study is treated differently.",
+          "future_trigger": "A proposed cleanup gives one study extra internal folders, special naming, or a different organizational pattern from its peers.",
+          "response_change": "State whether the structure already exists or is a design proposal, justify the exception using actual study needs, and avoid adding special nesting merely because that study was most recently active.",
+          "persistence_reason": "The user explicitly asked for the origin and rationale of the asymmetry, then positively acknowledged the explanation and revised design.",
+          "scope": "Transparency and justified complexity in research organization. It does not require identical internal layouts.",
+          "uncertainty": "The initial question could be exploratory rather than a correction. The followup request for uniformity was later revised, so only the narrower rationale/transparency lesson is retained."
+        }
+      ],
+      "availability_after_index": 60,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        62,
+        66,
+        67,
+        79,
+        84
+      ],
+      "confidence": "medium",
+      "limitations": [
+        "Do not infer that the user rejected all asymmetry or permanently preferred a uniform study template; later messages explicitly changed that direction."
+      ]
+    },
+    {
+      "local_id": "C02-006",
+      "signal_indices": [
+        62,
+        67,
+        71
+      ],
+      "context_before_indices": [
+        54,
+        55,
+        58,
+        59
+      ],
+      "initial_user_index": 60,
+      "assistant_answer_indices": [
+        61,
+        63,
+        64,
+        65,
+        66,
+        68,
+        69,
+        70,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "followup_user_index": 62,
+      "other_context_indices": [],
+      "signal_type": [
+        "correction",
+        "revised_preference",
+        "positive_feedback",
+        "clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user initially asked for uniform study interiors. After the assistant proposed reports/code/results templates, the user asked it to think again, inspect the actual studies, and suggest the simplest structure because this was a research project rather than an engineering one. The assistant revised the proposal around the actual scientific lineages and native experimental forms. The user praised this as respecting the original forms, then clarified that they meant implementing the assistant's four-program recommendation. Later they still requested an interior cleanup, qualifying any literal interpretation of preserving all original packaging.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Prefer simple organization derived from the actual scientific questions, chronology, and natural study contents over imposing a uniform mini-repository template.",
+          "future_trigger": "Asked to standardize or reorganize a mixed research corpus containing analytical reports, sequential numerical investigations, and experimental controls.",
+          "response_change": "Inspect the real contents and dependencies before choosing boundaries; keep related phases and their evidence together, use a short orientation README where useful, and avoid mandatory empty or artificial reports/code/results shells.",
+          "persistence_reason": "The user explicitly identified the project as research, corrected the templating proposal, and praised the revised scientific organization.",
+          "scope": "This research-project context. Preserve meaningful native forms while allowing removal of wrappers and duplication; the particular four programs are historical task content, not a universal architecture.",
+          "uncertainty": "The user first requested uniformity and then revised that direction. The assistant's scientific classification was not independently checked, and future project needs or explicit instructions can justify a different structure."
+        }
+      ],
+      "availability_after_index": 71,
+      "duplicate_or_revision_indices": [
+        62,
+        71
+      ],
+      "later_update_indices": [
+        79,
+        83,
+        84
+      ],
+      "confidence": "high",
+      "limitations": [
+        "Indices 62 and 71 are revisions/clarifications within this interaction, not independent repeated observations. The later request at 79 shows that respecting native research forms did not mean freezing every release wrapper or avoiding all further cleanup."
+      ]
+    },
+    {
+      "local_id": "C02-007",
+      "signal_indices": [
+        79,
+        84
+      ],
+      "context_before_indices": [
+        78
+      ],
+      "initial_user_index": 79,
+      "assistant_answer_indices": [
+        80,
+        81,
+        82,
+        83,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ],
+      "followup_user_index": 84,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_work_criterion",
+        "adopted_recommendation"
+      ],
+      "signal_attribution": "direct human; assistant-proposed cleanup criteria explicitly adopted by the human at 84",
+      "interaction_summary": "After the four-program layout was implemented, the user asked whether each study's internal structure was actually simple and clean for a scientist advancing the research. The assistant found that release wrappers, duplicate editable-looking code, and provenance scaffolding still made active work difficult, and recommended a focused flattening rather than another redesign. The user authorized that cleanup. During implementation the assistant qualified its shared-model proposal because frozen source variants genuinely differed and retained those variants.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Judge a research cleanup by the usability of the individual studies for the next scientific task, not only by a tidy top-level directory tree.",
+          "future_trigger": "Reviewing or finishing a repository restructure intended to support ongoing theoretical and experimental research.",
+          "response_change": "Inspect study interiors and actual entry points: can a researcher readily find the question, report, runner, code variant, and cited evidence? Flatten packaging-only wrappers and clarify editable code locations while preserving scientifically meaningful differences.",
+          "persistence_reason": "The user restated simplicity and cleanliness as the governing principle and explicitly asked for a working scientist's perspective after the initial cleanup was already complete.",
+          "scope": "Active research workspaces; historical releases can retain exact packaging separately. Shared code consolidation requires demonstrated equivalence and actual reuse.",
+          "uncertainty": "The concrete flattening recommendations came from the assistant and were adopted as a task plan, not expressed as a permanent detailed policy. The implementation itself revised how aggressively code could be consolidated."
+        }
+      ],
+      "availability_after_index": 84,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "No later user evaluation of the final interior layout is shown; index 95 asks only whether it was committed. Scientific equivalence and the reported validation outcomes were not independently verified."
+      ]
+    },
+    {
+      "local_id": "C02-008",
+      "signal_indices": [
+        109,
+        113
+      ],
+      "context_before_indices": [
+        108
+      ],
+      "initial_user_index": 109,
+      "assistant_answer_indices": [
+        110,
+        111,
+        112,
+        114
+      ],
+      "followup_user_index": 113,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_verification_preference",
+        "positive_feedback"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user supplied a reports ZIP and asked whether its contents were already present, explicitly saying content rather than names might need checking to get confidence. The assistant reported exact SHA-256 matches for every entry, mapped active and archived copies, and noted limited path/provenance differences in successors. The user called that perfect and asked whether the redundant ZIP could safely be deleted; the assistant answered using the content-match evidence.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When checking whether imported research documents are redundant, establish content equivalence instead of relying on filenames and show where the matching material is retained.",
+          "future_trigger": "The user asks whether an archive, renamed export, or set of reports is already represented in a repository, especially before cleanup or deletion.",
+          "response_change": "Use exact content hashes where possible, inspect substantive differences for changed copies, map matching active/archive locations, and base any redundancy or deletion-confidence statement on whether unique content remains.",
+          "persistence_reason": "The user explicitly tied confidence to content-level checking and positively endorsed an answer that supplied that evidence and the relevant mappings.",
+          "scope": "Duplicate/redundancy audits of research artifacts. A safe-to-delete conclusion is specific to the checked archive and should not become general deletion authorization.",
+          "uncertainty": "The user did not prescribe a universal hashing requirement or approve deletion of arbitrary archives. The historical assistant's all-matches assertion was not independently verified here."
+        }
+      ],
+      "availability_after_index": 113,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "The user's praise has an identifiable target, the completed content audit, but does not separately evaluate every technical detail. No actual ZIP deletion is shown."
+      ]
+    }
+  ]
+}

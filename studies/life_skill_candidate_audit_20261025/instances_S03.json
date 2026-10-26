@@ -1,0 +1,653 @@
+{
+  "sample": "S03",
+  "packet_sha256": "576c666d06bc8fa17f28c9465e61f5f1f317688cd7ff4bcdd2a23c20f9cbdde5",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "substantive_user_indices": [
+      2,
+      6,
+      10,
+      13,
+      16,
+      19,
+      22,
+      25,
+      27,
+      30,
+      32,
+      35,
+      40,
+      44,
+      47,
+      53,
+      56,
+      59,
+      62,
+      66,
+      70,
+      74,
+      77,
+      80,
+      83,
+      87,
+      90,
+      93,
+      97,
+      101,
+      107,
+      110,
+      113,
+      116,
+      118,
+      120,
+      122,
+      125,
+      127
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      11,
+      12,
+      14,
+      15,
+      17,
+      18,
+      20,
+      21,
+      23,
+      24,
+      26,
+      28,
+      29,
+      31,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      41,
+      42,
+      43,
+      45,
+      46,
+      50,
+      51,
+      52,
+      54,
+      55,
+      57,
+      58,
+      60,
+      61,
+      63,
+      64,
+      65,
+      68,
+      69,
+      71,
+      72,
+      73,
+      75,
+      76,
+      78,
+      79,
+      81,
+      82,
+      84,
+      85,
+      86,
+      88,
+      89,
+      91,
+      92,
+      94,
+      95,
+      96,
+      98,
+      99,
+      100,
+      102,
+      103,
+      104,
+      105,
+      106,
+      108,
+      109,
+      111,
+      112,
+      114,
+      115,
+      117,
+      119,
+      121,
+      123,
+      126,
+      128,
+      129
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "Attachments and linked sources were outside the permitted inputs and were not fetched. Historical product claims were not independently validated."
+    ]
+  },
+  "instances": [
+    {
+      "local_id": "S03-001",
+      "kind": [
+        "preference",
+        "correction"
+      ],
+      "initial_user_index": 19,
+      "assistant_answer_indices": [
+        20,
+        21
+      ],
+      "followup_user_index": 22,
+      "signal_indices": [
+        22
+      ],
+      "context_indices": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "lesson": "For this dual-account server setup, preserve one shared project directory; the user regards duplicating the repository as a huge hassle. Separate account authentication without assuming a second clone is wanted.",
+      "future_trigger": "Proposing account separation or parallel Codex access to PDE.",
+      "scope": "Explicit preference for this setup; shared writes still require coordination and current repository instructions govern.",
+      "rationale": "The user directly rejected the separate-checkout step, so repeating it would conflict with a known constraint.",
+      "confidence": "high",
+      "availability_after_index": 22,
+      "feedback_target": "The second checkout in the setup instructions.",
+      "limitations": []
+    },
+    {
+      "local_id": "S03-002",
+      "kind": [
+        "method_preference"
+      ],
+      "initial_user_index": 22,
+      "assistant_answer_indices": [
+        23,
+        24
+      ],
+      "followup_user_index": 25,
+      "signal_indices": [
+        25
+      ],
+      "context_indices": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "lesson": "Label the Linux user and machine for command blocks in a multi-user SSH walkthrough; sudo switches for individual commands should be explained.",
+      "future_trigger": "Giving commands involving amir, codex-b, and local versus remote machines.",
+      "scope": "Supported by a concrete clarification request, not a universal demand for verbose explanations.",
+      "rationale": "The user could not tell which login should run the permission commands.",
+      "confidence": "high",
+      "availability_after_index": 25,
+      "feedback_target": "Ambiguous execution identity for the command block.",
+      "limitations": []
+    },
+    {
+      "local_id": "S03-003",
+      "kind": [
+        "scope_preference",
+        "technical_teaching"
+      ],
+      "initial_user_index": 25,
+      "assistant_answer_indices": [
+        26
+      ],
+      "followup_user_index": 27,
+      "signal_indices": [
+        27
+      ],
+      "context_indices": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "lesson": "The user wanted both amir and codex-b to access the entire Codes directory, and wanted the access implications and ACL mechanism explained before treating the broader grant as settled.",
+      "future_trigger": "Configuring shared server project access.",
+      "scope": "Scope was /home/amir/Codes in this historical setup; do not infer permission to broaden unrelated paths.",
+      "rationale": "The user explicitly expanded the requested scope and asked whether existing PDE access had to be revoked and what ACL/setfacl do.",
+      "confidence": "high",
+      "availability_after_index": 27,
+      "feedback_target": "PDE-only sharing and unexplained permission commands.",
+      "limitations": []
+    },
+    {
+      "local_id": "S03-004",
+      "kind": [
+        "method_preference"
+      ],
+      "initial_user_index": 27,
+      "assistant_answer_indices": [
+        28,
+        29
+      ],
+      "followup_user_index": 30,
+      "signal_indices": [
+        30
+      ],
+      "context_indices": [
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "lesson": "Explain what proposed Git trust commands change, where their settings live, and how they differ from filesystem permissions and Git credentials.",
+      "future_trigger": "Suggesting safe.directory or global Git configuration in a setup walkthrough.",
+      "scope": "A concrete request for understanding these commands; not independent validation of the historical answer.",
+      "rationale": "The user asked what the Git commands were doing after receiving them.",
+      "confidence": "high",
+      "availability_after_index": 30,
+      "feedback_target": "Opaque Git trust configuration.",
+      "limitations": []
+    },
+    {
+      "local_id": "S03-005",
+      "kind": [
+        "preference",
+        "scope_preference"
+      ],
+      "initial_user_index": 32,
+      "assistant_answer_indices": [
+        33,
+        34
+      ],
+      "followup_user_index": 35,
+      "signal_indices": [
+        35
+      ],
+      "context_indices": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "lesson": "The desired two-user arrangement should feel like one Git environment: same username/commit identity, same Git-host account, same repo and directory, with separate Codex accounts underneath.",
+      "future_trigger": "Choosing architecture or Git identity for the two-account server.",
+      "scope": "User goal, not proof that every proposed configuration worked; do not copy credentials merely to mirror identity.",
+      "rationale": "The user explicitly described seamlessness as the objective and called the second Linux user a workaround.",
+      "confidence": "high",
+      "availability_after_index": 35,
+      "feedback_target": "Unnecessary user-visible separation beyond Codex account usage.",
+      "limitations": []
+    },
+    {
+      "local_id": "S03-006",
+      "kind": [
+        "preference"
+      ],
+      "initial_user_index": 40,
+      "assistant_answer_indices": [
+        41,
+        42,
+        43
+      ],
+      "followup_user_index": 44,
+      "signal_indices": [
+        44,
+        47
+      ],
+      "context_indices": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        50,
+        51,
+        52
+      ],
+      "lesson": "Prefer one shared machine-wide installation of general standalone skills for both server users over maintaining per-user copies, and provide concrete commands and a check.",
+      "future_trigger": "Installing or updating skills used by both amir and codex-b.",
+      "scope": "Historical requested architecture; plugin authorization and current skill-loading rules require their own checks.",
+      "rationale": "The user sought confirmation that one machine-wide installation removes repeated copying, then requested exact commands for named skills.",
+      "confidence": "high",
+      "availability_after_index": 47,
+      "feedback_target": "Per-user skill duplication.",
+      "limitations": []
+    },
+    {
+      "local_id": "S03-007",
+      "kind": [
+        "correction",
+        "method_preference"
+      ],
+      "initial_user_index": 47,
+      "assistant_answer_indices": [
+        50,
+        51,
+        52
+      ],
+      "followup_user_index": 53,
+      "signal_indices": [
+        53,
+        56
+      ],
+      "context_indices": [
+        47,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "lesson": "When the user asks to share the skills folder, provide a bulk recursive operation for the intended custom skills and a verification command instead of repeatedly enumerating individual skills; explain excluded built-ins.",
+      "future_trigger": "Migrating a collection of user skills to shared scope.",
+      "scope": "Bulk operation must respect current contents and ownership; the historical glob is not an automatically approved command.",
+      "rationale": "The user twice corrected the granularity, first asking for the entire folder recursively and then asking why skills were still copied separately.",
+      "confidence": "high",
+      "availability_after_index": 56,
+      "feedback_target": "Per-skill copy commands despite a whole-folder request.",
+      "limitations": []
+    },
+    {
+      "local_id": "S03-008",
+      "kind": [
+        "correction",
+        "validation_lesson"
+      ],
+      "initial_user_index": 59,
+      "assistant_answer_indices": [
+        60,
+        61
+      ],
+      "followup_user_index": 62,
+      "signal_indices": [
+        59,
+        62,
+        70
+      ],
+      "context_indices": [
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "lesson": "A shell readability check or a CLI skill resolution does not establish that the actual desktop SSH project exposes the skill. Verify discovery in the exact environment and UI where the user needs it before calling the setup complete.",
+      "future_trigger": "Checking shared skill installation across CLI and desktop SSH sessions.",
+      "scope": "User-reported desktop visibility failure; the root cause and eventual resolution are not established in this packet.",
+      "rationale": "Both the filesystem-pass report and later CLI-based functional-pass claim were followed by reports that the desired desktop project still could not see the skills.",
+      "confidence": "high",
+      "availability_after_index": 70,
+      "feedback_target": "Premature completion claims from a different validation layer.",
+      "limitations": []
+    },
+    {
+      "local_id": "S03-009",
+      "kind": [
+        "method_preference"
+      ],
+      "initial_user_index": 77,
+      "assistant_answer_indices": [
+        78,
+        79
+      ],
+      "followup_user_index": 80,
+      "signal_indices": [
+        80,
+        122
+      ],
+      "context_indices": [
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        120,
+        121,
+        122,
+        123
+      ],
+      "lesson": "For an unfamiliar product error, search the exact displayed wording and distinguish documented meaning from hypotheses rather than answering only with generic troubleshooting.",
+      "future_trigger": "Diagnosing a specific Remote availability or pairing error.",
+      "scope": "Repeated explicit requests about two error strings in this conversation; not evidence that search can always find a documented explanation.",
+      "rationale": "The user requested an exact-error search after a broad explanation, and repeated this requirement for a later pairing error.",
+      "confidence": "high",
+      "availability_after_index": 122,
+      "feedback_target": "Generic causal explanations without exact-error investigation.",
+      "limitations": []
+    },
+    {
+      "local_id": "S03-010",
+      "kind": [
+        "correction",
+        "technical_teaching"
+      ],
+      "initial_user_index": 83,
+      "assistant_answer_indices": [
+        84,
+        85,
+        86
+      ],
+      "followup_user_index": 87,
+      "signal_indices": [
+        87
+      ],
+      "context_indices": [
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      "lesson": "Track the corrected connection matrix literally: the user clarified that A\u2192A\u2192A worked, while A\u2192A\u2192B and A\u2192B\u2192B failed; do not retain the superseded report that A\u2192A\u2192A also failed.",
+      "future_trigger": "Reasoning about multi-account phone/desktop/remote paths.",
+      "scope": "Topology at that moment only; the correction alone does not identify the cause.",
+      "rationale": "A revised user message explicitly replaces the previous paths and changes which case is a regression.",
+      "confidence": "high",
+      "availability_after_index": 87,
+      "feedback_target": "Diagnosis based on the mistaken earlier topology.",
+      "limitations": []
+    },
+    {
+      "local_id": "S03-011",
+      "kind": [
+        "correction",
+        "technical_teaching"
+      ],
+      "initial_user_index": 87,
+      "assistant_answer_indices": [
+        88,
+        89
+      ],
+      "followup_user_index": 90,
+      "signal_indices": [
+        90
+      ],
+      "context_indices": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "lesson": "Locate a failure in the actual protocol sequence before assigning a cause: a desktop B\u2192remote B enrollment failure before QR creation cannot be caused by the account on a phone that has not participated yet. Use the available CLI output to narrow that stage.",
+      "future_trigger": "Diagnosing Remote setup before a pairing code or QR exists.",
+      "scope": "User correction directly supports the causal-stage constraint; it does not establish all later daemon hypotheses.",
+      "rationale": "The user forcefully rejected the account-mismatch explanation because it required information the failing stage did not yet have, and supplied a concrete disabled-remote-control error.",
+      "confidence": "high",
+      "availability_after_index": 90,
+      "feedback_target": "Attributing pre-pairing enrollment failure to phone/account mismatch.",
+      "limitations": []
+    },
+    {
+      "local_id": "S03-012",
+      "kind": [
+        "correction",
+        "troubleshooting_lesson"
+      ],
+      "initial_user_index": 93,
+      "assistant_answer_indices": [
+        94,
+        95,
+        96
+      ],
+      "followup_user_index": 97,
+      "signal_indices": [
+        93,
+        97,
+        101
+      ],
+      "context_indices": [
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106
+      ],
+      "lesson": "Treat persistent failure after a prescribed restart/kill as evidence to inspect ownership and supported lifecycle controls rather than repeating process termination. Here remote-control start reported an unmanaged server, and killing the process still left the user seeing ephemeral mode.",
+      "future_trigger": "Recovering a desktop-managed remote service after an ineffective restart recipe.",
+      "scope": "Observed errors are user evidence; the later bootstrap recipe is assistant-proposed and not independently validated here.",
+      "rationale": "The user returned concrete failures at each step and explicitly asked for research after killing failed.",
+      "confidence": "high",
+      "availability_after_index": 101,
+      "feedback_target": "Repeated ephemeral-server restart advice without resolving management state.",
+      "limitations": []
+    },
+    {
+      "local_id": "S03-013",
+      "kind": [
+        "technical_teaching",
+        "positive_outcome"
+      ],
+      "initial_user_index": 110,
+      "assistant_answer_indices": [
+        111,
+        112
+      ],
+      "followup_user_index": 113,
+      "signal_indices": [
+        110,
+        113
+      ],
+      "context_indices": [
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "lesson": "When enrollment returns HTTP 403 with an explicit MFA-required detail, focus on the account enrollment requirement before unrelated Linux or SSH changes. The user subsequently reported that pairing now produced output.",
+      "future_trigger": "A Remote enrollment request returns an explicit MFA-required response.",
+      "scope": "The user did not state which suggested action they performed; this is temporal progress, not proof of a unique causal fix or general current product policy.",
+      "rationale": "An explicit server error supplied a narrower blocker, followed by user-confirmed progress to code generation.",
+      "confidence": "high",
+      "availability_after_index": 113,
+      "feedback_target": "The account enrollment blocker and subsequent pairing progress.",
+      "limitations": []
+    },
+    {
+      "local_id": "S03-014",
+      "kind": [
+        "scope_clarification",
+        "technical_teaching"
+      ],
+      "initial_user_index": 113,
+      "assistant_answer_indices": [
+        114,
+        115
+      ],
+      "followup_user_index": 116,
+      "signal_indices": [
+        116,
+        118,
+        120
+      ],
+      "context_indices": [
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "lesson": "Check the phone account explicitly at pairing redemption; in this case the phone remained on A while codes were generated through remote B, and the user wanted an explanation of why desktop SSH access could succeed while phone pairing failed.",
+      "future_trigger": "Comparing successful SSH access with failed Remote pairing in a multi-account topology.",
+      "scope": "The packet contains no successful B-phone test; account mismatch remains a hypothesis for session-not-found, not a confirmed exclusive cause.",
+      "rationale": "The user clarified the controlling phone account and repeated the failing matrix, preventing an assumed B-phone test from being treated as performed.",
+      "confidence": "high",
+      "availability_after_index": 120,
+      "feedback_target": "Assumed phone account and conflation of SSH access with cloud pairing.",
+      "limitations": []
+    }
+  ]
+}

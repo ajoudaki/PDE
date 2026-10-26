@@ -1,0 +1,301 @@
+{
+  "sample": "C23",
+  "packet_sha256": "ff54c733dd03ab86ab994fe0d7fe4a1a3f31f07ef7b38eab1b1697f60d2a07e8",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "substantive_user_indices": [
+      2,
+      8,
+      10,
+      17,
+      26,
+      34,
+      37,
+      41,
+      49,
+      53,
+      55,
+      59,
+      61,
+      64,
+      66
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      35,
+      36,
+      38,
+      39,
+      40,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      50,
+      51,
+      52,
+      54,
+      56,
+      57,
+      58,
+      60,
+      62,
+      63,
+      65,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "M1 is an automatic setup body and was excluded from behavioral evidence, as instructed. All 15 non-setup user-role messages and all 56 assistant messages were read in full across the five reading pages, including continuations at page boundaries.",
+      "M2 contains an attachment wrapper and an empty request field. The referenced handoff attachment is outside scope and was not read; its actual instructions and authorship cannot be inferred from assistant recovery summaries.",
+      "Linked scientific sources, study artifacts and attachments were not read. Assistant claims about proofs, searches, checks and execution are transcript context, not independently verified findings or direct human feedback.",
+      "Ordinary proof requests and comprehension/status questions were not treated as complaints. The complexity-count interaction is retained tentatively because repeated clarifications may expose a reusable presentation need, but it may be entirely local to this technical exchange."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C23-001",
+      "signal_indices": [
+        10
+      ],
+      "context_before_indices": [
+        7
+      ],
+      "initial_user_index": 8,
+      "assistant_answer_indices": [
+        9
+      ],
+      "followup_user_index": 10,
+      "other_context_indices": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "signal_type": [
+        "correction",
+        "explicit_role_expectation",
+        "scope_preservation_instruction"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked about a proposed depth package. The assistant described the intended direction but said exact details required the original agreed specification. The user corrected that premise: there was no contract and making one was the assistant's job. The same message asked the assistant to understand the existing milestone contracts first so a clean extension would not accidentally weaken part of their conclusions. The assistant subsequently produced a contract, and the user asked to prove its local branch.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "In a research-supervision role, take responsibility for drafting an absent contract when the user has supplied the intended extension, rather than treating the lack of a preexisting specification as a reason the user must recover one.",
+          "future_trigger": "The user asks to develop or resume a research extension, gives its intended relationship to established milestones, and no finalized contract is available.",
+          "response_change": "State what can be reconstructed, read the relevant established milestones within the authorized scope, and draft concrete completion requirements for review; distinguish an absent contract from a lost agreement.",
+          "persistence_reason": "The direct statement that making the contract is the assistant's job assigns a reusable responsibility in this research collaboration.",
+          "scope": "Applies to the assistant acting as a research lead or strategic supervisor with enough direction to formulate a proposal; it does not authorize inventing prior agreements or ignoring genuinely missing scientific inputs.",
+          "uncertainty": "This role expectation is explicit here, but its applicability outside research supervision is not established."
+        },
+        {
+          "lesson": "Before claiming a clean extension, recover the full source obligations and keep their distinct strengths visible so progress in one direction does not silently weaken another.",
+          "future_trigger": "A proposed generalization changes a model dimension, depth, data class or time horizon relative to existing results.",
+          "response_change": "Read the relevant milestone statements and contracts first, map the old and new assumptions and conclusions, and preserve separate branches when the starting results trade data breadth against horizon or training guarantees.",
+          "persistence_reason": "The user explicitly warned against weakening one part by mistake and requested source understanding as the preventive work habit.",
+          "scope": "A research-contract and theorem-extension practice, not a finding that the user's shorthand description of each theorem is scientifically exact.",
+          "uncertainty": "The required technical obligations depend on the source; this interaction does not establish a universal contract template."
+        }
+      ],
+      "availability_after_index": 10,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        17
+      ],
+      "confidence": "high",
+      "limitations": [
+        "M17 indicates proceeding with the new contract, not an independent audit or specific praise of its correctness. The attached original handoff was not available within scope."
+      ]
+    },
+    {
+      "local_id": "C23-002",
+      "signal_indices": [
+        37
+      ],
+      "context_before_indices": [
+        33
+      ],
+      "initial_user_index": 34,
+      "assistant_answer_indices": [
+        35,
+        36
+      ],
+      "followup_user_index": 37,
+      "other_context_indices": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "signal_type": [
+        "source_reconciliation_request",
+        "possible_omission_correction"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After a failed substantial-training proof, the user checked whether the issue was long-enough existence of the limiting object. The assistant confirmed and explained the claimed obstruction. The user then recalled an established orthogonal or near-orthogonal population-flow theorem and asked the assistant to find it and test whether it filled the gap. The assistant retrieved two-layer results and explained their claimed depth limitation; the user said \"ok great\" and asked to use those results or proofs for the extension.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When reporting a research obstruction, explicitly reconcile it with the closest established theorems and their proof mechanisms before leaving the impression that the relevant existence result is wholly unavailable.",
+          "future_trigger": "A proof attempt stalls on an existence, continuation or approximation obligation and the maintained source may contain a special-case result that sounds similar.",
+          "response_change": "Locate the precise established statements, compare their assumptions to the target, and explain both what they already settle and what new estimate the extension still needs. If the user recalls a theorem, test its applicability rather than relying only on the current proof notes.",
+          "persistence_reason": "The user directly requested this source check as a way to reassess the assistant's claimed gap, revealing a useful work habit for research built on a maintained book.",
+          "scope": "Applies to diagnosing extensions of established results. It does not license importing unpromoted findings or assuming a remembered theorem applies.",
+          "uncertainty": "This is a concrete request to check a particular result, not an explicit general criticism. The later positive phrase is mild acknowledgment and does not verify the assistant's technical comparison."
+        }
+      ],
+      "availability_after_index": 37,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        41
+      ],
+      "confidence": "medium",
+      "limitations": [
+        "The mathematical claims in M36 and M40 were not audited. M34 is an ordinary comprehension check, and no frustration is inferred. The acknowledgment in M41 is retained as context rather than proof of scientific success."
+      ]
+    },
+    {
+      "local_id": "C23-003",
+      "signal_indices": [
+        55,
+        59,
+        61
+      ],
+      "context_before_indices": [
+        53,
+        54
+      ],
+      "initial_user_index": 55,
+      "assistant_answer_indices": [
+        56,
+        57,
+        58
+      ],
+      "followup_user_index": 59,
+      "other_context_indices": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "signal_type": [
+        "repeated_clarification",
+        "presentation_need_tentative"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked how many dictionary populations an order-p closure has at hidden depth L. After a detailed answer separating population laws and dictionary sizes, the user checked whether depth only multiplies the count. After an answer giving fixed-resolution costs and accuracy caveats, the user asked for a simple asymptotic form at fixed input dimension. These are neutral follow-ups, with no complaint or explicit style judgment.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For this user's hierarchy-size questions, make the object being counted explicit and lead with a simple dependence on order and depth, alongside any exact count that helps distinguish competing meanings of population.",
+          "future_trigger": "The user asks how a layered dictionary, closure or population representation scales with order or depth, especially using potentially overlapping count terminology.",
+          "response_change": "Give the semantic population count and the relevant dictionary-coordinate or coefficient count in plainly labeled terms, state what resolutions are held fixed, and provide the compact asymptotic form without requiring several turns of translation.",
+          "persistence_reason": "The user repeatedly narrowed the same complexity question toward a simple asymptotic count; a compact, clearly typed count could anticipate that explanatory need in similar conversations.",
+          "scope": "Tentative presentation guidance for closely related closure-complexity questions; it is not a memory of the particular formulas or a general preference for asymptotic derivations.",
+          "uncertainty": "The sequence may be ordinary incremental inquiry rather than an unmet presentation need. The user never said the earlier answers were confusing or too detailed, and a one-off requested derivation alone would not establish a durable preference."
+        }
+      ],
+      "availability_after_index": 61,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": [
+        "Retained for recall as a possible reusable response behavior, not accepted as a personal preference. The later replies M60, M62 and M63 are other context because they occur after the first follow-up M59. No correctness or efficiency conclusion is imported from their formulas."
+      ]
+    },
+    {
+      "local_id": "C23-004",
+      "signal_indices": [
+        66
+      ],
+      "context_before_indices": [
+        63,
+        64,
+        65
+      ],
+      "initial_user_index": 66,
+      "assistant_answer_indices": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "followup_user_index": null,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_evaluation_priority",
+        "adversarial_method_comparison_request"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "Following discussion of closure size and convergence, the user asked for experimental packages testing whether the dictionary hierarchy was actually special or efficient, merely as good as generic alternatives, or explainable by a simple mechanism such as PCA. They suggested random, orthogonal, PCA, Fourier and projection-related directions, invited additional simple alternatives, and specified numerical rather than theoretical comparison for this evaluation. The assistant designed four packages; the packet ends without user reaction or comparative results.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When assessing an elaborate method developed in this research collaboration, actively test whether generic baselines or a simpler explanatory mechanism account for its apparent value, rather than presuming its specialness.",
+          "future_trigger": "The assistant and user have built a sophisticated representation or algorithm and are considering its novelty or practical advantage.",
+          "response_change": "Propose simple generic and data-adapted alternatives, include plausible comparators beyond those the user has already named, and formulate comparisons that can reveal that a simpler construction performs equally well.",
+          "persistence_reason": "The user explicitly framed success as learning whether the construction is special, generic, or reducible to a simple explanation. That epistemic stance can guide future evaluations before the user repeats it.",
+          "scope": "Most strongly supported for evaluating this dictionary hierarchy and closely analogous internally developed methods; it does not establish that every research project requires the same baseline list.",
+          "uncertainty": "This is a new research direction requested once. Its broader durability is tentative, and the detailed comparator choices are task-specific rather than personal preferences."
+        },
+        {
+          "lesson": "For the practical-value question about this hierarchy, prioritize comparative numerical evidence over another theoretical analysis alone.",
+          "future_trigger": "Planning how to determine whether this dictionary design works better or more efficiently than simple alternatives.",
+          "response_change": "Design concrete numerical comparisons of the competing constructions and their practical performance, with outcomes that could favor a simpler alternative; keep convergence claims separate from evidence of comparative usefulness.",
+          "persistence_reason": "The user expressly distinguished the desired numerical test from a theoretical treatment while asking whether the design is efficient.",
+          "scope": "Contextual evaluation preference for this practical comparison; it does not imply that the user generally prefers experiments to proofs.",
+          "uncertainty": "No subsequent user feedback validates the assistant's particular package design, matched-budget details, or proposed metrics."
+        }
+      ],
+      "availability_after_index": 66,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "Standalone explicit instruction with a completed assistant response but no subsequent human reaction. The assistant's proposed fairness controls, baseline refinements and implementation claims are not independent evidence of user preferences. No comparative experiments appear in this packet."
+      ]
+    }
+  ]
+}

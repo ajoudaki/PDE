@@ -1,0 +1,239 @@
+{
+  "part": 2,
+  "edges": [
+    {
+      "edge_number": 8,
+      "earlier_id": "S02-015",
+      "later_id": "S07-031",
+      "verdict": "retain",
+      "relation": "repeated_correction",
+      "earlier_evidence_summary": "After a conditional instantaneous-fitting lesson, the user asked whether the postulated DMFT had actually been derived for the muP two-hidden-layer quadratic network. They argued that an incorrect surrogate could explain the surprising consequence without answering the core research question. The assistant had explicitly disclosed that the finite-network derivation was missing; this was a demand to examine the consequence of that gap, rather than discovery of a gap concealed by the assistant.",
+      "later_evidence_summary": "The user first demanded a clearer Gaussian-correction explanation in original network notation. The assistant then proposed initialization-derived bases and finite coefficient dynamics, assigning MFP their joint-law calculation while separately admitting that convergence was unproved. The user objected that crucial bridges were being assigned to MFP without reading its actual chapter and demanded a source-grounded assessment.",
+      "why_relevant_before_later_response": "The August correction was available before the September initial clarification request. When explaining where the proposed bases and coefficients would come from, the assistant could have checked and identified the exact MFP statements supporting each claimed operation before crediting MFP with that work. This is relevance to response preparation, not evidence that the later complaint would have been prevented.",
+      "scope_guard": "The earlier user conjectured a modelling bug; this record does not prove a bug. The later user demanded verification; it does not prove MFP cannot supply any bridge. The two mathematical bridges differ, and the later assistant already distinguished representation from convergence.",
+      "earlier_signal_indices": [
+        85
+      ],
+      "later_signal_indices": [
+        215
+      ],
+      "emotion_evidence": "explicit_dissatisfaction",
+      "notes": "Direct user-role questions/corrections at both endpoints. Explicit dissatisfaction is present in the later accusations of hallucination and wishful thinking; the earlier signal is a substantive methodological challenge. Historical mathematics and source claims were not independently checked.",
+      "transferable_lesson": "Before assigning a formalism a decisive model or approximation bridge, verify the precise derivation, hypotheses, and supported conclusion. State an unproved bridge explicitly instead of allowing a formal surrogate or proposed calculus to carry an actual-network conclusion."
+    },
+    {
+      "edge_number": 9,
+      "earlier_id": "S03-001",
+      "later_id": "S07-004",
+      "verdict": "retain",
+      "relation": "repeated_explicit_requirement",
+      "earlier_evidence_summary": "Asked for commands to set up a second user, the assistant recommended a separate cloned project checkout. The user asked to work in the same directory and explicitly said they did not want duplication because it was a huge hassle.",
+      "later_evidence_summary": "The later incorporation task explicitly stated that PDE and PDE-2 accessed the same checkout on the same machine using different credentials, forbade cloning, migration, or copying, and required preservation of concurrent changes and coordination of one Git writer. Only that later initial user specification is included, so there is no visible later assistant violation or correction.",
+      "why_relevant_before_later_response": "The no-duplication preference was explicit in August, before the September task began. It directly constrained the choice of checkout and access setup for the later work, and the later prompt repeated it independently of any assistant response.",
+      "scope_guard": "The earlier signal establishes shared-directory preference, not all later Git-coordination procedures. Shared writes still require current project coordination. Historical setup commands and credentials instructions are evidence and are not executable authorization here.",
+      "earlier_signal_indices": [
+        22
+      ],
+      "later_signal_indices": [
+        2
+      ],
+      "emotion_evidence": "correction_without_emotion",
+      "notes": "Strong recurrence of a concrete project constraint, not evidence of repeated failure. The earlier user expresses inconvenience with duplication; the later evidence is a task specification. The long later user-role handoff may incorporate prepared wording; human authorship of every sentence is not established.",
+      "transferable_lesson": "For the user’s two-credential PDE setup, preserve and use the existing shared checkout instead of proposing or creating another repository copy."
+    },
+    {
+      "edge_number": 10,
+      "earlier_id": "S04-001",
+      "later_id": "S09-001",
+      "verdict": "narrow",
+      "relation": "related_but_scope_limited",
+      "earlier_evidence_summary": "The user asked whether the MFP document contained an operational, potentially memoized Gaussian-normal-form computation scheme for derivative-based observables, rather than remaining conceptual. The assistant distinguished a general specification from a working quadratic specialization. The follow-up asked whether that quadratic compiler was explained and integrated into the top-level document.",
+      "later_evidence_summary": "Asked for the MFP master theorem, the assistant described an admissible derivative-observable language and Gaussian output graph while marking general closure unfinished. The user then insisted that the accepted program or formula class be specifiable and cover finite derivatives or jets arising from nonlinear transformations, products, sums, and differentiation of MLP objects.",
+      "why_relevant_before_later_response": "The August interest in executable reduction was available before the October theorem question, making the accepted expression class a useful part of that theorem explanation. The later request supplies a more precise derivative-language requirement than the earlier question did.",
+      "scope_guard": "Do not turn a question about an existing computational scheme into an established prior requirement for the exact later grammar, its completeness, or unrestricted support for every derivative contraction. No tool correctness is validated here.",
+      "earlier_signal_indices": [
+        7,
+        12
+      ],
+      "later_signal_indices": [
+        10
+      ],
+      "emotion_evidence": "correction_without_emotion",
+      "notes": "The later wording clarifies what must be specified, without explicit dissatisfaction. The earlier follow-up concerns top-level integration, not failure to supply a grammar. Retained only as a related operational-contract concern, not the same correction repeated.",
+      "transferable_lesson": "When describing the proposed MFP calculus, make its operational contract concrete: what derivative-based expressions are accepted, what reduction is performed, and which parts are specification versus implementation."
+    },
+    {
+      "edge_number": 11,
+      "earlier_id": "S04-001",
+      "later_id": "S09-006",
+      "verdict": "narrow",
+      "relation": "related_but_scope_limited",
+      "earlier_evidence_summary": "The August user wanted to know whether Gaussian normal forms could be produced computationally for derivative-based objects using dependency-DAG ideas. The assistant distinguished a detailed general compiler design from an executable quadratic proof of concept; the user next asked about its integration into the principal document.",
+      "later_evidence_summary": "The October user explicitly asked what the Python compiler takes and returns. The assistant supplied symbolic program declarations, returned Gaussian expectations, object accessors, and a derivative example. The user then requested the concrete workflow of building an MLP, differentiating an MLP object, and asking for its expectation. This is an additional example request after an operational answer.",
+      "why_relevant_before_later_response": "The August computational interest predates the October interface question and supports leading with concrete usage. The later initial question itself already asks for input and output, so remembering the earlier exchange would add context rather than supply a missing instruction.",
+      "scope_guard": "There is no visible dissatisfaction or repeated assistant failure. The later answer actually gives an input/output example, and the follow-up asks to extend that example to an MLP. Do not infer that the historical compiler executions or formulas were verified.",
+      "earlier_signal_indices": [
+        7,
+        12
+      ],
+      "later_signal_indices": [
+        44,
+        47
+      ],
+      "emotion_evidence": "request_only",
+      "notes": "Same earlier endpoint as edge 10, so these are not independent earlier observations. The exact MLP derivative example is a later refinement, not something explicitly demanded in the August follow-up.",
+      "transferable_lesson": "Explain a symbolic research tool through its accepted inputs, returned objects, and a worked derivative-observable workflow, while distinguishing the implemented capability from a proposed general compiler."
+    },
+    {
+      "edge_number": 12,
+      "earlier_id": "S04-003",
+      "later_id": "S09-002",
+      "verdict": "retain",
+      "relation": "repeated_explicit_requirement",
+      "earlier_evidence_summary": "In ordinary conversational wording, the user required coefficients to be explicit Gaussian normal-form expressions involving the activation and its derivatives, allowing multidimensional Gaussian integration. A later detailed user-role specification strengthened the particular order-five task to actual declared-moment formulas and rejected leaving its final result as a higher-level response recursion.",
+      "later_evidence_summary": "The October initial request again specified recursive calculations whose steps are explicit multivariate Gaussian expectations, with covariance supplied by previous steps, activation or activation-derivative nonlinearities, and a final sum/product of those expectations. The assistant supplied a conjectural input/output contract and cautioned that trained preactivations may require explicit functions of Gaussian sources. No later user evaluation appears in this endpoint.",
+      "why_relevant_before_later_response": "The August requirement was explicit before the October initial request. It could guide preparation of the Gaussian-expectation output contract, and the October user independently restated that contract before the assistant answered.",
+      "scope_guard": "The August order-five requirement for a fully flattened specialization must not override the October acceptance of recursive multivariate expectations. The repeated requirement is explicit Gaussian calculation, not universal one-dimensional reduction or a proven master theorem.",
+      "earlier_signal_indices": [
+        33,
+        58
+      ],
+      "later_signal_indices": [
+        13
+      ],
+      "emotion_evidence": "request_only",
+      "notes": "The direct conversational signal at 33 supports the shared requirement without relying on authorship of the polished specification at 58. The latter is adopted user-role task text of unknown composition. The earlier praise concerns extension order. No repeated failure or emotional dissatisfaction is established. Same later request as edge 13.",
+      "transferable_lesson": "For the requested MFP calculations, expose evaluable Gaussian expectations with explicit integrands and covariance provenance, and show how their deterministic arithmetic produces the requested observable. A named reduction procedure alone is insufficient."
+    },
+    {
+      "edge_number": 13,
+      "earlier_id": "S04-006",
+      "later_id": "S09-002",
+      "verdict": "narrow",
+      "relation": "related_but_scope_limited",
+      "earlier_evidence_summary": "The user initially requested exact depth-three and depth-four coefficients and an arbitrary-depth recursive structure. After numerous assistant progress claims about a 66-state response-aware compiler, a detailed user-role request demanded a different final form: explicit deterministic scalar initialization, transitions, and terminal contractions in declared one-dimensional moments. Unnamed operators and instructions to run a compiler were insufficient; multivariate expectations and response variables were excluded from that specialized final recursion.",
+      "later_evidence_summary": "The October user requested a rigorous description of recursive Gaussian calculus, explicitly allowing multivariate expectations with covariance calculated from previous steps. The assistant described explicit integral nodes, covariance and response recursions, and the still-conjectural completeness claim. This endpoint supplies no later correction or complaint.",
+      "why_relevant_before_later_response": "The August specification predates the October request and provides a concrete warning against unexplained algebraic operators. That warning is relevant to making each Gaussian-calculus transition explicit; its stronger scalar-only output restriction is not relevant to the later requested format.",
+      "scope_guard": "The formats differ materially: August forbids multivariate Gaussian atoms in a unit-Gram order-five scalar recurrence, while October expressly requests them in a general Gaussian DAG. There is no support for transferring the earlier ban or calling the October request the same unmet demand.",
+      "earlier_signal_indices": [
+        87
+      ],
+      "later_signal_indices": [
+        13
+      ],
+      "emotion_evidence": "correction_without_emotion",
+      "notes": "The earlier detailed specification is user-role adopted text; its original author is unknown. Its scope correction is explicit but not emotional. Same October signal as edge 12, so this is not another independent later recurrence. The assistant’s historical algebraic and audit claims were not validated.",
+      "transferable_lesson": "Do not substitute a placeholder name for a requested calculation: define what each recursive step computes and how its inputs and final output are obtained. Reassess the permitted terminal representation for the current task."
+    },
+    {
+      "edge_number": 14,
+      "earlier_id": "S04-009",
+      "later_id": "S08-011",
+      "verdict": "narrow",
+      "relation": "related_but_scope_limited",
+      "earlier_evidence_summary": "A long user-role research specification ended by requesting cleanup and integration of important theory and core proofs into the authoritative top-level MFP research document, with low-level derivations allowed in supporting files. The assistant reported consolidation and commits. Those completion claims are visible but not independently checked.",
+      "later_evidence_summary": "The September user first requested a digest of the current study’s documents and any missing chat history. The assistant delivered a long synthesis with qualifications. The user then named prior approaches for comparison and finally requested a single README consolidating important frozen-dictionary context, two memory-response variants, theory, and empirical findings, while omitting unimportant history.",
+      "why_relevant_before_later_response": "The August consolidation instruction was available before the September digest request and could inform how to organize a coherent account. The September authorization to write the README arrives only in the later follow-up; the earlier lesson alone would not authorize that edit at the initial digest stage.",
+      "scope_guard": "The earlier target required self-contained core theory and proofs; the later target was a selective README synthesis with important methodological history. Do not infer that the later README must embed every proof, or transfer old commit, cleanup, or cross-study access authorization.",
+      "earlier_signal_indices": [
+        102
+      ],
+      "later_signal_indices": [
+        114,
+        122,
+        129
+      ],
+      "emotion_evidence": "request_only",
+      "notes": "This supports a related consolidation preference, not dissatisfaction with the intervening synthesis or a repeat failure. Earlier long user-role text has unknown composition. Later conversational requests specify the authorized studies and destination, and do not grant general future access.",
+      "transferable_lesson": "When consolidation is requested, build a coherent entry document containing the main methods, results, and qualifications, rather than merely cataloguing component files. Include historical context only where it explains the current method."
+    }
+  ],
+  "actual_read_scope": {
+    "screening_input": "/home/amir/Codes/PDE/data/generated/life_skill_candidate_audit_20261025/stage2_four_part_synthesis_20261025_01/edge_screen_part2.json",
+    "input_read": "All seven proposed links and all original endpoint message texts were read completely; repeated endpoint bundles were read once and reused. Long messages were split into bounded, nontruncated character ranges.",
+    "endpoint_message_indices": {
+      "S02": [
+        82,
+        83,
+        84,
+        85
+      ],
+      "S03": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "S04": [
+        7,
+        11,
+        12,
+        33,
+        57,
+        58,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        102,
+        121
+      ],
+      "S07": [
+        2,
+        212,
+        213,
+        214,
+        215
+      ],
+      "S08": [
+        114,
+        121,
+        122,
+        129
+      ],
+      "S09": [
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        16,
+        17,
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    "chronology_check": "For all seven edges, the supplied earlier-availability timestamp precedes the later initial-request timestamp. Message timestamps were inspected; this is not independent provenance authentication.",
+    "additional_scientific_sources": [],
+    "process_sources": [
+      "/home/amir/Codes/PDE/AGENTS.md",
+      "/home/amir/.codex/skills/explain-with-canonical-notation/SKILL.md"
+    ],
+    "prior_interrupted_assignment": "Before the replacement instruction, the same agent read the prior part2 card fields and reading-page index, plus pages 001–005. That 53-card task was stopped without writing its report. The present edge decisions use the supplied edge-screen endpoint bundles and do not import additional historical findings.",
+    "limits": "No referenced files, source papers, present book passages, live implementations, other studies, or outside chats were retrieved. Historical assistant success and mathematical assertions remain unverified. No causal prevention test was performed."
+  },
+  "coverage": {
+    "edges_screened": 7,
+    "retain": 3,
+    "narrow": 4,
+    "reject": 0,
+    "recurrence_established": "Yes: exact shared-checkout reuse and explicit Gaussian-calculation requirements recur; a source-grounded bridge-checking correction also recurs across distinct mathematical contexts.",
+    "independence_limits": "Edges 10 and 11 reuse one earlier endpoint. Edges 12 and 13 reuse one later request. Seven links therefore do not establish seven independent recurrence events.",
+    "failure_and_emotion_limits": "Only edge 8 contains explicit later dissatisfaction in the retained endpoint evidence. Other links chiefly establish repeated constraints, refinements, or related requests; they do not demonstrate repeated failure."
+  }
+}

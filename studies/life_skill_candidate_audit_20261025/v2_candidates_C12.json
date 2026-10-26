@@ -1,0 +1,266 @@
+{
+  "sample": "C12",
+  "packet_sha256": "f3126a5b08c235b458dd16ab854e8b8fcd19f60d2c84fff2358fe7ca9252ae4d",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "substantive_user_indices": [
+      2,
+      11,
+      21,
+      25,
+      33,
+      39
+    ],
+    "assistant_indices": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      35,
+      36,
+      37,
+      38,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "All six reading pages were read fully with bounded, nontruncated outputs; their byte lengths and SHA-256 hashes were verified against page_manifest.json.",
+      "The ten automatic setup bodies at indices 1, 3, 4, 10, 12, 13, 20, 24, 32, and 34 were excluded from behavioral evidence, as specified by the reading view.",
+      "Only this packet, its manifest and reading pages, the assigned extraction instructions, and the required shared presentation skill were consulted. Linked papers, attachments, project scientific material, other studies and other candidate reports were not consulted.",
+      "Mathematical assertions, claimed theorem applications, claimed full-text reading and claimed execution success are transcript evidence only and were not verified."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C12-001",
+      "signal_indices": [
+        2,
+        11
+      ],
+      "context_before_indices": [],
+      "initial_user_index": 2,
+      "assistant_answer_indices": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "followup_user_index": 11,
+      "other_context_indices": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "signal_type": [
+        "explicit_resolution_standard",
+        "explicit_constraint",
+        "repeated_request",
+        "persistence_request"
+      ],
+      "signal_attribution": "Direct user request and near-verbatim user reissue; the repeated wording is one interaction, not independent corroboration.",
+      "interaction_summary": "The user asks for a joint neural-network width/gradient-flow theorem and explicitly defines what would and would not count as resolution: an admissible existence theorem or a universal nonexistence theorem, with every layer active and both hidden layers learning. They prohibit substituting a weaker model or treating a failed scaling/proof route as nonexistence, and require rigorous external theorem support. After several assistant progress reports, the user reissues the request almost verbatim and adds an explicit instruction to continue until resolved. There is no intervening final answer and no explicit statement of frustration. The assistant subsequently claims a two-scale construction; later user formulations strengthen and amend the admissibility contract.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "In a research task with an explicit resolution contract, preserve the actual admissibility conditions throughout the search and report the exact claim level; a promising scaling, conditional result or failure of one proof route does not discharge a universal existence/nonexistence question.",
+          "future_trigger": "The user requests a complete theorem or exhaustive resolution and explicitly lists prohibited shortcuts, active mechanisms or quantifiers.",
+          "response_change": "Track the required conditions against the proposed proof, test whether a construction satisfies the original phenomenon, and label an incomplete proof unresolved instead of presenting a restricted result as the requested resolution.",
+          "persistence_reason": "The user spends substantial effort defining non-cheating and completeness criteria and retains these methodological requirements in later formulations, making the rigor standard plausibly reusable in similar research work.",
+          "scope": "Applies to demanding proof/research tasks with comparable contracts. It does not establish a permanent preference for this network, this activation, or this particular conjecture.",
+          "uncertainty": "The user also insists on continuing to a resolution; that demand does not supply a proof or justify claiming success. No theorem in the transcript is accepted as established by this audit."
+        },
+        {
+          "lesson": "When using external theory to settle a research question, verify that a genuinely rigorous result covers the needed claim and that its full text supports the invocation.",
+          "future_trigger": "A proposed proof would rely on a named convergence framework, especially one that mixes formal and rigorous results.",
+          "response_change": "Retrieve and inspect the actual theorem and its hypotheses before relying on it; distinguish formal literature or an unsupported analogy from a theorem that closes the obligation.",
+          "persistence_reason": "This is an explicit methodological restriction in the request, and the later source-audit interaction gives it a concrete target.",
+          "scope": "Rigorous scientific and mathematical work where an external theorem bears the proof burden; it is not a request to audit every casual citation at the same depth.",
+          "uncertainty": "The precise prohibition concerns DMFT in this task. Generalization to other theorem-dependent work is plausible but tentative."
+        },
+        {
+          "lesson": "An explicit full-resolution goal is a cue to persist through alternative proof routes instead of ending with a candidate scaling or a report that the first approach failed.",
+          "future_trigger": "The user explicitly sets an ongoing research goal and says to continue until the stated objective is resolved.",
+          "response_change": "Continue independent routes and audits while useful progress remains possible, and make a stopping report distinguish an actual resolution from an unresolved obstruction.",
+          "persistence_reason": "The reissued prompt specifically adds the continuation instruction after multiple progress updates, so it plausibly corrects a tendency to stop before the requested objective.",
+          "scope": "Authorized sustained research work; this observation is task-conditioned and does not imply unlimited work on every request.",
+          "uncertainty": "The transcript does not show an actual premature final answer before the reissue, so dissatisfaction with the preceding updates cannot be inferred."
+        }
+      ],
+      "availability_after_index": 11,
+      "duplicate_or_revision_indices": [
+        11
+      ],
+      "later_update_indices": [
+        21,
+        25
+      ],
+      "confidence": "high",
+      "limitations": [
+        "No earlier substantive conversational context precedes the initial request; the preceding message is automatic setup.",
+        "The assistant messages before the followup are progress reports, not a completed proof. The subsequent assistant continuation is recorded in other_context_indices because it follows the followup.",
+        "Indices 21 and 25 are later changes to the task contract, not additional signals available at index 11. They exclude the tangent construction and then remove an imposed learning-rate normalization.",
+        "A demanding mathematical task alone is not being converted into a personal preference; these hypotheses concern the explicitly stated standards of proof, admissibility, and persistence."
+      ]
+    },
+    {
+      "local_id": "C12-002",
+      "signal_indices": [
+        21,
+        25
+      ],
+      "context_before_indices": [
+        18,
+        19
+      ],
+      "initial_user_index": 21,
+      "assistant_answer_indices": [
+        22,
+        23
+      ],
+      "followup_user_index": 25,
+      "other_context_indices": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "signal_type": [
+        "adopted_task_revision",
+        "explicit_admissibility_criteria",
+        "scope_correction"
+      ],
+      "signal_attribution": "User-submitted formal task formulations, treated as adopted constraints; the original authorship of the polished formulations is not established. Assistant acknowledgments are not independent human feedback.",
+      "interaction_summary": "After the assistant proposes a divergent-background, two-scale marked limit with frozen normalized features, the user supplies a strengthened task requiring finite nondegenerate raw hidden-state laws, nonlinear motion in both layers, an evolving kernel, closed autonomous dynamics, and full compact-time convergence. The assistant explicitly recognizes that the earlier tangent construction is excluded, then suggests a universal obstruction from the normalized learning-rate scalers in that formulation. The next user formulation removes that normalization and says that finite nonzero kernel, loss and feature dynamics should determine the clock. The two formal sends are grouped as one revision interaction. The assistant later claims an affirmative construction under the amended contract; the audit does not verify it.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When a user sharpens a research question after a proposed solution, carry the operational definition of the desired phenomenon into the next attempt rather than satisfying a proxy that loses it.",
+          "future_trigger": "A proposed scaling, limit or reduction could make named observables move while its leading physical state is frozen, divergent, linearized or otherwise outside the user's stated phenomenon.",
+          "response_change": "Check raw state tightness, actual displacement, retained nonlinearity and active mechanisms against the updated contract before declaring success; reject a tangent or rescaled surrogate when the user explicitly excludes it.",
+          "persistence_reason": "The revision explicitly anticipates several ways that a formally active model can miss the desired feature-learning phenomenon. That makes fidelity to the intended mechanism a plausible lesson for later model-reduction and limit questions.",
+          "scope": "Similar research tasks involving limits, scaling and model substitutions. The individual hidden-state and kernel conditions remain specific to this investigation.",
+          "uncertainty": "This is a contextual clarification of a mathematical contract, not evidence that the user opposes tangent limits, normalization or linearization in all settings."
+        },
+        {
+          "lesson": "Do not introduce a convenience normalization that can remove admissible regimes; distinguish an arbitrary clock convention from constraints required by the scientific question, and reevaluate an obstruction when that convention is revised.",
+          "future_trigger": "A scaling proof would impose a bound or normalization on free hyperparameters, or a no-go result depends on such a bound.",
+          "response_change": "Expose the role of the normalization, check whether rescaling time changes the admissible regime, and rerun the conclusion under the latest user-authorized parameter freedom rather than carrying over the earlier obstruction.",
+          "persistence_reason": "The user explicitly calls the normalization artificial and replaces it with observable-based conditions, giving a concrete methodological correction beyond merely asking for a different theorem.",
+          "scope": "Hyperparameter scaling and limiting-dynamics problems in which the clock is part of what is being determined.",
+          "uncertainty": "The normalized scalers appeared in the user's own preceding formal task. This is therefore a revision of the adopted problem, not proof that the assistant independently invented that restriction or that all normalizations are unacceptable."
+        }
+      ],
+      "availability_after_index": 25,
+      "duplicate_or_revision_indices": [
+        25
+      ],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "The user does not explicitly criticize the earlier two-scale answer in ordinary prose; its exclusion is encoded in the revised task and acknowledged by the assistant.",
+        "The origin of the formal formulations is unknown, so the report attributes them as adopted user constraints without assuming they are spontaneous evaluations.",
+        "The initial normalized-scaler formulation is superseded by index 25. It must not become a reusable instruction to bound all learning-rate scalers.",
+        "The assistant continuation after index 25 is in other_context_indices, strictly outside the initial-to-followup answer interval.",
+        "These are plausible methodological lessons, with greater contextual dependence than a general personal preference."
+      ]
+    },
+    {
+      "local_id": "C12-003",
+      "signal_indices": [
+        33,
+        39
+      ],
+      "context_before_indices": [
+        31
+      ],
+      "initial_user_index": 33,
+      "assistant_answer_indices": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "followup_user_index": 39,
+      "other_context_indices": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "signal_type": [
+        "theorem_invocation_challenge",
+        "explicit_audit_request",
+        "complete_rework_request"
+      ],
+      "signal_attribution": "Direct user questions and followup request. The assistant's claimed paper reading and proof verdict are not independent verification or user endorsement.",
+      "interaction_summary": "Following an assistant answer claiming a full joint continuous-time limit and invoking a Tensor Programs theorem, the user asks whether the theorem is used correctly and explicitly requests the complete paper text, an in-depth reading, and an audit of both hypotheses and justified conclusions. The assistant reports checking the restatement and underlying proof source, limits the imported theorem to fixed finite Euler meshes, and claims separate estimates preserve the affirmative conclusion. The user then asks for the original statement to be fully resolved again, framing the finding as showing that a continuous-time result cannot follow from the TP invocation. The later assistant answer again claims a full affirmative proof with a separate bridge. There is no subsequent user confirmation that this resolves the concern.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "A challenge to a theorem invocation calls for a primary-source audit of the full logical dependency, including the proof source when the cited statement delegates its proof elsewhere.",
+          "future_trigger": "The user questions whether an external theorem actually applies, or a proposed result depends critically on a theorem whose statement is being paraphrased.",
+          "response_change": "Read the complete relevant source, reconstruct the precise admissible objects and assumptions, map each hypothesis to the construction, and state separately which conclusions are actually delivered. Use the rigorous-proof workflow when requested.",
+          "persistence_reason": "The user asks for this depth explicitly and distinguishes obligations for the theorem from what can be concluded, making the desired audit behavior recognizable in future proof work.",
+          "scope": "High-stakes theorem-dependent mathematical reasoning, especially a correctness challenge after an asserted proof.",
+          "uncertainty": "The interaction does not verify that the assistant actually completed all claimed reading or that its audit verdict is mathematically correct."
+        },
+        {
+          "lesson": "Preserve theorem quantifiers and separate an imported finite-step result from any additional argument needed for a continuous-time or growing-step limit.",
+          "future_trigger": "A proof moves from fixed finite computations or fixed-step convergence to a joint compact-time limit, path-space statement, or number of iterations that depends on width.",
+          "response_change": "Identify the missing uniform estimates and limiting arguments explicitly; do not attribute the stronger conclusion to the fixed-program theorem, and do not treat an explanation of the theorem's narrow scope as the finished original proof.",
+          "persistence_reason": "The user's audit targets both the assumptions and the scope of conclusions, and the followup specifically returns to the continuous-time gap.",
+          "scope": "Convergence proofs with changed orders of limits or growing algorithmic horizons. It does not imply that Tensor Programs can never be used as one ingredient in a continuous-time proof.",
+          "uncertainty": "The user and assistant frame the audit outcome differently: the assistant maintains that independent estimates preserve the theorem, while the user describes the continuous-time TP invocation as insufficient. This audit records the concern without deciding the mathematics."
+        },
+        {
+          "lesson": "After an audit identifies or narrows a proof gap, the next deliverable may need to be a complete revised resolution of the original statement, not just a caveat about the cited theorem.",
+          "future_trigger": "The user explicitly asks to resolve the original question again after reviewing a flaw or unsupported inference in the earlier answer.",
+          "response_change": "Rebuild the argument under the corrected claim boundaries, recheck all original conditions, and make the new answer self-contained about what proves the desired result and what remains unresolved.",
+          "persistence_reason": "The followup explicitly requests a full re-resolution rather than stopping at the source audit, suggesting a reusable expectation of substantive remediation when a proof is challenged.",
+          "scope": "Responses to correctness audits and proof repairs; a complete rewrite is indicated by an explicit request such as this one, not every routine followup.",
+          "uncertainty": "No later human reaction establishes that the final reworked answer met the user's standard, and its affirmative conclusion is not accepted as a verified result."
+        }
+      ],
+      "availability_after_index": 39,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "The source papers and temporary extracted texts linked by the assistant were not opened in this audit.",
+        "The followup is an explicit request to redo the original resolution, but it does not by itself establish frustration or a mathematically correct rejection of the assistant's whole construction.",
+        "The later re-resolution replies, indices 40 through 44, are recorded only as other context because they follow the followup user message.",
+        "There is no subsequent user reaction to the final re-resolution."
+      ]
+    }
+  ]
+}

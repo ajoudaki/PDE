@@ -1,0 +1,572 @@
+{
+  "sample": "C18",
+  "packet_sha256": "828b4c5a399c5725be87ae67ae542fb2927348f82199110a6459204afde36ffc",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "substantive_user_indices": [
+      2,
+      19,
+      21,
+      25,
+      26,
+      30,
+      32,
+      35,
+      37,
+      40,
+      42,
+      44,
+      46,
+      47,
+      49,
+      53,
+      55
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      22,
+      23,
+      24,
+      27,
+      28,
+      29,
+      31,
+      33,
+      34,
+      36,
+      38,
+      39,
+      41,
+      43,
+      45,
+      48,
+      50,
+      51,
+      52,
+      54,
+      56,
+      57,
+      58,
+      59
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "Setup message M1 was excluded by the reading view. All five reading pages were read completely with no truncated tool output; page-boundary continuations were included.",
+      "This is a behavioral extraction only. Scientific correctness, execution claims, review independence, linked artifacts and claimed promotion were not independently verified.",
+      "Ordinary clarification questions below are retained as tentative teaching-context signals, not evidence of frustration or durable personal preferences."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C18-001",
+      "signal_indices": [
+        2
+      ],
+      "context_before_indices": [],
+      "initial_user_index": 2,
+      "assistant_answer_indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "followup_user_index": 19,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_work_instruction",
+        "scope_and_evidence_discipline"
+      ],
+      "signal_attribution": "User-role research brief explicitly submitted for the task; whether the long prepared text was personally drafted or adopted is unknown. These are adopted work instructions, not independent feedback on the assistant.",
+      "interaction_summary": "The opening research brief requires completion beyond a plan or arbitrary batch, exact disclosure of unresolved obstacles, quantitative honesty about a possibly tiny robustness radius, bounded alternatives and independent reviews. The assistant later reports a completed theorem and reviewed proposal; the next user request asks for explanation rather than confirming that every process requirement was satisfied.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For a substantial research assignment, continue through the authorized target and verification, while reporting a genuine remaining gap precisely instead of manufacturing success.",
+          "future_trigger": "A future research task asks for a resolved theorem or a complete investigation.",
+          "response_change": "Plan work through proof and review completion; if blocked scientifically, distinguish a failed route from a counterexample and state the strongest completed result.",
+          "persistence_reason": "The brief emphatically specifies how to work and when to stop, beyond its particular model.",
+          "scope": "Research tasks with comparable authorization and scope; does not authorize unbounded expansion or arbitrary computation.",
+          "uncertainty": "This is a prepared task instruction, not proof that the user wants the same execution depth for every question."
+        },
+        {
+          "lesson": "Expose the actual scale and practical meaning of quantitative guarantees, and bound attempts to improve weak constants.",
+          "future_trigger": "A research guarantee has explicit but potentially unusable constants.",
+          "response_change": "Give an evaluable bound and explain what it admits; distinguish positivity, certified size and conservatism, then try only a targeted improvement at the named bottleneck.",
+          "persistence_reason": "The brief explicitly rejects hiding extremely small neighborhoods behind unspecified constants or claiming broad generalization.",
+          "scope": "Quantitative theory and interpretation of guarantees.",
+          "uncertainty": "The exact radius target and permitted improvement budget are task-specific; no scientific validity is inferred from the later assistant claims."
+        },
+        {
+          "lesson": "Preserve evidence boundaries and require fresh complete independent review before treating a research package as accepted or promoting it.",
+          "future_trigger": "A future research packet is ready for scientific acceptance or integration into established material.",
+          "response_change": "Use maintained statements as authority, retain corrections and adverse reports, review complete frozen inputs, and present a concrete reviewed addition for the applicable approval gate.",
+          "persistence_reason": "The user gives detailed source, review and promotion instructions that concern work quality rather than only the theorem.",
+          "scope": "This repository and similar explicitly gated research workflows; follow current instructions rather than copying historical file paths.",
+          "uncertainty": "The brief may repeat repository policy. It does not establish that claimed review execution actually occurred."
+        }
+      ],
+      "availability_after_index": 2,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "The mathematical target, architecture, model constants, forbidden campaigns and exact deliverables are task choices, not extracted personal preferences.",
+        "M19 is a request for explanation, not an acceptance of all execution claims."
+      ]
+    },
+    {
+      "local_id": "C18-002",
+      "signal_indices": [
+        19,
+        21
+      ],
+      "context_before_indices": [
+        18
+      ],
+      "initial_user_index": 19,
+      "assistant_answer_indices": [
+        20
+      ],
+      "followup_user_index": 21,
+      "other_context_indices": [
+        22,
+        23,
+        24
+      ],
+      "signal_type": [
+        "explicit_presentation_request",
+        "correction"
+      ],
+      "signal_attribution": "Direct user requests; no wrapper or quoted speaker is evident.",
+      "interaction_summary": "After the reported theorem, the user asks for a very clear, concise, self-contained explanation. The assistant gives a mostly verbal interpretation with a few formulas. The user explicitly redirects: they want the mathematical core, not just words. The subsequent assistant response supplies a derivation; later notation corrections are preserved separately.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "A clear concise explanation of a proven mathematical result should include its mathematical mechanism, rather than stopping at an accessible verbal summary.",
+          "future_trigger": "The user asks to explain a proven theorem clearly, concisely and self-containedly.",
+          "response_change": "State the result briefly and then derive the decisive identity or inequality with enough setup to follow it; use prose to connect the mathematics.",
+          "persistence_reason": "The correction explicitly identifies what the first explanation lacked, and describes an explanatory behavior reusable for future theorem discussions.",
+          "scope": "Explanations of research results; does not imply every answer must contain a full proof.",
+          "uncertainty": "The desired depth varies with the question; this exchange does not provide a target length or indicate dissatisfaction with every part of M20."
+        }
+      ],
+      "availability_after_index": 21,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        25,
+        26
+      ],
+      "confidence": "high",
+      "limitations": [
+        "M22-M24 occur after the corrective follow-up and therefore are recorded as other context, not as answers preceding that feedback."
+      ]
+    },
+    {
+      "local_id": "C18-003",
+      "signal_indices": [
+        25,
+        26
+      ],
+      "context_before_indices": [
+        21,
+        24
+      ],
+      "initial_user_index": 25,
+      "assistant_answer_indices": [
+        27,
+        28,
+        29
+      ],
+      "followup_user_index": 30,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_presentation_preference",
+        "correction",
+        "duplicate_revision"
+      ],
+      "signal_attribution": "Direct user instructions; M26 is a near-duplicate resend of M25 adding an emphasis on clarity.",
+      "interaction_summary": "Following an explanation that introduces several abstract state, operator and scalar shorthands, the user requests canonical notation, only minimal core symbols, explicit notation for everything else, and an explanation of what was proved before how it was proved. The near-duplicate send adds strong clarity emphasis. The assistant rewrites with layer-indexed weights and a theorem-first structure; the next user asks about the probability limit.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Use canonical domain notation with very few auxiliary symbols, writing other quantities explicitly and defining them when needed.",
+          "future_trigger": "Preparing a mathematical explanation with a temptation to compress the argument into new shorthand variables or abstract state notation.",
+          "response_change": "Retain familiar layer or object notation; introduce only symbols that simplify the core argument and keep their definitions adjacent.",
+          "persistence_reason": "The user directly prescribes a reusable notation policy and reinforces the same request in a resend.",
+          "scope": "Mathematical explanations and derivations; source notation may still require an explicit correspondence.",
+          "uncertainty": "The exchange does not specify an absolute symbol count or prohibit all shorthand."
+        },
+        {
+          "lesson": "Explain the proved claim before presenting its proof, in an exceptionally clear self-contained progression.",
+          "future_trigger": "Explaining the outcome and proof of a completed theorem.",
+          "response_change": "Begin with the result, setup and qualification; then derive the mechanism in a sequence whose symbols and dependencies are already defined.",
+          "persistence_reason": "The requested order and clarity level are explicit presentation instructions rather than a new research target.",
+          "scope": "Theorem explanations; not evidence that all operational status updates require a theorem-and-proof format.",
+          "uncertainty": "No explicit praise or confirmation follows the rewrite; M30 is an ordinary clarification, not evidence that the rewrite fully succeeded."
+        }
+      ],
+      "availability_after_index": 26,
+      "duplicate_or_revision_indices": [
+        26
+      ],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C18-004",
+      "signal_indices": [
+        30
+      ],
+      "context_before_indices": [
+        29
+      ],
+      "initial_user_index": 30,
+      "assistant_answer_indices": [
+        31
+      ],
+      "followup_user_index": 32,
+      "other_context_indices": [],
+      "signal_type": [
+        "clarification_of_limit_scope"
+      ],
+      "signal_attribution": "Direct user question, not an explicit complaint.",
+      "interaction_summary": "The user asks whether the phrase probability tending to one in the stated limit refers to width. The assistant spells out simultaneous width, GD-step and empirical-law limits, fixes the population and time, and distinguishes initialization-only from joint sample/initialization probability. The user next asks where the step assumption originates.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When stating an asymptotic probability guarantee, make the limiting quantities and sources of randomness explicit instead of relying on the phrase stated limit.",
+          "future_trigger": "An explanation claims a theorem holds with probability tending to one.",
+          "response_change": "Put the simultaneous limits next to the probability claim, identify fixed quantities, and say whether probability is over initialization, data, or both.",
+          "persistence_reason": "The user pauses specifically to identify the width limit, exposing a predictable ambiguity in this kind of statement.",
+          "scope": "Asymptotic learning theorems with multiple limits and randomness sources.",
+          "uncertainty": "This is an ordinary clarification of this theorem. It is weak evidence of a durable preference and does not show the user objected to all omitted technical conditions."
+        }
+      ],
+      "availability_after_index": 30,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": [
+        "The later step-condition qualification in M34 changes the condition claimed in this answer; that scientific claim is not independently checked."
+      ]
+    },
+    {
+      "local_id": "C18-005",
+      "signal_indices": [
+        32
+      ],
+      "context_before_indices": [
+        29,
+        30,
+        31
+      ],
+      "initial_user_index": 32,
+      "assistant_answer_indices": [
+        33,
+        34
+      ],
+      "followup_user_index": 35,
+      "other_context_indices": [],
+      "signal_type": [
+        "assumption_provenance_question",
+        "assistant_reported_correction"
+      ],
+      "signal_attribution": "Direct user provenance question; the claim that the earlier statement was unnecessarily strong is made by the assistant in M34, not independently by the user.",
+      "interaction_summary": "The user asks whether the GD-step assumption comes from invoked theorems or the assistant proof. The assistant says the stronger condition was inherited conservatively, claims its direct comparison proof needs only a vanishing step, and acknowledges that the distinction should have been made earlier. The user then changes to the distance definition.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Distinguish assumptions inherited from a cited theorem from those actually used by the present proof, and flag conservative restrictions.",
+          "future_trigger": "A theorem explanation includes a non-obvious technical hypothesis imported from a prior result.",
+          "response_change": "Trace the hypothesis to the precise proof step, say which conclusion invokes it, and separately state any weaker condition the current proof supports.",
+          "persistence_reason": "The user specifically investigates provenance rather than accepting a listed condition; that work decision can recur in proof-based research.",
+          "scope": "Theorem statements, dependency audits and explanations of technical assumptions.",
+          "uncertainty": "The transcript assistant claims the proof supports a weakening; this audit does not verify it, and no user confirmation follows."
+        }
+      ],
+      "availability_after_index": 32,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "The reusable signal is demand for assumption provenance, not a conclusion that this historical theorem actually permits a weaker step condition."
+      ]
+    },
+    {
+      "local_id": "C18-006",
+      "signal_indices": [
+        35
+      ],
+      "context_before_indices": [
+        34
+      ],
+      "initial_user_index": 35,
+      "assistant_answer_indices": [
+        36
+      ],
+      "followup_user_index": 37,
+      "other_context_indices": [],
+      "signal_type": [
+        "definition_request"
+      ],
+      "signal_attribution": "Direct user question, not an explicit complaint or a general declaration of unfamiliarity.",
+      "interaction_summary": "The user asks how Wasserstein distance is defined here. The assistant defines the joint input-label space, coupling infimum and normalized cost, then explains angular movement and label-flip contributions. The next user asks how to interpret the result as generalization.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For a central metric in a self-contained theorem explanation, spell out its exact domain and cost rather than relying only on its name.",
+          "future_trigger": "A result depends on a named transport distance whose normalization and label treatment affect interpretation.",
+          "response_change": "Write the defining optimization and explain the admissible couplings, input normalization and label-change cost before using neighborhood size intuitions.",
+          "persistence_reason": "The wording here asks for the local definition, suggesting that concrete normalization matters for understanding the result beyond a generic name.",
+          "scope": "Explanations where the metric convention materially changes the claim.",
+          "uncertainty": "This is only a one-off definition question and may simply identify a temporary knowledge gap; it should not be stored as a blanket preference or claim that the user does not know Wasserstein distance."
+        }
+      ],
+      "availability_after_index": 35,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": [
+        "No explicit feedback evaluates whether the definition or geometric examples were useful."
+      ]
+    },
+    {
+      "local_id": "C18-007",
+      "signal_indices": [
+        37,
+        40
+      ],
+      "context_before_indices": [
+        36
+      ],
+      "initial_user_index": 37,
+      "assistant_answer_indices": [
+        38,
+        39
+      ],
+      "followup_user_index": 40,
+      "other_context_indices": [
+        41,
+        42,
+        43
+      ],
+      "signal_type": [
+        "interpretation_request",
+        "clarification_of_object_roles"
+      ],
+      "signal_attribution": "Direct user questions; M40 is a proposed interpretation rather than an explicit complaint.",
+      "interaction_summary": "The user asks for a generalization interpretation. The assistant distinguishes population risk from whole-circle reference agreement and introduces population, empirical sample and reference law. The user then asks whether the two-point reference is like the finite training dataset. The assistant separates the three roles in a table; a further user question checks that input-label pairs are iid from the population, which the assistant confirms with initialization independence.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When explaining generalization, distinguish the population, the actual sampled training data and any analytic reference distribution before interpreting risk bounds.",
+          "future_trigger": "A theorem uses multiple measures and a reference model while claiming population generalization.",
+          "response_change": "Map each symbol to its data role, say what the network trains on and tests on, and write the sampling relation explicitly, including independence when relevant.",
+          "persistence_reason": "The user tests the mapping and initially identifies the reference with the training set; explicit role mapping can prevent the same ambiguity before a future response.",
+          "scope": "Statistical learning explanations involving a reference law in addition to population and empirical measures.",
+          "uncertainty": "This is contextual conceptual clarification, not evidence of persistent inability or dissatisfaction. The user does not explicitly rate the role table."
+        }
+      ],
+      "availability_after_index": 40,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "M41-M43 are after the first follow-up and remain other context. The iid clarification is preserved without treating it as a separate complaint or inventing an iid preference for all theorems."
+      ]
+    },
+    {
+      "local_id": "C18-008",
+      "signal_indices": [
+        44
+      ],
+      "context_before_indices": [
+        29,
+        43
+      ],
+      "initial_user_index": 44,
+      "assistant_answer_indices": [
+        45
+      ],
+      "followup_user_index": 46,
+      "other_context_indices": [],
+      "signal_type": [
+        "clarification_of_time_scope"
+      ],
+      "signal_attribution": "Direct user question, not an explicit complaint.",
+      "interaction_summary": "The user quotes the result without displayed time arguments and asks whether it applies at the end of training, one finite time or any finite time. The assistant restores the actual finite-network time and distinguishes it from the reference infinite-time endpoint. The next user asks which inequality measures ground-truth error.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Retain explicit time arguments and temporal quantifiers when summarizing a dynamical learning guarantee.",
+          "future_trigger": "A bound compares a trained finite-time model with an infinite-time reference or suppresses time notation.",
+          "response_change": "State the evaluation time and discrete-step convention next to the inequality, then distinguish one-time validity, interval validity and convergence at infinite time.",
+          "persistence_reason": "The user identifies several materially different interpretations of omitted time dependence; resolving this beforehand can improve future explanations.",
+          "scope": "Learning dynamics, finite-time guarantees and endpoint comparisons.",
+          "uncertainty": "The question is normal clarification of this statement, not a general prohibition on suppressing all arguments."
+        }
+      ],
+      "availability_after_index": 44,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C18-009",
+      "signal_indices": [
+        46,
+        47
+      ],
+      "context_before_indices": [
+        44,
+        45
+      ],
+      "initial_user_index": 46,
+      "assistant_answer_indices": [
+        48
+      ],
+      "followup_user_index": 49,
+      "other_context_indices": [],
+      "signal_type": [
+        "interpretation_request",
+        "duplicate_revision"
+      ],
+      "signal_attribution": "Direct user questions; M47 repeats M46 with the tentative answer that the second inequality is the relevant one.",
+      "interaction_summary": "After the temporal clarification, the user asks whether the theorem controls ground-truth generalization error and which of the two inequalities says it is low; the resend suggests the second. The assistant identifies population mean squared error against a fresh input-label pair, distinguishing it from agreement with the learned reference prediction. The next user asks about a frozen-feature baseline.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Label the operational meaning of each bound, especially true population error versus agreement with a learned comparator.",
+          "future_trigger": "Presenting multiple prediction inequalities, one relative to a reference predictor and another involving population labels.",
+          "response_change": "Translate each inequality into the question it answers; explicitly identify the population-risk bound and avoid describing reference agreement as pointwise ground-truth accuracy.",
+          "persistence_reason": "The user asks which displayed claim establishes the desired statistical meaning; such labeling can guide a future summary before confusion arises.",
+          "scope": "Theorems with benchmark functions and separate population-risk claims.",
+          "uncertainty": "The user is checking an interpretation and offers the likely answer; no negative sentiment or durable conceptual deficit is inferred."
+        }
+      ],
+      "availability_after_index": 47,
+      "duplicate_or_revision_indices": [
+        47
+      ],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C18-010",
+      "signal_indices": [
+        49,
+        53
+      ],
+      "context_before_indices": [
+        48
+      ],
+      "initial_user_index": 49,
+      "assistant_answer_indices": [
+        50,
+        51,
+        52
+      ],
+      "followup_user_index": 53,
+      "other_context_indices": [
+        54
+      ],
+      "signal_type": [
+        "comparator_request",
+        "evaluative_scientific_feedback"
+      ],
+      "signal_attribution": "Direct user comparator question and subsequent evaluative remark; the baseline calculations and scientific claims are assistant assertions.",
+      "interaction_summary": "The user asks whether the result is better than training the same network with the last hidden features frozen, calling this lazy NTK. The assistant claims the frozen baseline also has low population risk and says the theorem does not show a feature-learning advantage. The user responds that this leaves them far from understanding why nonlinear features are good; the assistant agrees. The user later approves promotion despite that limitation.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Distinguish control of nonlinear learning and feature movement from evidence that learned features are beneficial under a matched baseline.",
+          "future_trigger": "Interpreting a successful nonlinear feature-learning theorem or proposing a follow-on result as an explanation of why learned features help.",
+          "response_change": "State what the comparison actually establishes, check a relevant frozen or kernel baseline when it is within scope, and name the missing advantage criterion rather than equating activity and low risk with benefit.",
+          "persistence_reason": "The user makes an evaluative connection to the broader explanatory goal after the comparator is discussed. This can change what is emphasized in future scientific interpretation and research-target assessment.",
+          "scope": "Research interpretation and explicitly scoped future problem selection; it does not authorize changing an already specified theorem target or launching extra experiments.",
+          "uncertainty": "The opening target explicitly excluded superiority, so this reaction does not retroactively make that target a failure. The exact future advantage criterion is not specified; baseline math is not verified."
+        }
+      ],
+      "availability_after_index": 53,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        55
+      ],
+      "confidence": "high",
+      "limitations": [
+        "M55 subsequently approves promotion. Preserve that qualification: the broader explanatory gap did not amount to rejection of the completed result.",
+        "The comparator requested is readout-only frozen features; the assistant distinguishes its terminology from full NTK. No general equivalence of baselines is adopted here."
+      ]
+    },
+    {
+      "local_id": "C18-011",
+      "signal_indices": [
+        55
+      ],
+      "context_before_indices": [
+        52,
+        53,
+        54
+      ],
+      "initial_user_index": 55,
+      "assistant_answer_indices": [
+        56,
+        57,
+        58,
+        59
+      ],
+      "followup_user_index": null,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_work_instruction",
+        "approval_with_gates"
+      ],
+      "signal_attribution": "Direct user approval and workflow instruction.",
+      "interaction_summary": "After agreeing that the broader benefit of nonlinear features remains unexplained, the user approves promoting this result to established material and explicitly asks to follow the gates workflow. The assistant says it will apply approval to the exact reviewed package and later reports promotion. No later user response is available.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "A user may approve promotion of a limited result while still considering the larger scientific motivation unresolved; keep the limitations visible and apply the requested gates.",
+          "future_trigger": "Receiving promotion approval after a discussion of the result limitations.",
+          "response_change": "Advance the approved concrete package through the applicable workflow, retaining the theorem scope and open mechanism question rather than interpreting approval as removal of limitations.",
+          "persistence_reason": "The approval is explicitly coupled to a workflow and follows a criticism of the larger explanatory progress, providing a useful distinction for future research coordination.",
+          "scope": "This repository promotion process; the authorization itself is specific to this historical package and must not be carried forward as blanket approval.",
+          "uncertainty": "The durable lesson is tentative because this is one authorization event. The assistant reports successful gates and integration without subsequent human confirmation."
+        }
+      ],
+      "availability_after_index": 55,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "No follow-up user message is present; the reported completion is assistant speech and not independently verified."
+      ]
+    }
+  ]
+}

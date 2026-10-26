@@ -1,0 +1,983 @@
+{
+  "sample": "S09",
+  "packet_sha256": "378879b6dbef853761f75f96eeadcfc61d7d68140cf10d789feb30dc901fe1e1",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "substantive_user_indices": [
+      2,
+      7,
+      10,
+      13,
+      18,
+      22,
+      30,
+      40,
+      42,
+      44,
+      47,
+      52,
+      56,
+      59,
+      65,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      81,
+      141,
+      150,
+      157,
+      166,
+      172,
+      174,
+      176,
+      178,
+      180,
+      183,
+      188,
+      191,
+      194,
+      206,
+      217,
+      221,
+      224,
+      228,
+      237,
+      240,
+      242,
+      249,
+      252,
+      254
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      41,
+      43,
+      45,
+      46,
+      48,
+      49,
+      50,
+      51,
+      53,
+      54,
+      55,
+      57,
+      58,
+      60,
+      61,
+      62,
+      63,
+      64,
+      66,
+      67,
+      69,
+      71,
+      73,
+      75,
+      77,
+      79,
+      80,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      167,
+      168,
+      169,
+      170,
+      171,
+      173,
+      175,
+      177,
+      179,
+      181,
+      182,
+      184,
+      185,
+      186,
+      187,
+      189,
+      190,
+      192,
+      193,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      218,
+      219,
+      220,
+      222,
+      225,
+      226,
+      227,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      238,
+      239,
+      241,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      250,
+      251,
+      253,
+      255
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "Automatic setup messages 1, 149, 216 and 223 excluded from all behavioral evidence and context.",
+      "Attachments and linked sources were not fetched; requests in 191 and 206 are only partly available.",
+      "Scientific and execution assertions are historical interaction evidence only, not audited or accepted results.",
+      "Pasted feedback in 2, 18, 30 and 166 is distinguished from direct human statements; repeated clarifications are not independent confirmations."
+    ]
+  },
+  "instances": [
+    {
+      "local_id": "S09-001",
+      "kind": [
+        "correction",
+        "scope_preference"
+      ],
+      "initial_user_index": 7,
+      "assistant_answer_indices": [
+        8,
+        9
+      ],
+      "followup_user_index": 10,
+      "signal_indices": [
+        10
+      ],
+      "context_indices": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "lesson": "Define the admissible MFP computation language explicitly, including derivatives of already differentiated objects and every fixed finite-order jet, rather than using an undefined admissible-observable label.",
+      "future_trigger": "Formulating a theorem or compiler contract for MFP.",
+      "scope": "Direct human clarification about intended MLP derivative-language scope; no scientific correctness endorsement.",
+      "rationale": "The user identifies the missing specification after the proposed theorem.",
+      "confidence": "high",
+      "availability_after_index": 10,
+      "feedback_target": "The theorem’s accepted programs",
+      "limitations": []
+    },
+    {
+      "local_id": "S09-002",
+      "kind": [
+        "method_preference"
+      ],
+      "initial_user_index": 13,
+      "assistant_answer_indices": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "followup_user_index": null,
+      "signal_indices": [
+        13
+      ],
+      "context_indices": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "lesson": "Present the intended MFP calculus constructively as recursive explicit multivariate Gaussian expectations, with covariances from prior steps and activation derivatives as nonlinear primitives.",
+      "future_trigger": "Explaining the output of MFP or designing its theorem presentation.",
+      "scope": "A direct requested output format for this project; existence of such reductions is not established by this audit.",
+      "rationale": "This describes what the user wants the theorem to make calculable.",
+      "confidence": "high",
+      "availability_after_index": 13,
+      "feedback_target": "Constructive form of the master theorem",
+      "limitations": [
+        "Follow-up 18 requests assessment of pasted feedback; its detailed scientific prose is not treated as independent human-authored teaching.",
+        "Standalone requested specification; no subsequent user confirmation of this particular lesson is used."
+      ]
+    },
+    {
+      "local_id": "S09-003",
+      "kind": [
+        "priority",
+        "satisfaction"
+      ],
+      "initial_user_index": 22,
+      "assistant_answer_indices": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "followup_user_index": 30,
+      "signal_indices": [
+        22,
+        30
+      ],
+      "context_indices": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "lesson": "For the requested MFP proof task, the user strongly prioritizes persistent, rigorous resolution and praises the delivered proof before asking to build on it.",
+      "future_trigger": "Planning sustained proof work requested by this user.",
+      "scope": "Task-specific ambition; never authorization to manufacture a positive proof or accept historical proof claims.",
+      "rationale": "The explicit do-not-stop request and later really-great-job response identify the valued outcome.",
+      "confidence": "high",
+      "availability_after_index": 30,
+      "feedback_target": "Claimed complete proof of the declared master theorem",
+      "limitations": []
+    },
+    {
+      "local_id": "S09-004",
+      "kind": [
+        "method_preference"
+      ],
+      "initial_user_index": 30,
+      "assistant_answer_indices": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "followup_user_index": null,
+      "signal_indices": [
+        30
+      ],
+      "context_indices": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "lesson": "Make MFP usable with an operational rulebook, complete worked transformations and a small typed symbolic compiler with inspectable formulas and traces.",
+      "future_trigger": "Packaging constructive research as usable theory and software.",
+      "scope": "The human explicitly requests these additions in the same study, referring to pasted recommendations; details are adopted task requirements, not independently verified claims.",
+      "rationale": "The request goes beyond a proof manuscript to a reproducible user-facing calculus.",
+      "confidence": "high",
+      "availability_after_index": 30,
+      "feedback_target": "Rulebook, examples and executable interface",
+      "limitations": [
+        "Standalone requested specification; no subsequent user confirmation of this particular lesson is used."
+      ]
+    },
+    {
+      "local_id": "S09-005",
+      "kind": [
+        "confusion",
+        "communication_preference"
+      ],
+      "initial_user_index": 30,
+      "assistant_answer_indices": [
+        39
+      ],
+      "followup_user_index": 42,
+      "signal_indices": [
+        40,
+        42
+      ],
+      "context_indices": [
+        30,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "lesson": "Lead with what the compiler computes and explain the two stages concretely: first form derivatives, then evaluate their width limit. The phrase exact at finite width versus Gaussian infinite-width evaluation confused this user.",
+      "future_trigger": "Explaining symbolic compilers with finite and limiting semantics.",
+      "scope": "Observed confusion in this MFP exchange; not a general preference to omit precision.",
+      "rationale": "Two successive direct questions show that the earlier distinction did not communicate the core purpose.",
+      "confidence": "high",
+      "availability_after_index": 42,
+      "feedback_target": "Finite-width wording in the completion summary",
+      "limitations": []
+    },
+    {
+      "local_id": "S09-006",
+      "kind": [
+        "method_preference"
+      ],
+      "initial_user_index": 44,
+      "assistant_answer_indices": [
+        45,
+        46
+      ],
+      "followup_user_index": 47,
+      "signal_indices": [
+        44,
+        47
+      ],
+      "context_indices": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "lesson": "Explain a symbolic mathematical tool with an actual input program and its returned formula; demonstrate the full path from constructing an MLP to differentiating an observable and requesting its expectation.",
+      "future_trigger": "Introducing a compiler API or showing a new supported mathematical query.",
+      "scope": "Direct human requests for concrete workflow, without independent confirmation of the assistant’s execution claims.",
+      "rationale": "The user moves from interface questions to a complete MLP query.",
+      "confidence": "high",
+      "availability_after_index": 47,
+      "feedback_target": "Compiler input and output explanation",
+      "limitations": []
+    },
+    {
+      "local_id": "S09-007",
+      "kind": [
+        "scope_preference"
+      ],
+      "initial_user_index": 52,
+      "assistant_answer_indices": [
+        53,
+        54,
+        55
+      ],
+      "followup_user_index": 59,
+      "signal_indices": [
+        52,
+        56,
+        59
+      ],
+      "context_indices": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "lesson": "Treat correlated multiple inputs, labels and symbolic input geometry as central MFP use cases; show them in a kernel-jet query rather than only numerical or single-input examples.",
+      "future_trigger": "Selecting compiler examples or supported query families.",
+      "scope": "This records desired use cases, not a current API support guarantee.",
+      "rationale": "Successive direct questions request correlations, labels, symbolic covariance and then an integrated example.",
+      "confidence": "high",
+      "availability_after_index": 59,
+      "feedback_target": "Expressiveness of the symbolic compiler",
+      "limitations": []
+    },
+    {
+      "local_id": "S09-008",
+      "kind": [
+        "correction",
+        "satisfaction",
+        "design_preference"
+      ],
+      "initial_user_index": 59,
+      "assistant_answer_indices": [
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "followup_user_index": 68,
+      "signal_indices": [
+        65,
+        68,
+        70
+      ],
+      "context_indices": [
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "lesson": "New admissible questions should require new input programs, not bespoke changes to the compiler. Distinguish raw compiler output from a manually regrouped presentation.",
+      "future_trigger": "Demonstrating a general symbolic tool on a fresh problem.",
+      "scope": "Human provenance checks and strong praise after the no-core-change explanation; does not certify that code actually remained unchanged.",
+      "rationale": "The user asks whether the compiler really returned the formula and whether it had to be modified, then expresses strong satisfaction.",
+      "confidence": "high",
+      "availability_after_index": 70,
+      "feedback_target": "Generality and provenance of the symbolic kernel-jet demonstration",
+      "limitations": []
+    },
+    {
+      "local_id": "S09-009",
+      "kind": [
+        "satisfaction",
+        "scope_preference"
+      ],
+      "initial_user_index": 74,
+      "assistant_answer_indices": [
+        75
+      ],
+      "followup_user_index": 76,
+      "signal_indices": [
+        74,
+        76
+      ],
+      "context_indices": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "lesson": "The user especially values arbitrary fixed-order per-sample output or loss jets while all parameters evolve under full-batch gradient flow, with symbolic geometry and labels.",
+      "future_trigger": "Choosing motivating examples for a neural calculus.",
+      "scope": "Satisfaction targets the stated capability; historical mathematical and software claims are unaudited.",
+      "rationale": "A direct detailed capability question is immediately followed by emphatic positive feedback.",
+      "confidence": "high",
+      "availability_after_index": 76,
+      "feedback_target": "Per-sample observables under whole-batch training",
+      "limitations": []
+    },
+    {
+      "local_id": "S09-010",
+      "kind": [
+        "organization_preference"
+      ],
+      "initial_user_index": 78,
+      "assistant_answer_indices": [
+        79,
+        80
+      ],
+      "followup_user_index": 81,
+      "signal_indices": [
+        78,
+        81
+      ],
+      "context_indices": [
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "lesson": "Consolidate theory, compiler and worked examples for promotion, and explicitly choose a placement that preserves the book’s overall organization.",
+      "future_trigger": "Preparing established book and code additions.",
+      "scope": "Direct project-specific request; current promotion instructions remain authoritative.",
+      "rationale": "The user separately emphasizes placement when authorizing the promotion process.",
+      "confidence": "high",
+      "availability_after_index": 81,
+      "feedback_target": "Book organization during promotion",
+      "limitations": []
+    },
+    {
+      "local_id": "S09-011",
+      "kind": [
+        "deliverable_preference"
+      ],
+      "initial_user_index": 157,
+      "assistant_answer_indices": [
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165
+      ],
+      "followup_user_index": null,
+      "signal_indices": [
+        157
+      ],
+      "context_indices": [
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165
+      ],
+      "lesson": "For the standalone MFP paper, use already promoted book and code content, include theorem, worked examples, compiler explanation and code in paper_MFP, write native LaTeX and compile it.",
+      "future_trigger": "Repackaging established research into a standalone paper.",
+      "scope": "A specific deliverable request, not blanket permission to reuse unpromoted material.",
+      "rationale": "The human specifies source authority, destination, contents and build validation.",
+      "confidence": "high",
+      "availability_after_index": 157,
+      "feedback_target": "Standalone paper bundle",
+      "limitations": [
+        "Standalone requested specification; no subsequent user confirmation of this particular lesson is used."
+      ]
+    },
+    {
+      "local_id": "S09-012",
+      "kind": [
+        "confusion",
+        "communication_preference"
+      ],
+      "initial_user_index": 166,
+      "assistant_answer_indices": [
+        167,
+        168,
+        169,
+        170,
+        171
+      ],
+      "followup_user_index": 176,
+      "signal_indices": [
+        172,
+        174,
+        176
+      ],
+      "context_indices": [
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177
+      ],
+      "lesson": "When comparing proof or formalization routes, answer directly whether the mathematical scope is restricted; distinguish deferred verification work from an actual limitation before detailing separate obligations.",
+      "future_trigger": "Explaining Lean plans or alternative proofs.",
+      "scope": "The other-thread proof summary in 166 is pasted evidence, not a human-verified result. Repeated near-duplicate questions are one sustained confusion signal.",
+      "rationale": "The user repeatedly asks whether the compiler cannot be formalized, then asks for a simple yes-or-no scope answer.",
+      "confidence": "high",
+      "availability_after_index": 176,
+      "feedback_target": "Ambiguous deferred symbolic-calculus verification language",
+      "limitations": []
+    },
+    {
+      "local_id": "S09-013",
+      "kind": [
+        "workflow_preference"
+      ],
+      "initial_user_index": 180,
+      "assistant_answer_indices": [
+        181,
+        182
+      ],
+      "followup_user_index": 183,
+      "signal_indices": [
+        180,
+        183,
+        188
+      ],
+      "context_indices": [
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190
+      ],
+      "lesson": "When research deliverables are ready, give their locations and precise commit status; preserve relevant reports outside temporary storage before completing an explicitly requested commit.",
+      "future_trigger": "Closing a research packaging task.",
+      "scope": "Commit authorization here is specific to this bundle, not standing permission to commit unrelated changes.",
+      "rationale": "The user asks about location, asks whether it is committed, orders a commit, then verifies completeness.",
+      "confidence": "high",
+      "availability_after_index": 188,
+      "feedback_target": "Persistence and repository status of the paper and reports",
+      "limitations": []
+    },
+    {
+      "local_id": "S09-014",
+      "kind": [
+        "priority"
+      ],
+      "initial_user_index": 191,
+      "assistant_answer_indices": [
+        192,
+        193
+      ],
+      "followup_user_index": 194,
+      "signal_indices": [
+        194
+      ],
+      "context_indices": [
+        191,
+        192,
+        193,
+        194,
+        195
+      ],
+      "lesson": "For positioning MFP, prioritize the master theorem and compiler as the contribution, rather than making the proof technique the central issue.",
+      "future_trigger": "Defining the scope of an MFP literature or contribution review.",
+      "scope": "Direct human answer to a scope question, with tentative perhaps wording. Original attached request is unavailable.",
+      "rationale": "The user explicitly names the main point when asked whether the cavity proof should count as a contribution.",
+      "confidence": "high",
+      "availability_after_index": 194,
+      "feedback_target": "Contribution emphasis for literature positioning",
+      "limitations": [
+        "The attachment text in 191 is not present and was not fetched."
+      ]
+    },
+    {
+      "local_id": "S09-015",
+      "kind": [
+        "dissatisfaction"
+      ],
+      "initial_user_index": 191,
+      "assistant_answer_indices": [
+        192,
+        193,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205
+      ],
+      "followup_user_index": 206,
+      "signal_indices": [
+        206
+      ],
+      "context_indices": [
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206
+      ],
+      "lesson": "The first MFP positioning review did not satisfy the user; on a redo, carefully re-read the clarified prompt rather than treating the earlier framing as accepted.",
+      "future_trigger": "Continuing this specific literature-review task.",
+      "scope": "Only dissatisfaction and a request for care are directly visible; the revised attachment contents are unavailable. Do not infer its detailed demands from assistant self-diagnosis.",
+      "rationale": "The human explicitly says the job was not done well and supplies a more detailed prompt.",
+      "confidence": "high",
+      "availability_after_index": 206,
+      "feedback_target": "First literature assessment and proposed framing",
+      "limitations": [
+        "Both relevant detailed prompts reside in unavailable attachments; no general literary preference or scientific conclusion is inferred."
+      ]
+    },
+    {
+      "local_id": "S09-016",
+      "kind": [
+        "scope_preference",
+        "correction"
+      ],
+      "initial_user_index": 228,
+      "assistant_answer_indices": [
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236
+      ],
+      "followup_user_index": 242,
+      "signal_indices": [
+        237,
+        240,
+        242
+      ],
+      "context_indices": [
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242
+      ],
+      "lesson": "For nonsmooth MFP work, the user wants a deep general extension of admissible activation derivatives, not just a ReLU or leaky-ReLU special case; explain exactly what the upgrade admits and retains.",
+      "future_trigger": "Scoping an activation-class extension and reporting partial results.",
+      "scope": "Desired research scope, not evidence that the proposed Dirac-based program is valid or feasible.",
+      "rationale": "The user asks for precise admission rules, requests a concise comparison, then explicitly rejects a narrow hacky upgrade.",
+      "confidence": "high",
+      "availability_after_index": 242,
+      "feedback_target": "Breadth of the reported nonsmooth extension",
+      "limitations": []
+    },
+    {
+      "local_id": "S09-017",
+      "kind": [
+        "communication_preference",
+        "priority"
+      ],
+      "initial_user_index": 242,
+      "assistant_answer_indices": [
+        243,
+        244,
+        245,
+        246,
+        247,
+        248
+      ],
+      "followup_user_index": 254,
+      "signal_indices": [
+        249,
+        252,
+        254
+      ],
+      "context_indices": [
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255
+      ],
+      "lesson": "Report activation extensions with separate guarantees for observable convergence, expectation convergence and variance; compare them directly with the original theorem and state what is still missing for named examples such as SELU.",
+      "future_trigger": "Explaining partial upgrades of a probabilistic theorem.",
+      "scope": "Human questions show which guarantee distinctions matter; no scientific claims in the historical answers are accepted as research.",
+      "rationale": "The user challenges a seemingly ReLU-only result and then asks whether expectation convergence means determinism and whether the original theorem had both guarantees.",
+      "confidence": "high",
+      "availability_after_index": 254,
+      "feedback_target": "SELU support and convergence guarantees of the extension",
+      "limitations": []
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "sample": "C19",
+  "packet_sha256": "b2e3ee3c74568048639fe180fe87deec59122fdb29f883ccab87c030b856e329",
+  "extractor_role": "coordinator",
+  "coverage": {
+    "read_pages": [
+      1,
+      2
+    ],
+    "substantive_user_indices": [
+      2,
+      5,
+      8,
+      11,
+      15,
+      18,
+      20,
+      23,
+      25,
+      28
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13,
+      14,
+      16,
+      17,
+      19,
+      21,
+      22,
+      24,
+      26,
+      27,
+      29,
+      30
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "The coordinator read every assigned reading page in complete bounded output while other extractors worked. This is not a blind extraction: earlier audit findings were already in coordinator context.",
+      "Historical product/version/security assertions and claimed execution outcomes are not independently verified. Referenced attachments and sources were not fetched."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C19-001",
+      "signal_indices": [
+        8
+      ],
+      "context_before_indices": [
+        2,
+        3,
+        4
+      ],
+      "initial_user_index": 5,
+      "assistant_answer_indices": [
+        6,
+        7
+      ],
+      "followup_user_index": 8,
+      "other_context_indices": [
+        9,
+        10
+      ],
+      "signal_type": [
+        "correction"
+      ],
+      "signal_attribution": "direct human request or correction",
+      "interaction_summary": "After being directed to a documented Auto-review switch, the user said that no such option was present. The assistant then acknowledged that documented availability had been treated as verified availability in this installation.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Distinguish a documented feature from one actually visible in the user account and interface.",
+          "future_trigger": "The user reports different feature menus or asks where to find a control that may depend on account availability.",
+          "response_change": "Check the actual visible interface first and make conditional instructions explicit instead of repeatedly directing the user to an unverified switch.",
+          "persistence_reason": "The user directly corrected a concrete mismatch between the prescription and their observed interface.",
+          "scope": "Version-sensitive app troubleshooting; no permanent conclusion about feature availability.",
+          "uncertainty": "The screenshots were not inspected in this extraction; their contents are known only through the visible conversation. No broader emotional state is inferred."
+        }
+      ],
+      "availability_after_index": 8,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "The screenshots were not inspected in this extraction; their contents are known only through the visible conversation. No broader emotional state is inferred."
+      ]
+    },
+    {
+      "local_id": "C19-002",
+      "signal_indices": [
+        15
+      ],
+      "context_before_indices": [
+        8,
+        9,
+        10
+      ],
+      "initial_user_index": 11,
+      "assistant_answer_indices": [
+        12,
+        13,
+        14
+      ],
+      "followup_user_index": 15,
+      "other_context_indices": [
+        16,
+        17
+      ],
+      "signal_type": [
+        "correction"
+      ],
+      "signal_attribution": "direct human request or correction",
+      "interaction_summary": "The assistant tried remote aliases from the current workspace, failed to resolve them and requested IP addresses. The user pointed out the SSH config and questioned whether the assistant was already on the target host; the assistant then checked its connection context.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Establish the actual execution host and which machine owns SSH aliases before asking the user for connection information.",
+          "future_trigger": "Remote troubleshooting involving local desktop aliases, remote shells and multiple host labels.",
+          "response_change": "Inspect the current execution context and accessible config, then distinguish local aliases from remote hostnames before prescribing another SSH hop.",
+          "persistence_reason": "The correction identifies an avoidable diagnostic detour and a reusable source of confusion in remote work.",
+          "scope": "Connection-context diagnosis; do not assume historical addresses or aliases are current.",
+          "uncertainty": "The user phrased the host identity tentatively. The historical assistant claims of command results are not independently authenticated."
+        }
+      ],
+      "availability_after_index": 15,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "The user phrased the host identity tentatively. The historical assistant claims of command results are not independently authenticated."
+      ]
+    },
+    {
+      "local_id": "C19-003",
+      "signal_indices": [
+        20
+      ],
+      "context_before_indices": [
+        15,
+        16,
+        17
+      ],
+      "initial_user_index": 18,
+      "assistant_answer_indices": [
+        19
+      ],
+      "followup_user_index": 20,
+      "other_context_indices": [
+        21,
+        22
+      ],
+      "signal_type": [
+        "clarification"
+      ],
+      "signal_attribution": "direct human request or correction",
+      "interaction_summary": "Asked for a command to run on the other machine, the assistant gave a local alias-discovery loop. The user clarified that they wanted to compare Codex versions, and the next answer supplied a direct version command.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Use the active diagnostic objective to resolve short follow-up requests for commands.",
+          "future_trigger": "The user asks what command to run during a specific comparison or troubleshooting step.",
+          "response_change": "Give the command that answers the active comparison first; avoid substituting an earlier investigative subtask.",
+          "persistence_reason": "An explicit clarification followed an answer directed at a different diagnostic step.",
+          "scope": "Technical walkthroughs with multiple open subquestions.",
+          "uncertainty": "The initial wording was ambiguous and the assistant was following its own earlier request for host info; this is a plausible workflow lesson, not proof of a stable preference."
+        }
+      ],
+      "availability_after_index": 20,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": [
+        "The initial wording was ambiguous and the assistant was following its own earlier request for host info; this is a plausible workflow lesson, not proof of a stable preference."
+      ]
+    },
+    {
+      "local_id": "C19-004",
+      "signal_indices": [
+        23
+      ],
+      "context_before_indices": [
+        18,
+        19
+      ],
+      "initial_user_index": 20,
+      "assistant_answer_indices": [
+        21,
+        22
+      ],
+      "followup_user_index": 23,
+      "other_context_indices": [
+        24
+      ],
+      "signal_type": [
+        "clarification"
+      ],
+      "signal_attribution": "direct human request or correction",
+      "interaction_summary": "After a version comparison answer used the phrase this machine, the user asked which machine that meant. The assistant then supplied hostname, execution user and destination information while retaining uncertainty about the desktop alias.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Label execution locations explicitly when giving results from multi-host or multi-account diagnostics.",
+          "future_trigger": "Several machines or account contexts are being compared and a result could be attributed to either.",
+          "response_change": "Attach a known host/account label to the result rather than relying on this machine; state any unresolved alias mapping.",
+          "persistence_reason": "The user had to ask for the referent of the reported result, a repeatable ambiguity in similar walkthroughs.",
+          "scope": "Remote execution explanations; exact hosts and addresses require rechecking.",
+          "uncertainty": "This is an ordinary clarification without explicit dissatisfaction. The preceding conversation had supplied some host context, so broad transfer remains tentative."
+        }
+      ],
+      "availability_after_index": 23,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": [
+        "This is an ordinary clarification without explicit dissatisfaction. The preceding conversation had supplied some host context, so broad transfer remains tentative."
+      ]
+    },
+    {
+      "local_id": "C19-005",
+      "signal_indices": [
+        28
+      ],
+      "context_before_indices": [
+        23,
+        24
+      ],
+      "initial_user_index": 25,
+      "assistant_answer_indices": [
+        26,
+        27
+      ],
+      "followup_user_index": 28,
+      "other_context_indices": [
+        29,
+        30
+      ],
+      "signal_type": [
+        "clarification"
+      ],
+      "signal_attribution": "direct human request or correction",
+      "interaction_summary": "After matching versions failed to explain different menus, the user clarified that the setup was the same machine with different accounts and asked for account-setting comparison steps. This revised the earlier two-machine description.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Update a diagnostic model when the user changes or corrects the environment description.",
+          "future_trigger": "The user revises which accounts, hosts or configurations differ during troubleshooting.",
+          "response_change": "Restate the updated comparison and pivot checks to the changed variable instead of preserving the superseded topology.",
+          "persistence_reason": "The conversation shows a concrete topology revision that could otherwise keep irrelevant checks alive.",
+          "scope": "Task-local environment state; not a permanent personal fact.",
+          "uncertainty": "The initial user description also referred to two machines, and the assistant had already raised account availability. This is a high-recall state-update candidate, not evidence of assistant fault."
+        }
+      ],
+      "availability_after_index": 28,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": [
+        "The initial user description also referred to two machines, and the assistant had already raised account availability. This is a high-recall state-update candidate, not evidence of assistant fault."
+      ]
+    }
+  ]
+}

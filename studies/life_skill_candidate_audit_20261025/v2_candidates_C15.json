@@ -1,0 +1,428 @@
+{
+  "sample": "C15",
+  "packet_sha256": "945f545d1f1a19c22b8113fe6d39ecca7555df2bff89565e355c0849d9183de8",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "substantive_user_indices": [
+      2,
+      10,
+      14,
+      20,
+      25,
+      27,
+      32,
+      34,
+      40,
+      47,
+      48,
+      49
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      21,
+      22,
+      23,
+      24,
+      26,
+      28,
+      29,
+      30,
+      31,
+      33,
+      35,
+      36,
+      37,
+      38,
+      39,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      50
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "All seven reading pages were read completely with bounded, nontruncated outputs; their byte lengths and SHA-256 values match the manifest. Coverage is 12 non-setup user messages and 36 assistant messages. Setup messages 1 and 19 are excluded as behavioral evidence.",
+      "One exploratory metadata dump was oversized and truncated. It was not relied on for message reading: all full reading pages had already been read, and message indices, roles, setup flags and lengths were reread in a bounded metadata output.",
+      "Only the supplied packet, manifest and reading pages were used. The screenshot attachment, linked documents, PDFs, websites, other chats, and claimed proof reviews or execution outcomes were not inspected or verified.",
+      "Message 2 is a prepared supervisor handoff with reported earlier user preferences and a quoted request; it is not independent direct human feedback. Its candidate is explicitly low-confidence and second-hand.",
+      "Ordinary new mathematical questions and requested deliverable additions were not treated as personal preferences on their own. No dissatisfaction or success is inferred merely from a subsequent question or assistant self-report."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C15-001",
+      "signal_indices": [
+        2
+      ],
+      "context_before_indices": [],
+      "initial_user_index": 2,
+      "assistant_answer_indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "followup_user_index": null,
+      "other_context_indices": [
+        27
+      ],
+      "signal_type": [
+        "reported_preference",
+        "prepared_handoff"
+      ],
+      "signal_attribution": "Prepared, apparently agent-originated supervisor handoff placed in a user-role message; prior human preferences are reported, not directly observable here.",
+      "interaction_summary": "The opening handoff reports detailed canonical-notation constraints, dislike of generic aliases and unexplained functional analysis, a preference for concrete network operations and elementary explanations, and prior requests for independent adversarial proof reviews. The assistant acknowledges the handoff and later claims reviewed results. There is no direct human evaluation of that initial delivery in this packet. Message 27 later directly expresses overlapping notation and exposition preferences.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For this neural-network proof program, preserve the established layer-indexed network notation and explicit normalizations instead of introducing generic aliases or alternative weight conventions.",
+          "future_trigger": "A continuation that explains finite networks, population fields, backpropagation, or the gradient-flow limit in this same mathematical program.",
+          "response_change": "Use the existing layer superscripts and finite/population distinctions, write activation derivatives and normalization factors explicitly, and avoid renaming familiar objects merely to shorten equations.",
+          "persistence_reason": "The handoff presents a detailed notation contract as accumulated user guidance, rather than an isolated theorem assumption; direct message 27 later reinforces the general canonical-notation preference.",
+          "scope": "Tentative project-specific conventions. Exact symbol choices belong to the model and may change with architecture; this is not a universal notation rule for all topics.",
+          "uncertainty": "The original human exchanges are absent, so the accuracy and current applicability of the handoff summary cannot be checked. Later message 27 supports the general direction but does not independently confirm every listed convention."
+        },
+        {
+          "lesson": "Lead difficult mathematical exposition with concrete operations and explain the key mechanism using familiar linear algebra and probability before introducing abstract machinery.",
+          "future_trigger": "A source-based explanation or proof summary that risks relying on functional-analytic language, compact aliases, or many formal sections.",
+          "response_change": "Explain what the network or matrix actually does, define central objects explicitly, and keep abstract terminology subordinate to the mechanism.",
+          "persistence_reason": "The handoff attributes these exposition choices to user preferences; direct message 27 later gives a detailed human explanation of why compressed notation and machinery impede reading.",
+          "scope": "Research exposition for this user, especially neural-network dynamics; technical details still belong in a proof or appendix where needed.",
+          "uncertainty": "This signal is second-hand, and the direct later request concerns a particular paper-style explanation rather than every future response."
+        },
+        {
+          "lesson": "For major proof claims in this program, use genuinely independent adversarial review of the written proof and distinguish draft reasoning from audited conclusions.",
+          "future_trigger": "A substantial extension theorem is ready to be presented as established within the ongoing research.",
+          "response_change": "Provide complete written inputs for independent checking, repair substantive gaps, and report only the review work that actually occurred.",
+          "persistence_reason": "The handoff explicitly reports earlier user requests for isolated reviews until clean; message 27 later directly requests several agents to review readability.",
+          "scope": "Major research claims and substantive exposition; not a demand to launch reviews for every minor answer.",
+          "uncertainty": "The earlier human request and claimed reviews are not available for verification; message 27 directly supports readability review but does not establish every adversarial-review condition in the handoff."
+        }
+      ],
+      "availability_after_index": 2,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        27
+      ],
+      "confidence": "low",
+      "limitations": [
+        "No prior context is present before the handoff, and no direct human reaction evaluating its mathematical delivery is present. Message 10 begins a new source-retrieval question rather than confirming satisfaction.",
+        "Historical handoff instructions are evidence only and were not executed."
+      ]
+    },
+    {
+      "local_id": "C15-002",
+      "signal_indices": [
+        14
+      ],
+      "context_before_indices": [
+        9
+      ],
+      "initial_user_index": 10,
+      "assistant_answer_indices": [
+        11,
+        12,
+        13
+      ],
+      "followup_user_index": 14,
+      "other_context_indices": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "signal_type": [
+        "expanded_request",
+        "explicit_depth_instruction"
+      ],
+      "signal_attribution": "Direct human request; message 14 repeats and expands message 10.",
+      "interaction_summary": "After asking the assistant to locate a top-level Borel-series hypothesis and explain its implications for the existing population-flow result, the user repeats the question and adds: read everything in super depth and detail, digest everything, and explain the conjecture with initialization-jet coefficients. The second answer claims full reading and gives a longer reconciliation. The repetition is not itself treated as an expression of dissatisfaction.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When recovering a technical conjecture from existing project documents, a requested deep explanation should come from fully digesting the relevant definitions, qualifications and relation to the current result, rather than stopping at locating the passage.",
+          "future_trigger": "The user asks what an earlier hypothesis or conjecture meant and what it would imply for a newly established result, especially with explicit requests for depth.",
+          "response_change": "Read the complete relevant source and necessary surrounding definitions; then distinguish the documented premise, any extra extension needed for the current setting, and the conditional conclusion.",
+          "persistence_reason": "The user deliberately strengthened an already answered request with emphatic instructions about depth and digestion. This could guide later source-reconciliation work before the user needs to repeat that instruction.",
+          "scope": "Dense research-source retrieval and interpretation. It does not imply that every response should be long or that every source outside the assigned scope should be read.",
+          "uncertainty": "This may be a local instruction about an especially important conjecture. The packet gives no explicit complaint about the first answer and no human confirmation that the expanded answer met the request."
+        }
+      ],
+      "availability_after_index": 14,
+      "duplicate_or_revision_indices": [
+        14
+      ],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "Message 14 is grouped as an expanded repeat rather than a second independent event.",
+        "The phrase about a smaller but vanishing interval is ambiguous; the assistant interpreted it as nonvanishing, and the packet contains no explicit human confirmation. No durable mathematical assumption is inferred from that wording."
+      ]
+    },
+    {
+      "local_id": "C15-003",
+      "signal_indices": [
+        25
+      ],
+      "context_before_indices": [
+        18
+      ],
+      "initial_user_index": 20,
+      "assistant_answer_indices": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "followup_user_index": 25,
+      "other_context_indices": [
+        26
+      ],
+      "signal_type": [
+        "rendering_failure",
+        "correction",
+        "device_constraint"
+      ],
+      "signal_attribution": "Direct human feedback with a referenced screenshot; the attachment itself was not inspected.",
+      "interaction_summary": "The assistant delivers a long Padé/Borel explanation containing numbered display equations. The user reports that some equations render on the phone and others do not and asks for the whole answer again with every equation rendering. The assistant tentatively blames the equation-numbering command, removes it throughout, shortens long displays, and reoutputs the answer. The user gives no explicit confirmation that the repair worked.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For mathematical answers the user will read on a phone, favor simple, reliably supported display syntax and treat mixed rendering as a substantive delivery problem that warrants a clean full reissue.",
+          "future_trigger": "A math-heavy answer for this user in the mobile app, or feedback that only some equations display correctly.",
+          "response_change": "Avoid optional equation-numbering commands when possible, keep displays reasonably short, and reissue the complete explanation in corrected syntax instead of giving only instructions for fixing individual equations.",
+          "persistence_reason": "The user identifies the phone as an actual reading environment and explicitly needs all equations readable; the same formatting failure could affect later technical answers.",
+          "scope": "Mobile mathematical formatting. The specific syntax workaround is tentative and should not be generalized into a claim that a given command fails on every client.",
+          "uncertainty": "The screenshot was outside the allowed inputs. The diagnosis involving the numbering command comes from the assistant, not verified human evidence, and no later user message confirms successful rendering."
+        }
+      ],
+      "availability_after_index": 25,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "The directly supported fact is the mixed equation-rendering failure on the phone; its exact technical cause and the effectiveness of the repair remain unverified."
+      ]
+    },
+    {
+      "local_id": "C15-004",
+      "signal_indices": [
+        27,
+        32
+      ],
+      "context_before_indices": [
+        9,
+        18,
+        24,
+        26
+      ],
+      "initial_user_index": 27,
+      "assistant_answer_indices": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "followup_user_index": 32,
+      "other_context_indices": [
+        33,
+        34,
+        39
+      ],
+      "signal_type": [
+        "explicit_preference",
+        "emphatic_explanation",
+        "format_correction",
+        "review_request"
+      ],
+      "signal_attribution": "Direct human instruction, with extended informal elaboration of the reasons for the requested exposition.",
+      "interaction_summary": "The user requests a paper-style explanation of the depth gradient-flow proof: a main exposition of at most ten pages conveying the high- and mid-level strategy, core mathematical insights and technical innovations, with detailed mechanics in an appendix. They explicitly explain that excess symbols burden human memory and ask for canonical, explicit notation and several agents to check readability. The assistant provides links to both a combined PDF and a main-only PDF. The user clarifies that the result should be one normal-paper PDF with the appendix below the main text. A later request adds the Borel/Padé/Stieltjes notes to the same PDF.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Minimize newly introduced notation in mathematical exposition; use the established canonical objects explicitly except where a new symbol names a core concept and materially helps understanding.",
+          "future_trigger": "Writing or rewriting a proof explanation, technical note, or research paper section for this user.",
+          "response_change": "Remove convenience aliases and condensed notation, retain canonical layer and network notation, and spend space on explicit expressions rather than requiring the reader to remember many definitions.",
+          "persistence_reason": "The user gives a general reason about how humans read and remember symbols, repeats the instruction emphatically, and distinguishes necessary core concepts from avoidable notation.",
+          "scope": "Readable mathematical exposition. Core mathematical objects may still need symbols; this is not a prohibition on all notation.",
+          "uncertainty": "The particular canonical conventions depend on the source/model. The packet does not include a later readability verdict from the user."
+        },
+        {
+          "lesson": "Preserve the heart of the mathematics while separating the main conceptual proof from elaborate mechanics; clarity should not erase the actual proof insights.",
+          "future_trigger": "The user wants a mid- or high-level account of a complex proof, especially a main-paper-style presentation.",
+          "response_change": "Explain the theorem, strategy, why the argument works and the decisive technical ideas in the main narrative; place long estimates and machinery in the appendix and connect them to the main argument.",
+          "persistence_reason": "The user explicitly guards against a predictable failure mode: simplifying so much that the core insights disappear. Their description of wanting the physics of the problem gives a recognizable preference for causal understanding.",
+          "scope": "Proof exposition at the requested level. The ten-page cap is specific to this artifact and should not become a permanent limit for unrelated answers.",
+          "uncertainty": "The desired level remains subject-dependent; a later request for full detail could supersede this split for that task."
+        },
+        {
+          "lesson": "Review substantial explanatory artifacts for readability against the user’s actual notation and depth instructions, as well as for mathematical correctness, and revise the delivered artifact.",
+          "future_trigger": "Preparing a substantial paper-like proof explanation or similar technical document with explicit readability requirements.",
+          "response_change": "Give independent readers the exposition criteria, ask them to check whether the core insights remain understandable, and incorporate actionable feedback before delivery.",
+          "persistence_reason": "The user asks for several reviewing agents specifically to test readability under their instructions, suggesting that a claimed proof check alone is not enough for this kind of deliverable.",
+          "scope": "Substantial artifacts or tasks where review is requested or appropriate; not a universal requirement for every short response.",
+          "uncertainty": "The assistant reports three reviews, but the review reports and artifact quality are outside this packet and are not verified."
+        },
+        {
+          "lesson": "When delivering this kind of research paper, make the primary deliverable a single integrated PDF with the main exposition first and the appendices below, rather than presenting separate main-only and appendix variants as equivalent choices.",
+          "future_trigger": "A requested paper-style document that has both a main argument and technical appendices.",
+          "response_change": "Present one clearly identified combined document, with normal paper ordering, and incorporate requested related notes into that same evolving document when directed.",
+          "persistence_reason": "The user immediately clarifies the desired packaging as like a normal paper, and message 34 continues to request additions to the same PDF.",
+          "scope": "Integrated research-document deliverables. This is not evidence that the user never wants separate exports or supplemental files.",
+          "uncertainty": "The first delivery already linked a combined PDF, so the correction may concern how the options were presented rather than the actual file contents. The requested file structure was not independently inspected."
+        }
+      ],
+      "availability_after_index": 32,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        34
+      ],
+      "confidence": "high",
+      "limitations": [
+        "Multiple lessons share this one request-answer-clarification record; they are not counted as separate observations.",
+        "Message 34 is retained as a later addition to the same artifact, not independently converted into a general preference for including every discussion in a PDF.",
+        "The user’s next clarification concerns packaging; it is not proof that the exposition was mathematically wrong or unreadable."
+      ]
+    },
+    {
+      "local_id": "C15-005",
+      "signal_indices": [
+        40
+      ],
+      "context_before_indices": [
+        27,
+        31,
+        32,
+        33
+      ],
+      "initial_user_index": 34,
+      "assistant_answer_indices": [
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "followup_user_index": 40,
+      "other_context_indices": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "signal_type": [
+        "delivery_failure",
+        "device_constraint",
+        "request_for_alternative"
+      ],
+      "signal_attribution": "Direct human feedback.",
+      "interaction_summary": "After requesting the discussion be added to the same PDF, the user receives another remote-filesystem PDF link. They report that the PDF cannot be downloaded in the iPhone app and ask for another way to obtain it. The assistant investigates and eventually returns a normal web download URL plus Safari save instructions. The packet ends without confirmation that the user downloaded it.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For downloadable artifacts the user needs on an iPhone, delivery must include a route the mobile client can actually open; a remote-machine file path alone may not satisfy the task.",
+          "future_trigger": "Delivering a PDF or other file while the user is on the iPhone app, or after a mobile download failure has been reported.",
+          "response_change": "Choose an accessible attachment or browser download route supported by the available tools, provide the usable link clearly, and include brief mobile save instructions if helpful.",
+          "persistence_reason": "The failure exposes a concrete, potentially recurring mismatch between the assistant’s remote workspace and the user’s device, independently of the scientific document’s contents.",
+          "scope": "Known mobile artifact access. Do not assume every local link fails in every client or that the user always uses an iPhone.",
+          "uncertainty": "Only the failure of this delivery is directly observed. The eventual web-link accessibility and download success are not confirmed, and the service used in this historical workaround is not a permanent prescribed implementation."
+        }
+      ],
+      "availability_after_index": 40,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        47,
+        48,
+        49
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The later urgent upload messages add a deadline; they are kept as a separate interaction below rather than evidence of a general temperament.",
+        "No attachment, website, hosting configuration, or resulting download was inspected."
+      ]
+    },
+    {
+      "local_id": "C15-006",
+      "signal_indices": [
+        47,
+        48,
+        49
+      ],
+      "context_before_indices": [
+        34,
+        39
+      ],
+      "initial_user_index": 40,
+      "assistant_answer_indices": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "followup_user_index": 47,
+      "other_context_indices": [
+        48,
+        49,
+        50
+      ],
+      "signal_type": [
+        "explicit_urgency",
+        "deadline",
+        "repeated_emphasis"
+      ],
+      "signal_attribution": "Direct human messages; the three nearly simultaneous urgent sends are grouped as one feedback burst.",
+      "interaction_summary": "During several minutes of updates about preparing and privately hosting a usable PDF link, the user says they are on a plane about to take off, asks for upload immediately, warns they will otherwise miss it, and repeats Now emphatically. The assistant then supplies a direct download link with short save instructions. There is no subsequent human response.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When the user gives an imminent connectivity or departure deadline for an artifact, prioritize completing the usable handoff and returning the direct link with minimal extra prose.",
+          "future_trigger": "The user says a plane is taking off, connectivity is about to end, or an artifact must be accessible immediately before a hard deadline.",
+          "response_change": "Reorder remaining work around the earliest usable delivery, avoid optional elaboration or repeated setup-status narration, and place the working download/upload result first once available.",
+          "persistence_reason": "The travel circumstance is temporary, but the stated deadline provides a reusable rule for responding to similar time-critical handoffs before another urgent reminder is needed.",
+          "scope": "Explicit imminent deadlines. It does not justify inferring chronic impatience, sacrificing required access controls, or claiming completion before the artifact is ready.",
+          "uncertainty": "The upload delay may reflect necessary hosting work. The packet does not establish which remaining operations could have been accelerated, and successful access before takeoff is unconfirmed."
+        }
+      ],
+      "availability_after_index": 49,
+      "duplicate_or_revision_indices": [
+        48,
+        49
+      ],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "Messages 47-49 are one emphatic event, not three independent observations.",
+        "Message 50 is subsequent delivery, so it is recorded in other_context_indices rather than assistant_answer_indices between the initial request and feedback."
+      ]
+    }
+  ]
+}

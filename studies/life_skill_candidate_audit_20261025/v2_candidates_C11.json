@@ -1,0 +1,817 @@
+{
+  "sample": "C11",
+  "packet_sha256": "8fb206c1c51fdad0548441d3d79cd6c9b3cd8579dc5cd5f25e886d0daa5ac488",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "substantive_user_indices": [
+      2,
+      7,
+      10,
+      12,
+      16,
+      19,
+      23,
+      27,
+      38,
+      59,
+      100,
+      158,
+      162,
+      169,
+      173,
+      177
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      8,
+      9,
+      11,
+      13,
+      14,
+      15,
+      17,
+      18,
+      20,
+      21,
+      22,
+      24,
+      25,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      159,
+      160,
+      161,
+      163,
+      164,
+      165,
+      166,
+      167,
+      170,
+      171,
+      172,
+      174,
+      175,
+      176,
+      178,
+      179
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "All 14 reading pages were read in full in bounded calls, including message continuations across page boundaries; no tool-output truncation occurred. Every page byte count and SHA-256 matches page_manifest.json.",
+      "All 179 original message positions were accounted for: 16 substantive user messages, 156 assistant messages, and 7 automatic setup bodies excluded from behavioral evidence.",
+      "Only the assigned extraction instructions, packet metadata, page manifest, and all assigned reading pages were consulted. Linked chats, scientific sources, artifacts, and attachments were not opened. Mathematical claims and reported execution success are historical assertions, not independently verified results.",
+      "Some subsequent user turns change scope or begin another topic rather than evaluating the immediately preceding answer; these are identified in the individual records. Later assistant self-assessments are not treated as human confirmation."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C11-001",
+      "signal_indices": [
+        10
+      ],
+      "context_before_indices": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "initial_user_index": 7,
+      "assistant_answer_indices": [
+        8,
+        9
+      ],
+      "followup_user_index": 10,
+      "other_context_indices": [
+        11
+      ],
+      "signal_type": [
+        "correction",
+        "scope clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked to inspect the latest responses from the corrected arctan chat. The assistant summarized a recent tanh choice without making its deeper-model scope prominent. The user asked whether arctan had been chosen as best. The assistant then distinguished the earlier two-hidden-layer arctan choice from a provisional three-hidden-layer tanh choice and acknowledged that the scope distinction should have been explicit.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When synthesizing evolving research decisions, preserve the assumptions and model scope of each choice rather than presenting the newest choice as a universal replacement.",
+          "future_trigger": "A request to compare latest conclusions across related research chats, versions, depths, or model variants.",
+          "response_change": "Attach each reported choice to its model and stage, and state explicitly whether it supersedes an earlier choice or answers a different question.",
+          "persistence_reason": "The correction concerns a predictable synthesis error that could recur whenever related investigations use different assumptions.",
+          "scope": "Research-state summaries with differing contracts; it does not establish a permanent preference for arctan or any activation.",
+          "uncertainty": "The user only queried this particular activation summary; the broader synthesis lesson is an inference from that correction."
+        }
+      ],
+      "availability_after_index": 10,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "The corrective assistant answer at M11 is later than the follow-up and is therefore other context. No later user explicitly evaluates that correction."
+      ]
+    },
+    {
+      "local_id": "C11-002",
+      "signal_indices": [
+        16
+      ],
+      "context_before_indices": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "initial_user_index": 12,
+      "assistant_answer_indices": [
+        13,
+        14,
+        15
+      ],
+      "followup_user_index": 16,
+      "other_context_indices": [
+        17,
+        18
+      ],
+      "signal_type": [
+        "correction",
+        "repeated clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "Asked about the extension chat, the assistant emphasized that the research failed to finish and said no activation was ultimately frozen. The user clarified that they already knew it had not succeeded and wanted to know whether it had at least picked an activation. The assistant then supplied a provisional activation-selection leader and distinguished that choice from theorem certification.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Distinguish a provisional research decision from a certified solution, and answer the narrower decision question even when the overall investigation remains unresolved.",
+          "future_trigger": "A user asks what a failed, interrupted, or unfinished investigation nevertheless selected or established.",
+          "response_change": "Report the provisional leader or partial decision with its exact status before discussing the unresolved theorem; avoid letting lack of final success erase intermediate decisions.",
+          "persistence_reason": "The user explicitly corrected a mismatch between the requested information and the assistant's emphasis on failure.",
+          "scope": "Status and decision reconstruction; neither tentative candidate selection nor assistant confidence establishes scientific correctness.",
+          "uncertainty": "This was a single clarification about one unfinished branch, not an explicit general instruction about all status reports."
+        }
+      ],
+      "availability_after_index": 16,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "M17–M18 are the later corrective response, stored as other context rather than as answers preceding the follow-up. The transcript supplies no direct user evaluation of their factual accuracy."
+      ]
+    },
+    {
+      "local_id": "C11-003",
+      "signal_indices": [
+        27
+      ],
+      "context_before_indices": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "initial_user_index": 27,
+      "assistant_answer_indices": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "followup_user_index": 38,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit work preference",
+        "emphatic methodology instruction"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user requested a complete synthesis and strategy assessment before another expensive proof attempt. They specified the real mathematical objective, rejected architectural simplicity as a sufficient heuristic, required full-text and proof-level audits of outside theories, prescribed a three-stage breadth-first feasibility search, and strongly required isolated, diverse agents with sanitized inputs. The assistant reported performing those stages and recommended a vanilla arctan route. The user then said the recommendation sounded great and requested its execution.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Reconstruct the complete relevant research state before making a strategic recommendation, separating unconditional results, conditional results, fundamental negative results, and failures of particular proof routes.",
+          "future_trigger": "A request to recommend a next research direction after many partially overlapping attempts.",
+          "response_change": "Read the relevant results in depth, reconcile supersession and scope, and make the recommendation depend on the actual remaining proof obligations.",
+          "persistence_reason": "The user gave a detailed methodology for recovering a fragmented research program, rather than merely asking for a particular theorem statement.",
+          "scope": "Substantial research strategy work with a history to reconstruct; it does not authorize reading unrelated projects or studies.",
+          "uncertainty": "The breadth of source access and amount of reconstruction were specific to this authorized deep dive."
+        },
+        {
+          "lesson": "Rank proposed models or architectures by the mathematics needed for the stated end goal, rather than by cosmetic simplicity or a standing favorite architecture.",
+          "future_trigger": "Comparing standard model modifications as ways to make a limit, convergence proof, or depth extension tractable.",
+          "response_change": "Explain which mathematical obstruction each standard modification changes, compare the resulting proof burden, and retain or change the architecture on that basis.",
+          "persistence_reason": "The user explicitly corrected the tempting heuristic that a vanilla architecture must be mathematically easiest.",
+          "scope": "The immediate preference was for canonical existing configurations in this research problem; it is not a universal prohibition on novel architectures.",
+          "uncertainty": "The user treated vanilla as desirable but qualified that preference by the mathematics; later work must retain that conditional character."
+        },
+        {
+          "lesson": "Audit promising external theory against authoritative full text, including internal lemmas and proof strategies, before calling it an applicable shortcut.",
+          "future_trigger": "A research plan proposes invoking a known theorem or borrowing machinery from another field.",
+          "response_change": "Check exact assumptions and conclusions, inspect the promising proof layer, distinguish direct invocation from proof inspiration, and search by mathematical structure rather than terminology alone.",
+          "persistence_reason": "The user explained why headline-theorem recollection and vocabulary matches can miss decisive assumptions or more useful internal results.",
+          "scope": "Theorem-level or proof-strategy research; not a demand for exhaustive source audits for routine factual answers.",
+          "uncertainty": "The later M59 warning changes the evaluation of one theory family, but the requirement to check applicability independently remains compatible with it."
+        },
+        {
+          "lesson": "Use staged, relatively cheap breadth-first feasibility checks before committing to expensive depth-first proof search, and reject a route whose leaf lemmas merely rename the central theorem.",
+          "future_trigger": "Several plausible proof approaches compete, with a risk of investing heavily in an unexamined bottleneck.",
+          "response_change": "Screen high-level leads, inspect full-text assumptions at the next stage, then require concrete informal proofs for all leaf obligations before selecting a small set of routes for full proof.",
+          "persistence_reason": "The user supplied a reusable search organization with explicit pruning criteria and a cost rationale.",
+          "scope": "Difficult open-ended proof programs; later M169 explicitly argues that local search alone was inadequate for this particular frontier.",
+          "uncertainty": "The user later judged the execution too local and insufficiently productive; this search prescription should not be retained as an unqualified endorsement of the resulting program."
+        },
+        {
+          "lesson": "For creative research strategy and independent pruning, isolate agents from the supervisor's developing view, speculative repository claims, and other agents' conclusions.",
+          "future_trigger": "Delegating diverse strategies or adversarial feasibility checks for a difficult research question.",
+          "response_change": "Give each agent only a self-contained sanitized contract and necessary clean inputs; diversify early directions and use independent audits to reduce mistaken pruning.",
+          "persistence_reason": "The user emphatically explained both creativity loss and contamination by possibly false local claims, making this a process preference beyond one activation choice.",
+          "scope": "Research agents requiring independence; the supervisor remains responsible for providing necessary accurate inputs and integrating results.",
+          "uncertainty": "The exact degree of isolation and number of search stages may vary with the next task's scope and available tools."
+        }
+      ],
+      "availability_after_index": 27,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        59,
+        169
+      ],
+      "confidence": "high",
+      "limitations": [
+        "M38's positive opening targets the recommendation and launches the next task; it does not independently validate the claimed audits, proof results, or agent isolation.",
+        "The initial request is an explicit methodology instruction, not evidence that any proposed architecture is in fact optimal. M169 later criticizes the strategic execution and must accompany reuse."
+      ]
+    },
+    {
+      "local_id": "C11-004",
+      "signal_indices": [
+        38
+      ],
+      "context_before_indices": [
+        35,
+        36
+      ],
+      "initial_user_index": 38,
+      "assistant_answer_indices": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "followup_user_index": 59,
+      "other_context_indices": [
+        63,
+        75,
+        78,
+        80,
+        90,
+        103,
+        109,
+        114,
+        121,
+        124,
+        125,
+        135,
+        139,
+        145,
+        154,
+        156,
+        157,
+        167
+      ],
+      "signal_type": [
+        "explicit work preference",
+        "emphatic completion criterion",
+        "positive assessment with identifiable target"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After approving the strategic recommendation, the user asked first for a precise contract that ruled out cheap escapes and then for a complete rigorous resolution. They reiterated isolated agents at every proof level, supervisor responsibility for exploration versus exploitation, and tight numerical tests of difficult uncertain hinges. The assistant froze a contract and ran an extended proof/experiment program, which ultimately remained unresolved. Later the user explicitly paused it and criticized its strategic locality.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Freeze the substantive scientific target and success criteria before a long autonomous proof effort, and keep partial or conditional progress visibly distinct from satisfying that target.",
+          "future_trigger": "A request to resolve a hard conjecture where easier variants, changed models, or conditional theorems could be mistaken for success.",
+          "response_change": "State the exact non-vacuous contract and anti-escape conditions, preserve it through proof revisions, and avoid declaring completion because a bottleneck has only been restated.",
+          "persistence_reason": "The user repeatedly stressed the heart of the proposition and explicitly rejected toy, partial, conditional, or otherwise fake resolutions.",
+          "scope": "A completion standard for the authorized proof program, not a license to claim an unproved theorem or work past a later stop instruction.",
+          "uncertainty": "The user's certainty that an affirmative answer exists is a scientific belief in the transcript, not a fact to preserve as a premise. M158 and M162 supersede the request for uninterrupted continuation."
+        },
+        {
+          "lesson": "Use well-designed numerical experiments to discriminate genuinely uncertain proof mechanisms, while preserving the distinction between empirical weight and proof.",
+          "future_trigger": "A difficult research strategy hinges on a property that may be cheaper to probe computationally than to establish theoretically.",
+          "response_change": "Design mechanism-specific tests that address obvious alternative explanations, interleave them with theory, and let outcomes prioritize or reject routes without promoting numerical support to a theorem.",
+          "persistence_reason": "The user explicitly described a general theory–experiment feedback loop and emphasized tight tests and the limits of empirical evidence.",
+          "scope": "In-scope experiments relevant to a real proof hinge, rather than numerical work as a substitute for resolving the contract.",
+          "uncertainty": "No single numerical protocol or diagnostic family is endorsed permanently; subsequent experiments in the transcript have mixed formal outcomes."
+        },
+        {
+          "lesson": "Keep research supervision active across proof levels: sanitize independent agent inputs, balance exploration with exploitation, and revise high-level strategy when low-level evidence undermines it.",
+          "future_trigger": "A sustained multi-agent proof effort starts decomposing into local subproblems and repeated attempted closures.",
+          "response_change": "Provide only needed inputs to each isolated agent, balance breadth-first exploration with deeper proof work, and revise the strategic plan when low-level results undermine the earlier high-level report.",
+          "persistence_reason": "The user assigned the supervisor explicit responsibility for the global goal, the diversity of search, and revision of earlier strategic conclusions.",
+          "scope": "Complex research supervision. Later feedback at M169 specifically requests a larger change of framework rather than continued local attacks.",
+          "uncertainty": "M169 later adds a distinct criticism that repeated local reductions did not meaningfully lower the problem's difficulty; that later feedback is retained separately rather than assumed to be known at M38."
+        }
+      ],
+      "availability_after_index": 38,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        158,
+        162,
+        169
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The first later user turn M59 is a substantive DMFT steering note, not an evaluation of contract completion. The eventual failure assessment is M169.",
+        "The selected later assistant updates preserve the reported proof/experiment trajectory as context; none is independent human endorsement. Their mathematics and execution reports were not verified."
+      ]
+    },
+    {
+      "local_id": "C11-005",
+      "signal_indices": [
+        59
+      ],
+      "context_before_indices": [
+        52,
+        53,
+        55,
+        56,
+        57,
+        58
+      ],
+      "initial_user_index": 59,
+      "assistant_answer_indices": [
+        60,
+        61,
+        62,
+        64,
+        66,
+        70,
+        77,
+        81,
+        83,
+        88,
+        94,
+        95,
+        97
+      ],
+      "followup_user_index": 100,
+      "other_context_indices": [
+        141,
+        149
+      ],
+      "signal_type": [
+        "factual challenge",
+        "conditional strategy revision"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user said they had learned that DMFT did not supply rigorous theorems of the needed kind, suggested setting it aside, and explicitly invited independent checking before changing strategy. The assistant repeatedly distinguished rigorous narrower results from applicability to this particular model and said it would remove DMFT as an invocation route. Later assistant messages again qualified the blanket claim and retained possible proof inspiration.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When the user challenges the rigor or applicability of a proposed external shortcut, independently check the claim and revise only the part of the strategy justified by the actual hypotheses.",
+          "future_trigger": "The user reports that an advertised theorem family may be speculative, non-rigorous, or inapplicable to the current proof.",
+          "response_change": "Verify primary theorem statements and assumptions, state the exact mismatch, and distinguish a valid narrower result or useful proof idea from a result that actually discharges the present obligation.",
+          "persistence_reason": "The user explicitly asked for independent checking and a conditional update rather than unconditional agreement with their claim.",
+          "scope": "Scientific source evaluation and proof strategy. It is not a durable ban on DMFT or a permanent assertion that Tensor Programs is the only rigorous theory.",
+          "uncertainty": "The user's broad scientific assessment is provisional; the assistant later supplies qualifications. No subsequent user explicitly confirms or rejects those qualifications."
+        }
+      ],
+      "availability_after_index": 59,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "The next user message M100 changes topic to GPU authorization; it is not approval of the DMFT audit.",
+        "The repeated assistant acknowledgments are a single response stream, not repeated independent human signals. Scientific applicability claims were not checked outside the frozen transcript."
+      ]
+    },
+    {
+      "local_id": "C11-006",
+      "signal_indices": [
+        100
+      ],
+      "context_before_indices": [
+        86,
+        90,
+        99
+      ],
+      "initial_user_index": 100,
+      "assistant_answer_indices": [
+        101,
+        102,
+        103,
+        113,
+        116,
+        122,
+        132,
+        136,
+        140,
+        144,
+        147,
+        151,
+        157
+      ],
+      "followup_user_index": 158,
+      "other_context_indices": [
+        109,
+        135,
+        139
+      ],
+      "signal_type": [
+        "explicit standing authorization",
+        "workflow preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user explicitly authorized the available GPUs for helpful in-scope numerical experiments, including larger-width and higher-resolution runs, and said there was no need to pause and ask again. The assistant acknowledged this repeatedly and reported GPU diagnostics. The later pause instruction stopped any new experiments along with proof expansion.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Treat an explicit standing authorization for in-scope computational experiments as continuing authorization within that research effort, instead of repeatedly pausing for the same resource permission.",
+          "future_trigger": "A useful numerical discriminator within an already authorized research program would benefit from the available GPUs or a larger-resolution run.",
+          "response_change": "Check the configured runtime and use the authorized compute as appropriate without another permission request, while staying within the current task and honoring later launch restrictions.",
+          "persistence_reason": "The user expressly used the words standing authorization and no need to ask again, so persistence across subsequent experiment decisions is part of the request itself.",
+          "scope": "Available compute and in-scope experiments in this authorized program. It does not establish a budget for outside services or guarantee that the same hardware/software will always be available.",
+          "uncertainty": "The exact cross-program lifetime of this authorization is unspecified. M158 explicitly suspends new launches for the paused effort and takes precedence."
+        }
+      ],
+      "availability_after_index": 100,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        158,
+        162
+      ],
+      "confidence": "high",
+      "limitations": [
+        "There is only one human authorization in this interval. Numerous assistant repetitions must not be counted as renewed user permission or satisfaction.",
+        "M158 is a scope-changing stop request, not feedback about whether the reported GPU experiments succeeded."
+      ]
+    },
+    {
+      "local_id": "C11-007",
+      "signal_indices": [
+        158,
+        162
+      ],
+      "context_before_indices": [
+        152,
+        153,
+        154,
+        155,
+        156,
+        157
+      ],
+      "initial_user_index": 158,
+      "assistant_answer_indices": [
+        159,
+        160,
+        161
+      ],
+      "followup_user_index": 162,
+      "other_context_indices": [
+        163,
+        164,
+        165,
+        166,
+        167
+      ],
+      "signal_type": [
+        "explicit shutdown preference",
+        "scope revision",
+        "urgency"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user explicitly paused the proof goal, allowed existing agents and experiments to finish, forbade any new work or follow-up branches, and requested claim-level audits, preserved artifacts, updated records, and a concise pause summary. In the next user turn they expanded the closeout to history-preserving consolidation under a named study, asked to avoid unrelated work and repair affected links, and urged faster shutdown. The assistant reported completing that consolidation and pausing with the theorem still open.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "A graceful research shutdown is bounded closeout: stop expansion immediately, finish existing work, collect its results, and do not turn auditing or cleanup into another search branch.",
+          "future_trigger": "The user asks to pause or wind down a long-running multi-agent or experimental program.",
+          "response_change": "Freeze new launches and assignments, complete only the already-running work and requested record cleanup, then stop; prioritize a prompt handoff when the user emphasizes shutdown speed.",
+          "persistence_reason": "The user stated a detailed shutdown policy and then reinforced both its boundary and urgency.",
+          "scope": "The requested pause and future comparable graceful-stop requests. It does not imply that all unrelated research should stop or that future resumption is forbidden.",
+          "uncertainty": "Letting work finish was explicit here; a different stop instruction may require interruption instead."
+        },
+        {
+          "lesson": "Make a paused research handoff concise but explicit about proved, falsified, empirical, and open claims, and audit incoming reports at their actual claim level.",
+          "future_trigger": "Summarizing an unfinished research program after its active work ends.",
+          "response_change": "Update the authoritative frontier and evidence record, preserve unresolved obligations, and avoid translating promising blueprints or numerical support into completed results.",
+          "persistence_reason": "The user requested a concrete reusable classification for interpreting an unfinished effort.",
+          "scope": "Scientific closeout and recovery context; it does not require this exact format for every routine status answer.",
+          "uncertainty": "The final report is assistant-originated and there is no direct confirmation that all consolidation or integrity checks actually succeeded."
+        },
+        {
+          "lesson": "When consolidating a research effort, preserve provenance and history, move only effort-owned artifacts, and repair the links needed to recover the record.",
+          "future_trigger": "A user requests renaming or gathering a program's reports, code, and generated outputs into one study.",
+          "response_change": "Prefer a history-preserving rename where appropriate, account for program-specific stragglers, exclude unrelated work, and update references before providing the final handoff.",
+          "persistence_reason": "The user explicitly specified preservation and noninterference requirements, which are useful safeguards for shared research workspaces.",
+          "scope": "Consolidation requested as part of this shutdown; the exact folder and document names are temporary destinations, not permanent personal preferences.",
+          "uncertainty": "This is also a particular deliverable request. Reuse should preserve its general provenance/noninterference lesson without assuming future authorization to move files."
+        }
+      ],
+      "availability_after_index": 162,
+      "duplicate_or_revision_indices": [
+        162
+      ],
+      "later_update_indices": [
+        169
+      ],
+      "confidence": "high",
+      "limitations": [
+        "M162 is grouped as a revision and expansion of the same closeout interaction, not counted as a second shutdown observation.",
+        "M169 begins a different proposed research program and critiques the earlier strategy; it does not silently resume the paused local proof search."
+      ]
+    },
+    {
+      "local_id": "C11-008",
+      "signal_indices": [
+        169
+      ],
+      "context_before_indices": [
+        78,
+        90,
+        110,
+        124,
+        125,
+        152,
+        154,
+        156,
+        157,
+        158,
+        162,
+        167
+      ],
+      "initial_user_index": 169,
+      "assistant_answer_indices": [
+        170,
+        171,
+        172
+      ],
+      "followup_user_index": 173,
+      "other_context_indices": [
+        174,
+        175,
+        176
+      ],
+      "signal_type": [
+        "negative assessment",
+        "strategic correction",
+        "explicit response preference",
+        "emphatic methodology instruction"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After the pause, the user said the roughly nine-hour effort appeared not to have made meaningful progress: many reductions seemed equivalent in complexity to the original problem. They attributed this to overly local strategy and proposed investigating broader, constructible machinery. They explicitly asked for an honest rational assessment rather than agreement, performative negativity, or a manufactured middle; requested reusable compositional building blocks tested on a resolved ladder; required diverse isolated agents, willingness to roll back a flawed framework, regular updates, and a new study. The assistant framed a new calculus program and began source reconstruction, but the user later requested deleting its new folder.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Judge research progress by genuine reduction in difficulty, not by the number of reformulations, named bottlenecks, or local lemmas produced.",
+          "future_trigger": "A long research effort repeatedly reports that one more equivalent response, cavity, or tail estimate remains without a constructive way to prove it.",
+          "response_change": "Reassess whether the decomposition has made the target easier; if it has not, explore a broader underlying framework or a genuinely different proof organization rather than extending the same local loop.",
+          "persistence_reason": "The user explicitly explained why the preceding sustained effort failed in their view and identified the strategic behavior to change.",
+          "scope": "Difficult proof programs with repeated theorem-sized residual obligations; it is not a claim that every local lemma or reduction is unhelpful.",
+          "uncertainty": "The lack of meaningful progress is expressly the user's impression, not an independently established evaluation of every prior result."
+        },
+        {
+          "lesson": "Give the considered conclusion supported by reasoning, even when it agrees with, rejects, or partly accepts the user's proposal; avoid pleasing agreement, performative skepticism, and an artificial middle position.",
+          "future_trigger": "The user asks for an assessment of their own research idea or proposed strategic direction.",
+          "response_change": "State the actual assessment and its concrete reasons after investigating the proposal; do not choose the tone or conclusion to appear agreeable or conventionally balanced.",
+          "persistence_reason": "The user directly described these unwanted response patterns, said they hate taking the middle for its own sake, and emphasized that truth and rational judgment are what they want.",
+          "scope": "Evaluative responses where the evidence permits a substantive judgment; real uncertainty should still be stated honestly.",
+          "uncertainty": "There is no completed user evaluation of the assistant's eventual assessment in this excerpt; the requested research program was stopped early."
+        },
+        {
+          "lesson": "When proposing a reusable research calculus, balance expressive power with an explicit, buildable composition mechanism; validate the mechanism on a ladder without quietly importing model-specific proofs.",
+          "future_trigger": "A research plan claims that a general calculus, compiler, or toolbox will solve several known cases and an unresolved target.",
+          "response_change": "Define the building blocks, permitted transformations, error certificates, and induction rules; test them on increasingly difficult resolved benchmarks, and reject machinery that merely hides the original theorem in a component.",
+          "persistence_reason": "The user carefully contrasted a flexible constructive toolbox with ad hoc tricks and vague imagined machinery, setting a program-level quality criterion.",
+          "scope": "The newly requested machinery program. The specific benchmark models and mathematical proposal are task content, not permanent user preferences.",
+          "uncertainty": "The user hopes a well-designed calculus makes later work predictable; that hope is not evidence that such a calculus exists or that all hard proof steps must become routine."
+        },
+        {
+          "lesson": "Keep independent early strategy design diverse, and be willing to abandon or substantially redesign a framework when a deep flaw appears instead of doubling down on its details.",
+          "future_trigger": "Independent audits or benchmark failures expose a structural defect in an emerging research framework.",
+          "response_change": "Use isolated self-contained design probes, compare genuinely different approaches, and roll back the flawed design portion before investing in more local fixes.",
+          "persistence_reason": "The user explicitly assigned responsibility for recognizing and reversing a bad framework to the supervisor and connected isolation to avoiding historical bias.",
+          "scope": "Research framework development, with the supervisor responsible for overall integration and the factual adequacy of agent inputs.",
+          "uncertainty": "The transcript ends before this new program demonstrates successful redesign or completes its benchmark ladder."
+        },
+        {
+          "lesson": "Keep the user regularly informed during a sustained research program and place materially new work in a separate study with its own artifacts.",
+          "future_trigger": "Starting a new long-running research direction after an earlier program has been paused or rejected.",
+          "response_change": "Create a distinct study for the new program and provide concrete progress updates about what the source reconstruction, benchmark checks, and design probes have established.",
+          "persistence_reason": "The user explicitly asked for regular status updates and a new study, later reinforcing separation from concurrent work.",
+          "scope": "Research program organization and communication; no particular update cadence or study name was specified here.",
+          "uncertainty": "The subsequent deletion request cancels the newly created study; the organizational lesson must not be interpreted as permission to recreate it."
+        }
+      ],
+      "availability_after_index": 169,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        173,
+        177
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The user's criticism is direct feedback about the whole preceding program, but scientific claims about missing machinery remain hypotheses and were not externally evaluated.",
+        "M173 clarifies concurrent-study ownership; M177 cancels the new folder. There is no completed proof, final strategy recommendation, or human confirmation of the new calculus's feasibility."
+      ]
+    },
+    {
+      "local_id": "C11-009",
+      "signal_indices": [
+        173
+      ],
+      "context_before_indices": [
+        169,
+        170,
+        171,
+        172
+      ],
+      "initial_user_index": 173,
+      "assistant_answer_indices": [
+        174,
+        175,
+        176
+      ],
+      "followup_user_index": 177,
+      "other_context_indices": [
+        178,
+        179
+      ],
+      "signal_type": [
+        "scope clarification",
+        "concurrency constraint"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user identified a parallel thread/study and explicitly asked the assistant to create a different study instead of placing reports, code, or experiments there, to avoid conflicts. The assistant named a separate trajectory-peeling study. The next user request asked to delete that newly created folder; the assistant reported deleting it and stopping its agents while preserving the parallel study.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Treat an identified parallel study as a separate workstream and keep a new investigation's writes in its own study unless the user explicitly redirects ownership.",
+          "future_trigger": "The user points out concurrent research with a similar topic or a tempting existing study folder.",
+          "response_change": "Choose a distinct study destination, keep its reports/code/experiments separate, and confine later cleanup or deletion to the owned study rather than the parallel work.",
+          "persistence_reason": "The user explicitly framed the separation as prevention of conflicts in a shared workspace, a recurring operational situation.",
+          "scope": "Concurrent research organization. The named parallel folder is contextual information, not a permanent forbidden path or authorization to inspect its contents.",
+          "uncertainty": "The user later deletes this new study, so this candidate supports workstream separation rather than continued pursuit of that program."
+        }
+      ],
+      "availability_after_index": 173,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        177
+      ],
+      "confidence": "high",
+      "limitations": [
+        "M177 is a later cancellation request, not praise for the earlier separation. It is kept as an update rather than converted into a separate durable preference from a one-off deletion command.",
+        "The reported deletion, agent stop, and preservation of the other study are assistant claims; no later user verifies them."
+      ]
+    }
+  ]
+}

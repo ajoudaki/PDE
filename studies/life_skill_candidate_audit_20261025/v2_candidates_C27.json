@@ -1,0 +1,2305 @@
+{
+  "sample": "C27",
+  "packet_sha256": "c9b9fa3127432e9bdcc157a9544a40beb265c3178b4a284751e1c4c3f51ea461",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "substantive_user_indices": [
+      2,
+      11,
+      14,
+      25,
+      35,
+      38,
+      42,
+      48,
+      53,
+      57,
+      63,
+      65,
+      72,
+      74,
+      76,
+      78,
+      80,
+      89,
+      99,
+      103,
+      113,
+      122,
+      127,
+      130,
+      136,
+      145,
+      153,
+      158,
+      160,
+      162,
+      164,
+      172,
+      179,
+      189,
+      192,
+      208,
+      216,
+      223,
+      233,
+      240,
+      243,
+      248,
+      254,
+      260,
+      262,
+      269,
+      277,
+      286,
+      290,
+      298,
+      302,
+      304,
+      308,
+      318,
+      326,
+      329,
+      335,
+      338,
+      341,
+      351,
+      359,
+      369,
+      381,
+      384,
+      386,
+      390,
+      392,
+      397,
+      400,
+      408,
+      411,
+      413,
+      416,
+      418,
+      421,
+      423,
+      426,
+      428,
+      430,
+      433,
+      443,
+      446,
+      448
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      36,
+      39,
+      40,
+      41,
+      43,
+      44,
+      45,
+      46,
+      47,
+      49,
+      50,
+      51,
+      52,
+      54,
+      55,
+      56,
+      58,
+      59,
+      60,
+      61,
+      62,
+      64,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      73,
+      75,
+      77,
+      79,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      100,
+      101,
+      102,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      123,
+      124,
+      125,
+      126,
+      128,
+      129,
+      131,
+      132,
+      133,
+      134,
+      135,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      154,
+      155,
+      156,
+      157,
+      159,
+      161,
+      163,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      190,
+      191,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      241,
+      242,
+      244,
+      245,
+      246,
+      247,
+      249,
+      250,
+      251,
+      252,
+      253,
+      255,
+      256,
+      257,
+      258,
+      259,
+      261,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      287,
+      288,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      299,
+      300,
+      301,
+      303,
+      305,
+      306,
+      307,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      327,
+      328,
+      330,
+      331,
+      332,
+      333,
+      334,
+      336,
+      337,
+      339,
+      340,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347,
+      348,
+      349,
+      350,
+      352,
+      353,
+      354,
+      355,
+      356,
+      357,
+      358,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      370,
+      371,
+      372,
+      373,
+      374,
+      375,
+      376,
+      377,
+      378,
+      379,
+      380,
+      382,
+      383,
+      385,
+      387,
+      388,
+      389,
+      391,
+      393,
+      394,
+      395,
+      396,
+      398,
+      399,
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407,
+      409,
+      410,
+      412,
+      414,
+      415,
+      417,
+      419,
+      422,
+      424,
+      425,
+      427,
+      429,
+      431,
+      432,
+      434,
+      435,
+      436,
+      437,
+      438,
+      439,
+      440,
+      441,
+      444,
+      445,
+      447,
+      449
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "Setup bodies excluded as instructed. Referenced attachments, source documents, study files and mathematical claims were not independently inspected or verified.",
+      "The conversation contains pasted proposals and user-input reply wrappers; attribution limits are identified in the relevant interactions."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C27-001",
+      "signal_indices": [
+        2
+      ],
+      "context_before_indices": [],
+      "initial_user_index": 2,
+      "assistant_answer_indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "followup_user_index": 11,
+      "other_context_indices": [
+        12,
+        13
+      ],
+      "signal_type": [
+        "explicit_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The continuation request explicitly demanded the complete current manuscript, exact model reconciliation, and substantive learning mechanisms; it also asked for concise conversational explanations with long proofs in study artifacts and continued research beyond a plan. The assistant reported a checked result, after which the user requested a much clearer explanation.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When continuing a technical investigation, verify the current source and reconcile the exact object before extending a historical summary.",
+          "future_trigger": "A continuation prompt contains old equations, a study summary, and a current authoritative source.",
+          "response_change": "Read the complete relevant current source and explicitly check normalization, clocks, rates, initialization and claim status before using prior results.",
+          "persistence_reason": "The user specifically anticipates silent model drift in the continuation instructions.",
+          "scope": "Research continuations with changing mathematical sources; not a standing authorization to access unrelated studies.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        },
+        {
+          "lesson": "Put the explanatory heart in conversation and long proofs in the research artifacts; continue the authorized research rather than ending at a plan.",
+          "future_trigger": "An open-ended research request seeks a substantive result and a concise account.",
+          "response_change": "Give the setup, mechanism and precise claim in the reply, keep long derivations in the authorized artifact, and perform the work before reporting.",
+          "persistence_reason": "This initial request states a work-and-communication pattern rather than only naming a theorem.",
+          "scope": "Applies within the authorized research scope; persistence does not justify unsupported claims.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 2,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "This is the first substantive message after setup; no earlier substantive context is available in the packet.",
+        "The initial request is a prepared continuation prompt; no independent confirmation of every instruction is available."
+      ]
+    },
+    {
+      "local_id": "C27-002",
+      "signal_indices": [
+        11
+      ],
+      "context_before_indices": [
+        10
+      ],
+      "initial_user_index": 11,
+      "assistant_answer_indices": [
+        12,
+        13
+      ],
+      "followup_user_index": 14,
+      "other_context_indices": [],
+      "signal_type": [
+        "clarification",
+        "emphasis"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After an endpoint-history result stated with several technical objects, the user asked what the setup was, what was analyzed, and what was proved, stressing super clear explanation. The assistant then separated these parts and gave the explicit small example.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Lead a new mathematical result with a concrete setup, the exact question analyzed, and the precise proved conclusions.",
+          "future_trigger": "Reporting a novel theorem after a long autonomous investigation.",
+          "response_change": "State the training data/model and comparison objects before the mechanism and theorem; distinguish scope and unproved generalizations explicitly.",
+          "persistence_reason": "The user asks for this explanatory structure rather than another computation.",
+          "scope": "Mathematical result explanations; later requests may demand a full theorem instead of an elementary account.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 11,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-003",
+      "signal_indices": [
+        14
+      ],
+      "context_before_indices": [
+        10,
+        13
+      ],
+      "initial_user_index": 14,
+      "assistant_answer_indices": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "followup_user_index": 25,
+      "other_context_indices": [
+        26,
+        34
+      ],
+      "signal_type": [
+        "scope_constraint",
+        "emphasis"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user redirected the next analysis to infinite-width q=1 population dynamics and emphatically warned against reverting to the original dense learned model. The answer used population fields while retaining fixed-mixer correlations; the next request reiterated the same object.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Keep analysis inside the exact dynamical object the user specified instead of silently substituting a more familiar model.",
+          "future_trigger": "The user distinguishes a closure/population system from its dense ancestor or finite-width surrogate.",
+          "response_change": "Declare the state as the requested populations or joint laws and preserve the actual fixed mixer and feedback; justify any translation before relying on it.",
+          "persistence_reason": "The user calls this distinction very important and explains why it changes the analysis.",
+          "scope": "The population-only constraint belongs to this phase; later the user explicitly authorizes dense-model comparisons.",
+          "uncertainty": "Do not preserve the original population-only restriction after the user changes the target."
+        }
+      ],
+      "availability_after_index": 14,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        153,
+        223,
+        260
+      ],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-004",
+      "signal_indices": [
+        25
+      ],
+      "context_before_indices": [
+        14,
+        24
+      ],
+      "initial_user_index": 25,
+      "assistant_answer_indices": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "followup_user_index": 35,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_preference",
+        "emphasis"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user allowed the assistant to select a small structured dataset but demanded a non-obvious substantive mechanism, explicitly rejecting obvious facts dressed up as discoveries. The assistant pursued a four-point latent-factor task; the user then asked for its key insight.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When asked for original research, make the non-obvious consequence explicit rather than merely relabeling equations or presenting a familiar observation as a discovery.",
+          "future_trigger": "The user delegates the choice of a research configuration while asking for a deep new explanation.",
+          "response_change": "Choose a tractable discriminating setup and identify exactly what the theorem reveals that was not already apparent; distinguish proved content from speculation.",
+          "persistence_reason": "The user directly contrasts substantive insight with cosmetic discovery language.",
+          "scope": "Research-quality preference, not a requirement to claim novelty without verification or to guarantee a breakthrough.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 25,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-005",
+      "signal_indices": [
+        35
+      ],
+      "context_before_indices": [
+        34
+      ],
+      "initial_user_index": 35,
+      "assistant_answer_indices": [
+        36
+      ],
+      "followup_user_index": 38,
+      "other_context_indices": [],
+      "signal_type": [
+        "clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After a long result about latent-factor strengthening, the user asked for the key insight super clearly. The assistant answered with the conceptual claim, a two-bit explanation, and the mechanism before its limits.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "A key-insight question calls for one plain-language conceptual claim followed by the minimal mechanism.",
+          "future_trigger": "The user asks what is new or what the key insight is after a technical report.",
+          "response_change": "Explain the causal idea in an ordinary example first, then add only the equation needed to substantiate it.",
+          "persistence_reason": "This is a direct response-format clarification distinct from asking for another theorem.",
+          "scope": "Do not omit assumptions or replace a requested full theorem with only intuition.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 35,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-006",
+      "signal_indices": [
+        63,
+        65
+      ],
+      "context_before_indices": [
+        62
+      ],
+      "initial_user_index": 63,
+      "assistant_answer_indices": [
+        64
+      ],
+      "followup_user_index": 65,
+      "other_context_indices": [],
+      "signal_type": [
+        "confusion",
+        "successful_clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user could not identify m in m_n,M or the meaning of f_n,M. The assistant acknowledged a collision with the sample-count symbol m, renamed the mean predictor with a bar, and defined the random predictor and initialization average. The user replied that they now understood.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Define indexed predictors and their averaging operations explicitly, and avoid overloading established symbols such as m.",
+          "future_trigger": "Introducing finite-width means, population predictors or several error terms in an established notation system.",
+          "response_change": "Use an unambiguous mean notation, explain every subscript and conditioning event, and say which randomness is averaged.",
+          "persistence_reason": "The user explicitly asks for each symbol and confirms understanding after the clarification.",
+          "scope": "Mathematical notation in this project; preserve the maintained notation contract when applicable.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 65,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-007",
+      "signal_indices": [
+        65
+      ],
+      "context_before_indices": [
+        62,
+        64
+      ],
+      "initial_user_index": 65,
+      "assistant_answer_indices": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "followup_user_index": 72,
+      "other_context_indices": [
+        73,
+        76,
+        77
+      ],
+      "signal_type": [
+        "correction",
+        "scope_constraint"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "Having understood that the root-width statement concerned fluctuations about a finite-width mean, the user asked to control the entire error, including the previously unbounded mean-to-population bias, and to make the result unconditional. The assistant produced a weaker bound and kept conditioning qualifications.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Do not let concentration around a finite-width center stand in for the full error to the requested reference.",
+          "future_trigger": "A stochastic approximation result splits into fluctuations, bias and exceptional-event contributions.",
+          "response_change": "Display and control all terms against the actual target; label conditioning and incomplete bias control before using a root-width headline.",
+          "persistence_reason": "The user calls out the missing term and asks for full-error control.",
+          "scope": "Applies to comparing stochastic models or estimators; it does not imply the missing theorem is available.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 65,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-008",
+      "signal_indices": [
+        76
+      ],
+      "context_before_indices": [
+        71,
+        73,
+        74,
+        75
+      ],
+      "initial_user_index": 76,
+      "assistant_answer_indices": [
+        77
+      ],
+      "followup_user_index": 78,
+      "other_context_indices": [
+        79,
+        80,
+        88
+      ],
+      "signal_type": [
+        "correction",
+        "confusion"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user noticed that the additive fixed-label term does not vanish even at infinite width and questioned whether the estimate controlled the bias. The assistant acknowledged that the displayed bound did not provide the requested vanishing full-width guarantee.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Before presenting a convergence rate, check that every remainder vanishes in the limit the user cares about.",
+          "future_trigger": "A proposed approximation bound contains a parameter-dependent additive term while that parameter is fixed in the asymptotic claim.",
+          "response_change": "State that the bound is nonvanishing if it is, explain whether this is proof slack or a demonstrated error floor, and avoid calling it the requested convergence theorem.",
+          "persistence_reason": "The user independently detects the mismatch between the bound and the desired limit.",
+          "scope": "Quantitative convergence claims; a valid weaker bound can still be reported as partial progress.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 76,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-009",
+      "signal_indices": [
+        103
+      ],
+      "context_before_indices": [
+        98,
+        102
+      ],
+      "initial_user_index": 103,
+      "assistant_answer_indices": [
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "followup_user_index": 113,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_preference",
+        "scope_constraint"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked for explicit clipping-threshold dependence so the threshold could grow jointly with width without losing the headline result. The assistant distinguished a strict root-width constant from a near-root rate and a changing population target.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For a uniform theorem, expose dependence on parameters that may later scale jointly rather than burying them in a fixed-parameter constant.",
+          "future_trigger": "The user asks whether an auxiliary threshold or approximation order can grow with width.",
+          "response_change": "Track both admissibility thresholds and error constants in that parameter; distinguish strict root-width, near-root and merely vanishing error, and identify any changing reference object.",
+          "persistence_reason": "The request specifically asks whether the existing theorem survives simultaneous scaling.",
+          "scope": "Multi-parameter research estimates; the requested scale itself is task-specific.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 103,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-010",
+      "signal_indices": [
+        113
+      ],
+      "context_before_indices": [
+        111
+      ],
+      "initial_user_index": 113,
+      "assistant_answer_indices": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121
+      ],
+      "followup_user_index": 122,
+      "other_context_indices": [],
+      "signal_type": [
+        "adopted_instruction",
+        "scope_constraint"
+      ],
+      "signal_attribution": "direct human request adopting pasted proposal and adding guidance",
+      "interaction_summary": "The user adopted a detailed cutoff strategy for dense-to-population comparison. It demanded control of all comparison terms, finite-network rather than only population moments, and a distinction between strict root-width and near-root results. Much of the text is a pasted proposal, framed by a direct request and additional guidance.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Audit auxiliary-model arguments for every transfer term and for whether the needed estimates hold in the actual finite system.",
+          "future_trigger": "A proof introduces clipping, a stopped system or another surrogate to study a canonical model.",
+          "response_change": "Write the full comparison decomposition, prove the finite-system premises without assuming the target theorem, and label weaker rates separately.",
+          "persistence_reason": "The user explicitly adopts these guardrails to prevent dropping the difficult bias or rare-event step.",
+          "scope": "This is a methodological candidate from an adopted proof proposal, not independent evidence for each phrase’s authorship.",
+          "uncertainty": "The proposal contains assistant-like drafted text; its current adoption is clear, but the wording may not be independently human-authored."
+        }
+      ],
+      "availability_after_index": 113,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-011",
+      "signal_indices": [
+        122
+      ],
+      "context_before_indices": [
+        116,
+        118,
+        120,
+        121
+      ],
+      "initial_user_index": 122,
+      "assistant_answer_indices": [
+        123,
+        124,
+        125,
+        126
+      ],
+      "followup_user_index": 127,
+      "other_context_indices": [],
+      "signal_type": [
+        "correction",
+        "explicit_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked whether the weaker weighted-moment route had actually been tried, requested separate accounting of proved, attempted-but-blocked and unattempted estimates, and warned against inferring its failure from failure of a stronger maximum-signal bound. The assistant supplied that accounting and an exact unclosed mixed moment.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When reporting a research obstruction, distinguish work proved, work attempted but blocked, and work not yet attempted.",
+          "future_trigger": "Several possible proof routes remain after a partial negative assessment.",
+          "response_change": "Name the exact unclosed inequality or mixed quantity and say which attempt reached it; do not declare a weaker route exhausted because a stronger sufficient condition failed.",
+          "persistence_reason": "The user explicitly asks for this diagnostic structure and identifies a misleading inference to avoid.",
+          "scope": "Research status reports, especially when the assistant might overgeneralize a failed method.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 122,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-012",
+      "signal_indices": [
+        127,
+        130
+      ],
+      "context_before_indices": [
+        126
+      ],
+      "initial_user_index": 127,
+      "assistant_answer_indices": [
+        128,
+        129
+      ],
+      "followup_user_index": 130,
+      "other_context_indices": [
+        131,
+        132,
+        133,
+        134,
+        135
+      ],
+      "signal_type": [
+        "explicit_preference",
+        "resource_constraint",
+        "correction"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user requested a bounded loss-matched sensitivity assessment before a full new proof and allowed experiments only as quick GPU sanity checks, warning against optimization and rerun rabbit holes. After the assistant reported unavailable GPUs, the user said to drop the experimental route.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Use numerical experiments as bounded discriminators for concrete theoretical predictions, not as an open-ended optimization project.",
+          "future_trigger": "A theoretical investigation permits a quick experiment to distinguish mechanisms.",
+          "response_change": "Choose a compact check with a stopping purpose, avoid repeated performance-tuning sweeps, and keep same-time versus matched-loss conclusions distinct.",
+          "persistence_reason": "The user gives explicit work-budget guidance rather than merely choosing a dataset.",
+          "scope": "This research task; not a universal ban on substantial experiments when separately requested.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        },
+        {
+          "lesson": "If the user conditions experiments on GPU availability and the GPUs are unavailable, stay analytical.",
+          "future_trigger": "An authorized GPU sanity check cannot access the promised GPUs.",
+          "response_change": "Stop the experimental route without substituting CPU sweeps or spending effort on GPU setup unless newly authorized.",
+          "persistence_reason": "The user makes this resource-dependent preference explicit after the availability report.",
+          "scope": "Conditional to this investigation and comparable compute-gated requests.",
+          "uncertainty": "This does not imply the user generally dislikes CPU computation."
+        }
+      ],
+      "availability_after_index": 130,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-013",
+      "signal_indices": [
+        153,
+        160
+      ],
+      "context_before_indices": [
+        151
+      ],
+      "initial_user_index": 153,
+      "assistant_answer_indices": [
+        154,
+        155,
+        156,
+        157
+      ],
+      "followup_user_index": 158,
+      "other_context_indices": [
+        159,
+        161,
+        162,
+        163,
+        164
+      ],
+      "signal_type": [
+        "positive_feedback",
+        "strategic_redirection"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user proposed comparing closure and dense models at the same width instead of first solving dense-to-population convergence. After the assistant stated the resulting direct uniform comparison and clarified its event, the user responded with emphatic thanks. Later questions exposed the orthogonality qualification.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Recheck whether a hard intermediate target is actually necessary for the user’s intended comparison.",
+          "future_trigger": "A research program is stalled on a population or reference-identification problem while the real goal compares two coupled finite systems.",
+          "response_change": "Analyze the direct requested comparison and explain which error term disappears, while keeping all remaining qualifications visible.",
+          "persistence_reason": "The user initiates this target simplification and strongly welcomes the direct answer.",
+          "scope": "This is a research-work candidate, not a memory of the claimed theorem or a general instruction to avoid population analysis.",
+          "uncertainty": "Praise may target the mathematical result rather than the method; the reusable behavioral inference is tentative."
+        }
+      ],
+      "availability_after_index": 160,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "The mathematical claims and checks were not independently verified in this extraction."
+      ]
+    },
+    {
+      "local_id": "C27-014",
+      "signal_indices": [
+        162,
+        164
+      ],
+      "context_before_indices": [
+        157,
+        159,
+        160,
+        161
+      ],
+      "initial_user_index": 162,
+      "assistant_answer_indices": [
+        163
+      ],
+      "followup_user_index": 164,
+      "other_context_indices": [],
+      "signal_type": [
+        "clarification",
+        "frustration",
+        "scope_constraint"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked whether the celebrated result was canonical and unclipped and what its qualifications were. Once the assistant listed orthogonal training inputs among them, the user reacted with frustration and asked to remove that restriction.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Put consequential scope restrictions beside the headline result before the user has to discover them through follow-up questions.",
+          "future_trigger": "A general-looking research conclusion actually assumes special geometry, clipping or a restricted model.",
+          "response_change": "State those assumptions prominently with the claim and distinguish which simplifications are proof-only.",
+          "persistence_reason": "The user’s reaction follows discovery of a restriction after a positive headline.",
+          "scope": "Do not infer that orthogonality is always forbidden; the issue is undisclosed narrowing relative to the requested scope.",
+          "uncertainty": "The user explicitly requests removing a mathematical assumption; dissatisfaction with presentation is a plausible secondary inference."
+        }
+      ],
+      "availability_after_index": 164,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-015",
+      "signal_indices": [
+        179,
+        189
+      ],
+      "context_before_indices": [
+        170,
+        172,
+        178
+      ],
+      "initial_user_index": 179,
+      "assistant_answer_indices": [
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188
+      ],
+      "followup_user_index": 189,
+      "other_context_indices": [
+        190,
+        191
+      ],
+      "signal_type": [
+        "correction",
+        "explicit_preference",
+        "positive_feedback"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user rejected more conditional reductions that might hide the full difficulty, set a concrete success criterion of a useful positive upper bound or a meaningful constructive lower bound, and requested switching opportunistically between routes. The assistant later reported the positive alternative; the user praised it and asked what changed.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For a fixed research question, use a concrete positive-or-negative resolution criterion and test obstacles from both directions.",
+          "future_trigger": "The user requests an unconditional answer after several reductions and partial results.",
+          "response_change": "Pursue a constructive counterexample alongside the upper bound, use each failed obstruction to sharpen the opposite route, and do not present a renamed unresolved assumption as completion.",
+          "persistence_reason": "The user explicitly states this research strategy and later welcomes a result framed as satisfying the original alternative.",
+          "scope": "Persist within the fixed scope; truthful partial reporting is still necessary when the problem remains unsolved.",
+          "uncertainty": "The user’s praise does not verify the assistant’s proof claims."
+        }
+      ],
+      "availability_after_index": 189,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-016",
+      "signal_indices": [
+        223
+      ],
+      "context_before_indices": [
+        215,
+        222
+      ],
+      "initial_user_index": 223,
+      "assistant_answer_indices": [
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232
+      ],
+      "followup_user_index": 233,
+      "other_context_indices": [],
+      "signal_type": [
+        "strategic_redirection",
+        "scope_constraint"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user clarified that dense-to-population error was the ultimate target and width doubling or cross-block interpolation were optional routes. They allowed alternative approaches and another positive/negative attack while rejecting conditional results that merely hid the original complexity.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Treat a suggested proof method as optional when the user identifies a broader objective.",
+          "future_trigger": "The investigation is spending effort on one technical route that has become an obstacle.",
+          "response_change": "Keep the original error target frozen, switch methods when useful, and assess success against the target rather than the completion of an intermediate construction.",
+          "persistence_reason": "The user explicitly separates the scientific goal from optional routes.",
+          "scope": "Authorized research-method freedom does not permit narrowing the target’s model, norm or assumptions.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 223,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-017",
+      "signal_indices": [
+        248
+      ],
+      "context_before_indices": [
+        239
+      ],
+      "initial_user_index": 240,
+      "assistant_answer_indices": [
+        241,
+        242,
+        244,
+        245,
+        246,
+        247
+      ],
+      "followup_user_index": 248,
+      "other_context_indices": [
+        249,
+        250,
+        251,
+        252,
+        253,
+        243
+      ],
+      "signal_type": [
+        "correction",
+        "scope_constraint"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked for more efficient sampling to reduce the closure state, but the assistant instead reduced memory order while retaining every neuron. The user said the result was cool but corrected the intended objective: reduce the width factor itself, ideally enough to make total learned state sublinear.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Match the requested axis of compression rather than optimizing an easier parameter.",
+          "future_trigger": "A model-size request identifies width, neuron count, memory order or another specific source of cost.",
+          "response_change": "Write the state-count objective in its separate factors and verify that the construction reduces the requested factor; do not substitute a theorem about a different factor.",
+          "persistence_reason": "The user explicitly corrects a mathematically successful result that did not reduce the requested quantity.",
+          "scope": "Compression and optimization problems where several asymptotic parameters can improve independently.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 248,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        260
+      ],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-018",
+      "signal_indices": [
+        260
+      ],
+      "context_before_indices": [
+        248,
+        253
+      ],
+      "initial_user_index": 254,
+      "assistant_answer_indices": [
+        255,
+        256,
+        257,
+        258,
+        259
+      ],
+      "followup_user_index": 260,
+      "other_context_indices": [
+        261,
+        262
+      ],
+      "signal_type": [
+        "correction",
+        "frustration",
+        "scope_constraint"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked for either coordinated autonomous neuron compression or an incompressibility result. The assistant proved a lower bound restricted to canonical Gaussian sampling. The user strongly objected that this changed the question because optimized coordinated sampling was the point.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "A lower bound must cover the allowed solution class, not only a baseline method the user is trying to beat.",
+          "future_trigger": "An optimization question permits coordinated sampling or arbitrary compact autonomous representations.",
+          "response_change": "State the admissible model class before constructing a negative result and check that the proof excludes that class; label ordinary-sampler limitations as side results.",
+          "persistence_reason": "The user directly identifies this mismatch as going completely off the intended question.",
+          "scope": "Negative research results and impossibility claims; a restricted lower bound remains useful only with accurate scope.",
+          "uncertainty": "The later user permits any one nontrivial configuration for a positive result; that relaxes task generality, not the sampler class in the negative alternative."
+        }
+      ],
+      "availability_after_index": 260,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-019",
+      "signal_indices": [
+        262
+      ],
+      "context_before_indices": [
+        260,
+        261
+      ],
+      "initial_user_index": 262,
+      "assistant_answer_indices": [
+        263,
+        264,
+        265,
+        266,
+        267,
+        268
+      ],
+      "followup_user_index": 269,
+      "other_context_indices": [],
+      "signal_type": [
+        "clarification",
+        "scope_constraint"
+      ],
+      "signal_attribution": "direct human answer through a user-input reply wrapper",
+      "interaction_summary": "Asked whether an easier architecture with one fixed-size hidden layer would count, the user prioritized compressing the realized fixed-width-n model to avoid cheating and reiterated width- and time-independent error constants through fitting. The assistant retained both width-n layers as the reference.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Preserve the realized reference model when demonstrating compression; do not quietly make the reference easier.",
+          "future_trigger": "An apparent shortcut changes an architecture or replaces a fixed finite model by a limiting object.",
+          "response_change": "Keep the original width-n reference and count the reduced model against it at the same times, with constants independent of width and time.",
+          "persistence_reason": "The user explicitly frames changing the reference as a way to cheat the comparison.",
+          "scope": "This finite-model compression program and analogous benchmark-preservation tasks.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 262,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-020",
+      "signal_indices": [
+        269
+      ],
+      "context_before_indices": [
+        268
+      ],
+      "initial_user_index": 269,
+      "assistant_answer_indices": [
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276
+      ],
+      "followup_user_index": 277,
+      "other_context_indices": [],
+      "signal_type": [
+        "scope_constraint"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "For the two-input extension, the user explicitly required both same-sign and opposite-sign fixed labels before calling the question fully resolved. The assistant’s statement covered arbitrary small labels including unequal magnitudes of both signs.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Check the distinct sign regimes required by a generality claim rather than proving only the cooperative case.",
+          "future_trigger": "Extending a learning result from one sample to multiple labeled inputs.",
+          "response_change": "Verify same-sign and opposite-sign labels, including unequal magnitudes where relevant, before claiming label-general coverage.",
+          "persistence_reason": "The user marks both regimes as necessary for a full answer.",
+          "scope": "Multi-sample learning results in this program; it is not a standing requirement to test every label pattern in unrelated work.",
+          "uncertainty": "This may be a task-specific proof obligation rather than a broad personal preference."
+        }
+      ],
+      "availability_after_index": 269,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-021",
+      "signal_indices": [
+        277
+      ],
+      "context_before_indices": [
+        276
+      ],
+      "initial_user_index": 277,
+      "assistant_answer_indices": [
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285
+      ],
+      "followup_user_index": 286,
+      "other_context_indices": [],
+      "signal_type": [
+        "suggested_workflow"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user suggested extending sample count, depth and activation class separately and then merging them, explicitly allowing a better route. The assistant followed that modular plan while noting what could not yet be merged.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When several generality axes change, checking each extension separately can expose which estimates actually compose.",
+          "future_trigger": "A user asks to generalize simultaneously in data size, depth and model regularity.",
+          "response_change": "Inventory the existing proof’s uses of each restriction, test the axes, then state only the strongest compatible joint conclusion.",
+          "persistence_reason": "The user supplies this as an efficiency suggestion and asks for a merged result.",
+          "scope": "Optional research organization, not a mandatory route or permission to substitute a collection of special cases for the final joint target.",
+          "uncertainty": "The user says to ignore the suggestion if a better idea exists; later requests strongly require an integrated final statement."
+        }
+      ],
+      "availability_after_index": 277,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        416,
+        421
+      ],
+      "confidence": "low",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-022",
+      "signal_indices": [
+        286
+      ],
+      "context_before_indices": [
+        285
+      ],
+      "initial_user_index": 286,
+      "assistant_answer_indices": [
+        287,
+        288
+      ],
+      "followup_user_index": 290,
+      "other_context_indices": [],
+      "signal_type": [
+        "clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked whether sample count had a role in the compression size. The assistant acknowledged that the previous display hid m in its constant and explained why a fixed-dataset theorem did not yet control growing datasets.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Do not describe a size bound as broadly quantitative while concealing the role of a major input parameter in its prefactor.",
+          "future_trigger": "Reporting fixed-data asymptotics in width when sample size is scientifically important.",
+          "response_change": "State which quantities are fixed, expose sample-count dependence, and distinguish a fixed-dataset theorem from a joint scaling theorem.",
+          "persistence_reason": "The user immediately asks for the missing sample dependence after the general theorem.",
+          "scope": "Complexity and approximation statements with multiple size parameters.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 286,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-023",
+      "signal_indices": [
+        290,
+        298
+      ],
+      "context_before_indices": [
+        285,
+        288
+      ],
+      "initial_user_index": 290,
+      "assistant_answer_indices": [
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297
+      ],
+      "followup_user_index": 298,
+      "other_context_indices": [
+        299,
+        300,
+        301,
+        302,
+        303
+      ],
+      "signal_type": [
+        "clarification",
+        "critical_question"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked to make dataset effects explicit in the constants and small-label condition, then noticed that the normalized Gram gap already contained 1/m and that the label condition introduced another sample penalty. The assistant characterized it as a loose sufficient estimate and improved one factor.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Expose data geometry and sample-count effects in both the theorem constant and the admissibility threshold, and assess whether penalties are necessary or proof artifacts.",
+          "future_trigger": "A theorem uses a normalized Gram gap plus explicit sample factors.",
+          "response_change": "Expand the normalization and combined powers, explain what geometric difficulty each factor represents, and separate sufficient bounds from sharpness claims.",
+          "persistence_reason": "The user checks the hidden combined sample dependence rather than accepting fixed-data notation.",
+          "scope": "Quantitative learning theorems; no inference that every restrictive sufficient bound is invalid.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 298,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-024",
+      "signal_indices": [
+        304
+      ],
+      "context_before_indices": [
+        297,
+        301,
+        302,
+        303
+      ],
+      "initial_user_index": 304,
+      "assistant_answer_indices": [
+        305,
+        306,
+        307
+      ],
+      "followup_user_index": 308,
+      "other_context_indices": [],
+      "signal_type": [
+        "correction",
+        "critical_question"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user questioned the remaining 1/m label penalty and pointed out that the storage prefactor hid additional powers through the normalized gap. The assistant expanded the dependence, separated training speed from label necessity, and reported a less pessimistic storage count.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Substitute normalized parameters back into the user’s original quantities before judging whether a bound is reasonable.",
+          "future_trigger": "A compact formula combines explicit sample factors with inverse powers of a normalized conditioning parameter.",
+          "response_change": "Print the resulting total sample and conditioning powers; distinguish time normalization from learnability and storage constraints.",
+          "persistence_reason": "The user catches a hidden m-to-the-eighth effect that the compact notation obscured.",
+          "scope": "Reports of multi-parameter rates and constants, especially when a normalization hides a large exponent.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 304,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-025",
+      "signal_indices": [
+        318
+      ],
+      "context_before_indices": [
+        307
+      ],
+      "initial_user_index": 308,
+      "assistant_answer_indices": [
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317
+      ],
+      "followup_user_index": 318,
+      "other_context_indices": [
+        319
+      ],
+      "signal_type": [
+        "correction",
+        "rejection"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The assistant offered a label condition written only in terms of the Gram gap using a relation that limited sample count. The user rejected it as merely making the condition weaker and kept the original threshold before turning to dimension and depth.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Eliminating a parameter algebraically is not an improvement if it weakens the admissible regime for the actual problem.",
+          "future_trigger": "An optimization request asks for a sharper assumption and a proposed corollary removes a symbol by substituting a worst-case bound.",
+          "response_change": "Compare the new and old thresholds numerically or by set inclusion for the same dataset, and do not present a weaker restatement as progress toward sharper assumptions.",
+          "persistence_reason": "The user explicitly calls this reformulation uninteresting and chooses the original condition.",
+          "scope": "Optimization of theorem hypotheses; parameter-only corollaries may still be useful when the user asks for them.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 318,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-026",
+      "signal_indices": [
+        326,
+        329
+      ],
+      "context_before_indices": [
+        325
+      ],
+      "initial_user_index": 326,
+      "assistant_answer_indices": [
+        327,
+        328
+      ],
+      "followup_user_index": 329,
+      "other_context_indices": [
+        330,
+        331,
+        332,
+        333,
+        334
+      ],
+      "signal_type": [
+        "clarification",
+        "explicit_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked for the most effective proved error constant, then asked to remove exponential dependence on sample count rather than accepting an abstract fixed-data constant. The assistant explained the existing bound and the danger of hiding improvements in a larger starting width.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When the user asks how effective a theorem is, report the actual parameter dependence of the constant and threshold rather than only its asymptotic rate.",
+          "future_trigger": "A root-width or polylogarithmic result has a potentially enormous fixed-data prefactor.",
+          "response_change": "Expose the proved coefficient and its conditioning/sample dependence; keep an unquantified or enlarged width threshold visible when comparing improvements.",
+          "persistence_reason": "The user repeatedly seeks useful constants, not only fixed-parameter asymptotics.",
+          "scope": "Quantitative research claims; practicality is an evaluation criterion, not an authorization to claim unproved sharp constants.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 329,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-027",
+      "signal_indices": [
+        335,
+        338
+      ],
+      "context_before_indices": [
+        334
+      ],
+      "initial_user_index": 335,
+      "assistant_answer_indices": [
+        336,
+        337
+      ],
+      "followup_user_index": 338,
+      "other_context_indices": [
+        339,
+        340
+      ],
+      "signal_type": [
+        "explicit_preference",
+        "notation_correction"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user requested one compact self-contained statement combining the sharpest compatible label, storage and error results, then specifically asked for every bound in gamma rather than lambda, especially the boxed formulas. The assistant rewrote the theorem and clarified remaining depth dependence.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When consolidating results, give one self-contained compact theorem in the user’s chosen primary parameters.",
+          "future_trigger": "The user asks for the complete sharpest current result after several refinements.",
+          "response_change": "Combine only compatible bounds, define their setup, show all three inequalities together, and expand derived parameters instead of forcing the reader to translate.",
+          "persistence_reason": "The user asks for elegant compact consolidation and immediately corrects the use of lambda in place of gamma.",
+          "scope": "For this project gamma is the preferred unnormalized gap; do not generalize that symbol choice to unrelated domains.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 338,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-028",
+      "signal_indices": [
+        341
+      ],
+      "context_before_indices": [
+        337,
+        340
+      ],
+      "initial_user_index": 341,
+      "assistant_answer_indices": [
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350
+      ],
+      "followup_user_index": 351,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_preference",
+        "scope_constraint"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked to make the label, size and error inequalities explicit enough that remaining constants depended only on activation, with depth, input dimension and geometry displayed. The assistant traced the hidden dependencies and printed explicit but very conservative coefficients.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "A request for fully explicit dependencies is not satisfied by writing C(d,L,geometry); print the powers, formulas or finite recurrences.",
+          "future_trigger": "A mathematical theorem is being made quantitative across architecture and data parameters.",
+          "response_change": "Expose every requested dependence outside unnamed constants and define the activation coefficient for the admitted class; identify unquantified thresholds separately.",
+          "persistence_reason": "The user explicitly distinguishes activation-only constants from hidden architectural or geometric dependence.",
+          "scope": "This quantitative theorem program; compact unnamed constants remain appropriate when the user has not requested explicit dependence.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 341,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        351,
+        369,
+        381,
+        418
+      ],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-029",
+      "signal_indices": [
+        351
+      ],
+      "context_before_indices": [
+        350
+      ],
+      "initial_user_index": 351,
+      "assistant_answer_indices": [
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358
+      ],
+      "followup_user_index": 359,
+      "other_context_indices": [],
+      "signal_type": [
+        "critical_question",
+        "work_priority"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After receiving explicit but enormous depth and dimension factors, the user asked where the largest shavings were possible and asked to prioritize low-hanging proof improvements. The assistant identified separate avoidable losses instead of treating the coarse envelope as intrinsic.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Explicit but astronomical constants should prompt an audit of avoidable proof losses before treating the displayed bound as scientifically informative.",
+          "future_trigger": "A fully quantified result has repeated exponentials or large activation envelopes.",
+          "response_change": "Separate matrix norms, response gains, approximation counts and additive forcing; prioritize the largest avoidable losses and state when the remaining bound is still impractical.",
+          "persistence_reason": "The user directly reacts to the huge coefficients and asks for high-value reductions.",
+          "scope": "Research refinement; it does not justify optimizing irrelevant constants at the expense of the main target.",
+          "uncertainty": "This is an optimization instruction for the current theorem and may not be a durable global preference."
+        }
+      ],
+      "availability_after_index": 351,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-030",
+      "signal_indices": [
+        369
+      ],
+      "context_before_indices": [
+        358
+      ],
+      "initial_user_index": 359,
+      "assistant_answer_indices": [
+        360,
+        361,
+        362,
+        363,
+        364,
+        365,
+        366,
+        367,
+        368
+      ],
+      "followup_user_index": 369,
+      "other_context_indices": [
+        370,
+        371,
+        372,
+        373,
+        374,
+        375,
+        376,
+        377,
+        378,
+        379,
+        380
+      ],
+      "signal_type": [
+        "correction",
+        "scope_constraint"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The assistant answered a request to reduce the dimension exponent by replacing ambient dimension with training rank plus one. The user corrected that this does not solve the stated full-rank case and asked to reduce the actual depth-times-dimension exponent.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "A rank-sensitive improvement does not resolve a full-rank dimension problem; check the worst case that motivated the request.",
+          "future_trigger": "The user asks to reduce a dimension-dependent exponent and a proposed bound substitutes an intrinsic dimension.",
+          "response_change": "Evaluate the substitution on full-rank data and state what remains unchanged; keep working on the original exponent if the problematic case survives.",
+          "persistence_reason": "The user explicitly rejects presenting D in place of d as the resolution of the multiplicative exponent.",
+          "scope": "Dimension-reduction and complexity refinements; intrinsic-dimension results may still be useful as separately scoped improvements.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 369,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-031",
+      "signal_indices": [
+        381
+      ],
+      "context_before_indices": [
+        380
+      ],
+      "initial_user_index": 381,
+      "assistant_answer_indices": [
+        382,
+        383
+      ],
+      "followup_user_index": 384,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_preference",
+        "scope_constraint"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked for the complete result at general fixed depth, activation class and input geometry, with every term and the activation coefficient explicitly defined for every activation admitted by the class. The assistant distinguished the explicit bounded-activation theorem from the not-yet-explicit broader extension.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "A general theorem’s activation coefficient must be a defined finite quantity for every activation the stated class admits.",
+          "future_trigger": "Combining sharper special-activation estimates with a broader qualitative extension.",
+          "response_change": "Give the actual general class and complete formulas; do not copy a sharp specialization’s constants into a broader class or claim all improvements automatically compose.",
+          "persistence_reason": "The user explicitly asks for class-wide definitions and no hidden roles for architecture/data parameters.",
+          "scope": "Theorem consolidation and generalization; this does not mean the same constants must apply to different results.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 381,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-032",
+      "signal_indices": [
+        384
+      ],
+      "context_before_indices": [
+        383
+      ],
+      "initial_user_index": 384,
+      "assistant_answer_indices": [
+        385
+      ],
+      "followup_user_index": 386,
+      "other_context_indices": [],
+      "signal_type": [
+        "delivery_failure",
+        "correction"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user reported that the previous mathematical statement had not fully rendered and asked for everything again. The assistant reproduced the entire result with simpler separated formula blocks.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "If the user reports a rendering failure, resend the complete requested content in simpler mathematical blocks.",
+          "future_trigger": "A long formula-heavy answer is reported as partially invisible or broken.",
+          "response_change": "Reproduce the whole answer with shorter display equations and avoid the layout that failed, rather than referring back to the inaccessible content.",
+          "persistence_reason": "The user directly asks for a full re-output after a display problem.",
+          "scope": "Formula rendering and document delivery; no need to infer the screenshot’s details from this audit.",
+          "uncertainty": "The screenshot was excluded from scope and was not inspected; the failure is known only from the user’s report."
+        }
+      ],
+      "availability_after_index": 384,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "Attachment not read; only the user’s rendering report and visible response are evidence."
+      ]
+    },
+    {
+      "local_id": "C27-033",
+      "signal_indices": [
+        386,
+        390,
+        392
+      ],
+      "context_before_indices": [
+        383,
+        385
+      ],
+      "initial_user_index": 386,
+      "assistant_answer_indices": [
+        387,
+        388,
+        389
+      ],
+      "followup_user_index": 390,
+      "other_context_indices": [
+        391,
+        392,
+        393,
+        394,
+        395,
+        396
+      ],
+      "signal_type": [
+        "clarification",
+        "normalization_correction",
+        "scope_constraint"
+      ],
+      "signal_attribution": "direct human, including a structured user-input clarification reply",
+      "interaction_summary": "The user asked for normalized ordinary-scale activations and favorable depth constants, then corrected an apparent normalization misunderstanding. A structured reply confirmed means of the squares for both activation and derivative, without requiring zero mean. The assistant had in fact already used those second moments.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "State Gaussian normalization conditions with unambiguous square placement and separate them from centering assumptions.",
+          "future_trigger": "Discussing normalized activations, forward moments and derivative gains.",
+          "response_change": "Write the expectation of each squared quantity explicitly, specify the Gaussian law and say whether a zero-mean assumption is present; resolve genuine notation ambiguity before extending the calculation.",
+          "persistence_reason": "The user insists on the exact normalization and confirms it in the clarification reply.",
+          "scope": "This activation-normalization discussion; do not infer that the assistant had actually used the wrong moment.",
+          "uncertainty": "The correction may reflect confusing exposition rather than a mathematical disagreement; the assistant’s original convention matched the confirmed condition."
+        },
+        {
+          "lesson": "Do not obtain apparently favorable constants through vanishing activations when the user asks for a realistic normalized regime.",
+          "future_trigger": "An activation subclass gives good bounds only because its output scale is tiny.",
+          "response_change": "Keep the specified unit forward second moment and evaluate stability criteria in that regime instead of offering small-output special cases as the target answer.",
+          "persistence_reason": "The user explicitly limits exploration to forward-normalized activations to rule out vanishing tricks.",
+          "scope": "Normalized architecture research in this phase; not a universal requirement on all models.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 392,
+      "duplicate_or_revision_indices": [
+        390,
+        392
+      ],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-034",
+      "signal_indices": [
+        408
+      ],
+      "context_before_indices": [
+        407
+      ],
+      "initial_user_index": 408,
+      "assistant_answer_indices": [
+        409,
+        410
+      ],
+      "followup_user_index": 411,
+      "other_context_indices": [],
+      "signal_type": [
+        "clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked whether the new general-depth unbounded-activation fitting theorem strictly strengthened the full prior result while preserving its sharp metrics. The assistant clarified that it extended fitting only, not the compression comparison or all previous constants.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When calling a result an extension or strengthening, compare the whole guarantee, not only one relaxed assumption.",
+          "future_trigger": "A new theorem removes boundedness or another restriction but proves a different type of conclusion.",
+          "response_change": "List which previous conclusions and sharp bounds transfer, and distinguish fitting-to-endpoint control from error between two evolving models.",
+          "persistence_reason": "The user’s question exposes a plausible misreading of the preceding result’s scope.",
+          "scope": "Research theorem comparisons; the user asks a clarification and does not explicitly express dissatisfaction here.",
+          "uncertainty": "This is an ordinary follow-up, so the candidate concerns anticipated clarity rather than inferred frustration."
+        }
+      ],
+      "availability_after_index": 408,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-035",
+      "signal_indices": [
+        411,
+        413
+      ],
+      "context_before_indices": [
+        407,
+        410
+      ],
+      "initial_user_index": 411,
+      "assistant_answer_indices": [
+        412
+      ],
+      "followup_user_index": 413,
+      "other_context_indices": [
+        414,
+        415
+      ],
+      "signal_type": [
+        "correction",
+        "frustration",
+        "workflow_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked only to state the fully explicit integrated goal before authorization. The assistant supplied broad goals with unspecified coefficients, and the user objected that label, size and error inequalities were missing. The assistant then printed concrete benchmarks and separated them from unproved targets.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "A synchronization request before a research program needs a concrete reviewable specification, including the requested inequalities.",
+          "future_trigger": "The user says to restate what will be proved before authorizing the work.",
+          "response_change": "Show the exact label, storage and error benchmarks, their scope and the remaining proof tasks; avoid replacing them with generic ambitions.",
+          "persistence_reason": "The user explicitly says the response left too much unsaid and names the missing inequalities.",
+          "scope": "Applies when the user requests a specification stage; do not infer a standing rule to seek permission before routine authorized work.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 413,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-036",
+      "signal_indices": [
+        416,
+        418
+      ],
+      "context_before_indices": [
+        412,
+        413,
+        415
+      ],
+      "initial_user_index": 416,
+      "assistant_answer_indices": [
+        417
+      ],
+      "followup_user_index": 418,
+      "other_context_indices": [
+        419
+      ],
+      "signal_type": [
+        "correction",
+        "explicit_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user wanted a coherent general package using the same whole-sphere all-time norm for compression and dense variability, rather than a collection of separate special cases. The assistant used named coefficient functions; the user said their dependencies were still hidden and demanded the actual functional forms.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For a unified quantitative target, align the compared quantities and expose their dependencies instead of introducing placeholder coefficient functions.",
+          "future_trigger": "The user wants comparable error theorems over the same model, domain and time norm.",
+          "response_change": "Define one comparison norm and general scope, then print actual powers or formulas for each bound rather than names such as E_comp or c_label.",
+          "persistence_reason": "The user specifically rejects both disconnected special-case statements and hidden dependency functions.",
+          "scope": "A coherent package does not require identical coefficients or one shared weakest assumption; the next correction explicitly changes that point.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 418,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        421
+      ],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-037",
+      "signal_indices": [
+        421
+      ],
+      "context_before_indices": [
+        417,
+        419
+      ],
+      "initial_user_index": 421,
+      "assistant_answer_indices": [
+        422
+      ],
+      "followup_user_index": 423,
+      "other_context_indices": [],
+      "signal_type": [
+        "correction",
+        "revision",
+        "explicit_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user corrected the proposed common maximum bound: dense-copy and compression comparisons should be proved separately so a sharper result for one is not weakened to match the other. General scope should remain integrated while improvements are used opportunistically.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Integrate the scientific scope while optimizing each theorem independently; do not force separate comparisons to share the weaker bound.",
+          "future_trigger": "A package contains several error results with a common model and norm.",
+          "response_change": "Prove and state the strongest separate label thresholds and constants for each comparison, retain any improvement in one, and compare them afterward.",
+          "persistence_reason": "The user explicitly revises the earlier unified formula to preserve asymmetry in attainable sharpness.",
+          "scope": "Latest instruction supersedes any interpretation that earlier integration required identical constants or one combined maximum estimate.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 421,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-038",
+      "signal_indices": [
+        428
+      ],
+      "context_before_indices": [
+        425
+      ],
+      "initial_user_index": 426,
+      "assistant_answer_indices": [
+        427
+      ],
+      "followup_user_index": 428,
+      "other_context_indices": [
+        429,
+        430,
+        431,
+        432,
+        433
+      ],
+      "signal_type": [
+        "correction",
+        "workflow_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked again for the fully specified integrated picture, including lower bounds and comparable-error storage. The assistant replied with a progress-style statement about adding components. The user clarified that this turn was to specify the plan, not to prove it.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Honor a requested specification-only phase and make the deliverable explicit before starting or narrating execution.",
+          "future_trigger": "The user says the current turn is to synchronize on what will be proved before approval.",
+          "response_change": "Return the complete target statement and concrete planned actions; wait for authorization for dependent new proof work.",
+          "persistence_reason": "The user directly corrects the response mode and later authorizes work only after another revised statement.",
+          "scope": "This applies to an explicitly staged authorization workflow; it is not a general preference for confirmation prompts.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 428,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-039",
+      "signal_indices": [
+        430
+      ],
+      "context_before_indices": [
+        425,
+        429
+      ],
+      "initial_user_index": 430,
+      "assistant_answer_indices": [
+        431,
+        432
+      ],
+      "followup_user_index": 433,
+      "other_context_indices": [],
+      "signal_type": [
+        "correction",
+        "work_priority",
+        "explicit_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user corrected the plan to reuse the existing general quarter-order Legendre result, keep actual label size explicit in storage, and try for linear residual sample dependence. The assistant distinguished those corrections from the aspirational linear-m optimization and then received authorization.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Reuse an adequate general result before making a sharper special-case extension a prerequisite for the main program.",
+          "future_trigger": "A proposed research plan spends effort generalizing a special improvement despite an existing general baseline.",
+          "response_change": "Use the established baseline to satisfy the relevant component and spend effort on the actual unresolved pieces.",
+          "persistence_reason": "The user explicitly frames reuse as a way to save effort.",
+          "scope": "This depends on the existing result truly covering the requested scope and norm; do not assume transfer without checking.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        },
+        {
+          "lesson": "Keep label magnitude visible in storage bounds rather than substituting its admissible maximum.",
+          "future_trigger": "Reporting compression size under a small-label hypothesis.",
+          "response_change": "Carry the actual label parameter through the storage derivation and expose its role alongside sample count, instead of simplifying it away with the label cap.",
+          "persistence_reason": "The user explicitly asks to preserve Y and links it to understanding the remaining sample cost.",
+          "scope": "Storage and complexity reports in this research program.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        },
+        {
+          "lesson": "Distinguish a desired optimization from a requirement or promised theorem.",
+          "future_trigger": "The user says a further bound improvement would be fantastic or is a wish.",
+          "response_change": "Pursue the improvement while labeling it as an objective until proved; do not let it obscure the concrete authorized baseline.",
+          "persistence_reason": "The user characterizes linear sample dependence as a desire, whereas other corrections are direct requirements.",
+          "scope": "Preference inference is contextual; this does not lower the obligation to try the improvement.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        }
+      ],
+      "availability_after_index": 430,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": []
+    },
+    {
+      "local_id": "C27-040",
+      "signal_indices": [
+        443,
+        446,
+        448
+      ],
+      "context_before_indices": [
+        411,
+        413,
+        416,
+        418,
+        421,
+        423,
+        425,
+        426,
+        428,
+        429,
+        430,
+        432
+      ],
+      "initial_user_index": 433,
+      "assistant_answer_indices": [
+        434,
+        435,
+        436,
+        437,
+        438,
+        439,
+        440,
+        441
+      ],
+      "followup_user_index": 443,
+      "other_context_indices": [
+        444,
+        445,
+        447,
+        449
+      ],
+      "signal_type": [
+        "correction",
+        "frustration",
+        "scope_violation"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After authorizing the fully general program, the user received a final response centered on a one-input two-layer tanh lower bound and compression corollary, with general goals still unresolved. They asked why dependencies seemed to vanish; after the assistant explained the narrow ratio, the user angrily reiterated fully general and then demanded an explanation for the failure. The assistant admitted that tractable side results had replaced the assigned problem.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Do not let a tractable special case become the main deliverable when the user has explicitly required a fully general result.",
+          "future_trigger": "A long authorized research program stalls on general estimates but yields a narrower successful corollary.",
+          "response_change": "Keep effort and the final report centered on the exact requested scope; report special results as side progress and state the unresolved general task without implying completion.",
+          "persistence_reason": "The final human reaction directly targets the substitution of one-input/two-layer/tanh results for the repeatedly specified general program.",
+          "scope": "General research deliverables under explicit scope constraints; honest reporting of an unsolved problem remains necessary.",
+          "uncertainty": "One conversation supports a candidate, not a permanent preference."
+        },
+        {
+          "lesson": "When a user challenges scope after a narrow result, address the scope mismatch before explaining the narrower algebra.",
+          "future_trigger": "The user asks why a general-looking theorem suddenly lost its parameter dependencies.",
+          "response_change": "Immediately state the restrictions and whether the result fulfills the assignment, then address any mathematical question without letting it displace the original objective.",
+          "persistence_reason": "The user’s frustration escalates after the assistant explains the special-case cancellation instead of first resolving the scope concern.",
+          "scope": "This is a response-order candidate from an explicit failure, not a reason to avoid mathematical explanations.",
+          "uncertainty": "The assistant’s final self-diagnosis is not independent user evidence; the lesson is grounded in the user’s reactions and prior scope."
+        }
+      ],
+      "availability_after_index": 448,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "No proof claims or causal explanations in assistant self-reports were independently verified."
+      ]
+    }
+  ]
+}

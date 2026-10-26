@@ -1,0 +1,627 @@
+{
+  "sample": "S06",
+  "packet_sha256": "27f06587b5387b0987b012e5feb0e350a03c39d84307db796297ab4b417b6293",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "substantive_user_indices": [
+      2,
+      6,
+      11,
+      16,
+      20,
+      29,
+      39,
+      63,
+      83,
+      85,
+      95,
+      112,
+      119,
+      129,
+      137,
+      145,
+      167,
+      176,
+      183,
+      185
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      84,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      164,
+      165,
+      166,
+      168,
+      169,
+      170,
+      172,
+      174,
+      175,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      184,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "All 24 reading pages were read completely. Setup payloads were excluded as instructed. Historical scientific claims and reported reviews were not independently validated; no linked sources or attachments were retrieved."
+    ]
+  },
+  "instances": [
+    {
+      "local_id": "S06-001",
+      "kind": [
+        "method_preference"
+      ],
+      "initial_user_index": 29,
+      "assistant_answer_indices": [
+        38
+      ],
+      "followup_user_index": 39,
+      "signal_indices": [
+        39
+      ],
+      "context_indices": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "lesson": "For rigorous research manuscripts, the user requests diversified, isolated adversarial reviewers who read only the complete report, check every proof step, and repeat fresh blinded review after substantive repairs until no objections remain.",
+      "future_trigger": "Preparing a proof manuscript for independent review.",
+      "scope": "Explicit research-review preference; current repository gates remain authoritative.",
+      "rationale": "The user describes isolation, reviewer diversity, repair and fresh-review requirements in detail.",
+      "confidence": "high",
+      "availability_after_index": 39,
+      "feedback_target": "Completeness and independence of proof review",
+      "limitations": []
+    },
+    {
+      "local_id": "S06-002",
+      "kind": [
+        "method_preference"
+      ],
+      "initial_user_index": 29,
+      "assistant_answer_indices": [
+        38
+      ],
+      "followup_user_index": 39,
+      "signal_indices": [
+        39
+      ],
+      "context_indices": [
+        29,
+        38,
+        39,
+        40,
+        42,
+        44,
+        62
+      ],
+      "lesson": "When advanced external results do heavy lifting, inspect full source texts and proofs, verify all hypotheses and actual conclusions, and recursively inspect important advanced dependencies when needed.",
+      "future_trigger": "A proof relies on a specialized external lemma or theorem.",
+      "scope": "Research dependency auditing; not a demand to retrieve sources during this transcript audit.",
+      "rationale": "The user explicitly identifies hidden obligations and errors that can be missed by reading statements alone.",
+      "confidence": "high",
+      "availability_after_index": 39,
+      "feedback_target": "External theorem invocation and dependency confidence",
+      "limitations": []
+    },
+    {
+      "local_id": "S06-003",
+      "kind": [
+        "satisfaction"
+      ],
+      "initial_user_index": 39,
+      "assistant_answer_indices": [
+        62
+      ],
+      "followup_user_index": 63,
+      "signal_indices": [
+        63
+      ],
+      "context_indices": [
+        39,
+        62,
+        63
+      ],
+      "lesson": "The user welcomed delivery of a self-contained detailed manuscript with fresh isolated reviews, then asked to extend the result to an exact convex activation family and quantify its separation dependence.",
+      "future_trigger": "Choosing the form of a completed proof deliverable or its next research step.",
+      "scope": "Positive response to the delivered package as reported, not independent validation of the theorem.",
+      "rationale": "“This is excellent news” follows the concrete manuscript/review delivery.",
+      "confidence": "high",
+      "availability_after_index": 63,
+      "feedback_target": "Self-contained reviewed manuscript",
+      "limitations": [
+        "Satisfaction does not establish correctness or that every requested review procedure actually occurred."
+      ]
+    },
+    {
+      "local_id": "S06-004",
+      "kind": [
+        "technical_scope",
+        "priority"
+      ],
+      "initial_user_index": 63,
+      "assistant_answer_indices": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "followup_user_index": 83,
+      "signal_indices": [
+        63,
+        83,
+        85
+      ],
+      "context_indices": [
+        63,
+        81,
+        83,
+        84,
+        85,
+        86
+      ],
+      "lesson": "The requested no-gain depth extension uses the literal convex mixture of identity and arctangent; the user explicitly clarified the activation when asked. Preserve the exact family rather than silently importing an offset or large affine gain.",
+      "future_trigger": "Extending this activation-limit investigation across depth.",
+      "scope": "Project-specific activation constraint; subsequent offset-convex request is a separate explicitly stated family.",
+      "rationale": "Message 85 directly answers a clarification and changes the applicable proof route.",
+      "confidence": "high",
+      "availability_after_index": 85,
+      "feedback_target": "Exact activation in general-depth request",
+      "limitations": [
+        "Message 83 repeats positive framing from an earlier prompt; do not treat it as independent validation of intermediate work."
+      ]
+    },
+    {
+      "local_id": "S06-005",
+      "kind": [
+        "correction",
+        "technical_scope"
+      ],
+      "initial_user_index": 112,
+      "assistant_answer_indices": [
+        113,
+        114,
+        115,
+        116,
+        117,
+        118
+      ],
+      "followup_user_index": 119,
+      "signal_indices": [
+        119
+      ],
+      "context_indices": [
+        112,
+        113,
+        114,
+        118,
+        119,
+        120,
+        128
+      ],
+      "lesson": "After the gain-based depth extension, the user asked specifically for an affine/nonaffine convex combination. A result with freely chosen large gain does not answer that stricter request.",
+      "future_trigger": "Considering rescaling a gain-based theorem to answer a convex-mixture question.",
+      "scope": "Specific research family and original training dynamics.",
+      "rationale": "The follow-up replaces the proposed activation form with an explicit convex form.",
+      "confidence": "high",
+      "availability_after_index": 119,
+      "feedback_target": "Gain-based result versus literal convex activation",
+      "limitations": []
+    },
+    {
+      "local_id": "S06-006",
+      "kind": [
+        "priority",
+        "dissatisfaction"
+      ],
+      "initial_user_index": 119,
+      "assistant_answer_indices": [
+        128
+      ],
+      "followup_user_index": 129,
+      "signal_indices": [
+        129
+      ],
+      "context_indices": [
+        119,
+        128,
+        129,
+        130,
+        136
+      ],
+      "lesson": "The user values practically substantial nonlinear behavior; a strictly positive perturbation that becomes extraordinarily small with separation is interesting but insufficient for the practical objective. Explore cumulative nonlinearity across many individually near-linear layers as a possible route.",
+      "future_trigger": "Evaluating whether tiny-coefficient existence bounds meet this project’s intent.",
+      "scope": "Research motivation, not a claim that deep accumulation succeeds.",
+      "rationale": "The user calls the existing bounds impractical and explains why depth uniformity was being pursued.",
+      "confidence": "high",
+      "availability_after_index": 129,
+      "feedback_target": "Practical meaning of the earlier global theorem",
+      "limitations": []
+    },
+    {
+      "local_id": "S06-007",
+      "kind": [
+        "correction",
+        "technical_scope"
+      ],
+      "initial_user_index": 129,
+      "assistant_answer_indices": [
+        136
+      ],
+      "followup_user_index": 137,
+      "signal_indices": [
+        137
+      ],
+      "context_indices": [
+        129,
+        136,
+        137,
+        138,
+        139,
+        144
+      ],
+      "lesson": "The central target is population existence and the joint finite-width GF limit on every finite compact training interval, with one fixed activation. Keep this distinct from adding uniform fitting rates or time-uniform conditioning requirements.",
+      "future_trigger": "Formulating the next practical global-limit theorem.",
+      "scope": "Exact stated research objective; other inherited requirements still apply.",
+      "rationale": "The revised user send explicitly says what the main result must establish, redirecting the research recommendation.",
+      "confidence": "high",
+      "availability_after_index": 137,
+      "feedback_target": "Main theorem target and meaning of global",
+      "limitations": [
+        "Message 137 substantially repeats 129 with an added scope clarification; it is not an independent observation of dissatisfaction."
+      ]
+    },
+    {
+      "local_id": "S06-008",
+      "kind": [
+        "instruction",
+        "persistence_preference"
+      ],
+      "initial_user_index": 137,
+      "assistant_answer_indices": [
+        144
+      ],
+      "followup_user_index": 145,
+      "signal_indices": [
+        145
+      ],
+      "context_indices": [
+        137,
+        144,
+        145,
+        146,
+        153
+      ],
+      "lesson": "For the recommended fixed-two-hidden-layer route, the user explicitly instructed sustained work until the step was resolved.",
+      "future_trigger": "Continuing this authorized research route while no later stop applies.",
+      "scope": "Historical campaign-specific authorization, superseded by the stop instruction at 167.",
+      "rationale": "The user accepts route 1 and says not to stop until resolution.",
+      "confidence": "high",
+      "availability_after_index": 145,
+      "feedback_target": "Completion of fixed-depth route",
+      "limitations": [
+        "Later message 167 explicitly withdraws permission to continue the research."
+      ]
+    },
+    {
+      "local_id": "S06-009",
+      "kind": [
+        "dissatisfaction",
+        "stop_instruction",
+        "persistence_preference"
+      ],
+      "initial_user_index": 145,
+      "assistant_answer_indices": [
+        153,
+        162
+      ],
+      "followup_user_index": 167,
+      "signal_indices": [
+        167
+      ],
+      "context_indices": [
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170
+      ],
+      "lesson": "When repeated partial estimates leave the core theorem open, the user may regard the campaign as stuck despite technical side results. Here they explicitly stopped research and required all results to be saved in a persistent document.",
+      "future_trigger": "Responding to this campaign’s stop instruction or recognizing repeated unresolved progress reports.",
+      "scope": "Stop is specific to this campaign and must persist until a new instruction; do not generalize to an automatic stopping policy.",
+      "rationale": "Direct human feedback identifies lack of meaningful progress and specifies preservation as the next action.",
+      "confidence": "high",
+      "availability_after_index": 167,
+      "feedback_target": "Unresolved fixed-depth research campaign and its repeated partial results",
+      "limitations": []
+    },
+    {
+      "local_id": "S06-010",
+      "kind": [
+        "method_preference",
+        "technical_scope"
+      ],
+      "initial_user_index": null,
+      "assistant_answer_indices": [],
+      "followup_user_index": 176,
+      "signal_indices": [
+        176
+      ],
+      "context_indices": [
+        167,
+        170,
+        175,
+        176,
+        177,
+        182
+      ],
+      "lesson": "Consolidations should include checked positive and negative results across the authorized threads, organized by hidden depth, sample count, activation, input/label assumptions, and especially semi-global versus all-finite-time joint-limit scope.",
+      "future_trigger": "Preparing a cross-thread result inventory for this research program.",
+      "scope": "User-authorized four-thread consolidation; access must still follow current study rules.",
+      "rationale": "The user supplies explicit axes and time-guarantee definitions instead of asking for a narrative recap.",
+      "confidence": "high",
+      "availability_after_index": 176,
+      "feedback_target": "Structure and coverage of consolidated research inventory",
+      "limitations": [
+        "Standalone request: no prior assistant answer to an initial consolidation prompt exists; the earlier answers concern stopping and preservation."
+      ]
+    },
+    {
+      "local_id": "S06-011",
+      "kind": [
+        "correction",
+        "dissatisfaction",
+        "method_preference"
+      ],
+      "initial_user_index": 176,
+      "assistant_answer_indices": [
+        182
+      ],
+      "followup_user_index": 185,
+      "signal_indices": [
+        183,
+        185
+      ],
+      "context_indices": [
+        176,
+        182,
+        183,
+        184,
+        185,
+        186,
+        192
+      ],
+      "lesson": "A result consolidation must deeply read all named threads and preserve substantive distinct relevant results, including one-sample theorems and negative representation results. Filter discussion, unrelated material, and intermediate statements superseded by stronger results.",
+      "future_trigger": "Reconciling historical research into a complete report.",
+      "scope": "Explicit inventory preference; no independent verification of any historical theorem is implied.",
+      "rationale": "The user twice challenges omissions, names additional sources and an overlooked obstruction, then specifies which material may be filtered.",
+      "confidence": "high",
+      "availability_after_index": 185,
+      "feedback_target": "Incomplete consolidation and missing single-sample/negative results",
+      "limitations": [
+        "Messages 183 and 185 are revised overlapping complaints, not independent failures. The assistant acknowledgment and corrected inventory are supporting context only."
+      ]
+    }
+  ]
+}

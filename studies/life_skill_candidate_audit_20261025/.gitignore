@@ -1,0 +1,6 @@
+# Hand-maintained review decisions are source evidence, not generated tables.
+!v2_qualitative_chronology.tsv
+!v3_praise_cases.tsv
+!v3_sequential_decisions.tsv
+!v3_source_refinements.tsv
+!v3_temporal_examples.tsv

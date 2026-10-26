@@ -1,0 +1,332 @@
+{
+  "sample": "S01",
+  "packet_sha256": "9b6dbac0cc271efdf1ee88adb05a04cd569edd6863b2e635fc1aaeecc057882c",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "substantive_user_indices": [
+      2,
+      7,
+      11,
+      14,
+      18,
+      22,
+      26,
+      29,
+      34,
+      37,
+      42,
+      44,
+      46
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      12,
+      13,
+      15,
+      16,
+      17,
+      20,
+      21,
+      23,
+      24,
+      27,
+      28,
+      30,
+      31,
+      32,
+      33,
+      35,
+      36,
+      38,
+      39,
+      40,
+      43,
+      45,
+      47
+    ],
+    "full_discussion_read": true,
+    "limitations": []
+  },
+  "instances": [
+    {
+      "local_id": "S01-001",
+      "kind": [
+        "technical correction",
+        "troubleshooting context"
+      ],
+      "initial_user_index": 2,
+      "assistant_answer_indices": [
+        3,
+        4,
+        5
+      ],
+      "followup_user_index": 7,
+      "signal_indices": [
+        7
+      ],
+      "context_indices": [
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "lesson": "When retrying this PDE cross-host migration, use the user-confirmed identical origin as updated diagnostic context; do not continue treating the earlier repository mismatch as unresolved.",
+      "future_trigger": "A handoff retry follows a user report that repository identities were aligned.",
+      "scope": "Historical PDE migration; exact origin was git@github.com:ajoudaki/PDE.git.",
+      "rationale": "The user supplied a concrete corrective state update and explicitly requested a retry.",
+      "confidence": "high",
+      "availability_after_index": 7,
+      "feedback_target": "Earlier failed handoff diagnosis",
+      "limitations": [
+        "No independent tool evidence is included in the visible discussion; current state must be reverified."
+      ]
+    },
+    {
+      "local_id": "S01-002",
+      "kind": [
+        "satisfaction",
+        "completion preference"
+      ],
+      "initial_user_index": 7,
+      "assistant_answer_indices": [
+        8,
+        9,
+        10
+      ],
+      "followup_user_index": 11,
+      "signal_indices": [
+        11
+      ],
+      "context_indices": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "lesson": "The user positively received a completed chat handoff and immediately requested the same operation for another chat; carrying the transfer through obstacles to a completed result matched the requested workflow.",
+      "future_trigger": "A similar explicitly requested chat handoff.",
+      "scope": "Positive feedback targets the Formalize mean field peeling handoff.",
+      "rationale": "The next user response says perfect and requests another handoff.",
+      "confidence": "high",
+      "availability_after_index": 11,
+      "feedback_target": "Successful completed handoff report",
+      "limitations": [
+        "Praise does not separately validate every internal safety step or prove history preservation."
+      ]
+    },
+    {
+      "local_id": "S01-003",
+      "kind": [
+        "correction",
+        "outcome preference"
+      ],
+      "initial_user_index": 26,
+      "assistant_answer_indices": [
+        27,
+        28
+      ],
+      "followup_user_index": 29,
+      "signal_indices": [
+        26,
+        29
+      ],
+      "context_indices": [
+        26,
+        27,
+        28,
+        29
+      ],
+      "lesson": "For this user, moving chats to the remote host did not finish the intended project migration when the chats were absent from the saved project sidebar. Inspect and repair the requested visible project grouping.",
+      "future_trigger": "Transferred chats exist remotely but are visible only outside the desired project.",
+      "scope": "PDE project migration and sidebar visibility.",
+      "rationale": "After the assistant explained their worktree locations, the user explicitly asked to fix seeing only the transfer chat under PDE.",
+      "confidence": "high",
+      "availability_after_index": 29,
+      "feedback_target": "Explanation that chats existed in worktrees despite missing project entries",
+      "limitations": [
+        "Sidebar algorithm is not established by the user evidence."
+      ]
+    },
+    {
+      "local_id": "S01-004",
+      "kind": [
+        "correction",
+        "inventory completeness"
+      ],
+      "initial_user_index": 29,
+      "assistant_answer_indices": [
+        30,
+        31,
+        32,
+        33
+      ],
+      "followup_user_index": 34,
+      "signal_indices": [
+        34
+      ],
+      "context_indices": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "lesson": "Inventory suffixed or duplicate chat titles when regrouping a requested set; the user identified Formalize mean field peeling (2) as an omitted chat after a completion claim.",
+      "future_trigger": "Batch migration or regrouping with duplicate or regenerated titles.",
+      "scope": "Completeness of this PDE chat move.",
+      "rationale": "The immediate followup points to one specific missed target, showing the reported inventory was incomplete.",
+      "confidence": "high",
+      "availability_after_index": 34,
+      "feedback_target": "Claim that the relevant PDE tasks were now attached directly to the project",
+      "limitations": []
+    },
+    {
+      "local_id": "S01-005",
+      "kind": [
+        "technical explanation request",
+        "mental model"
+      ],
+      "initial_user_index": 37,
+      "assistant_answer_indices": [
+        38,
+        39,
+        40
+      ],
+      "followup_user_index": null,
+      "signal_indices": [
+        37
+      ],
+      "context_indices": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "lesson": "When explaining Codex file placement to this user, explicitly relate the current project directory to managed worktree directories and explain where files live; the user expected all files under the current project and asked whether worktree storage was intentional.",
+      "future_trigger": "User encounters files under ~/.codex/worktrees or asks where project changes are stored.",
+      "scope": "Conceptual explanation of project versus worktree storage.",
+      "rationale": "The user names the mistaken expectation and requests an explanation of the concept.",
+      "confidence": "high",
+      "availability_after_index": 37,
+      "feedback_target": "Worktree storage behavior",
+      "limitations": [
+        "No subsequent user assessment of the explanation is present; the next turn is a later delegated historical request."
+      ]
+    },
+    {
+      "local_id": "S01-006",
+      "kind": [
+        "skill use preference",
+        "demonstration request"
+      ],
+      "initial_user_index": 18,
+      "assistant_answer_indices": [
+        20,
+        21
+      ],
+      "followup_user_index": null,
+      "signal_indices": [
+        18
+      ],
+      "context_indices": [
+        18,
+        20,
+        21
+      ],
+      "lesson": "When the user asks to verify that a teaching skill is being used correctly, demonstrate its application with a concrete hard problem and visible teaching behavior, rather than merely asserting availability.",
+      "future_trigger": "User asks for a skill capability demonstration.",
+      "scope": "Requested teach-technical-math demonstration; no general pacing endorsement inferred.",
+      "rationale": "The user explicitly asks to design a hard problem and use the skill so they can assess correct use.",
+      "confidence": "medium",
+      "availability_after_index": 18,
+      "feedback_target": "Demonstrating the newly installed teaching skill",
+      "limitations": [
+        "No feedback on demonstration quality: the next user message changes to a handoff request."
+      ]
+    },
+    {
+      "local_id": "S01-007",
+      "kind": [
+        "scope restriction",
+        "evidence discipline"
+      ],
+      "initial_user_index": 42,
+      "assistant_answer_indices": [
+        43
+      ],
+      "followup_user_index": 44,
+      "signal_indices": [
+        42,
+        44
+      ],
+      "context_indices": [
+        42,
+        43,
+        44
+      ],
+      "lesson": "For historical migration reconstruction and reusable-skill evidence gathering, honor the explicitly read-only remit and separate directly observed operations from inferred mechanisms and version-sensitive behavior.",
+      "future_trigger": "A historical operational incident is being turned into a reusable skill or explanation.",
+      "scope": "Delegated PDE migration evidence requests.",
+      "rationale": "Both consecutive requests explicitly prohibit mutation; the followup requests a detailed evidence packet and evidence classification.",
+      "confidence": "high",
+      "availability_after_index": 44,
+      "feedback_target": "Read-only historical reconstruction and evidence packet",
+      "limitations": [
+        "These user-role messages contain codex_delegation wrappers; they evidence the transmitted assignment, not direct human satisfaction with the report."
+      ]
+    },
+    {
+      "local_id": "S01-008",
+      "kind": [
+        "method preference",
+        "audit requirements"
+      ],
+      "initial_user_index": 44,
+      "assistant_answer_indices": [
+        45
+      ],
+      "followup_user_index": 46,
+      "signal_indices": [
+        44,
+        46
+      ],
+      "context_indices": [
+        44,
+        45,
+        46
+      ],
+      "lesson": "Before teaching an incident-derived workflow as reusable, cross-audit the proposed synthesis against the actual case, ask about unsafe generalizations and missing failure modes, and preserve exact failure strings and evidence classifications.",
+      "future_trigger": "Synthesizing a personal operational skill from prior incidents.",
+      "scope": "Reusable handoff-codex-project-tasks workflow audit.",
+      "rationale": "The followup supplies a proposed synthesis and expressly asks to test the three-stage route, stash procedure, evidence status, and reliability as a default workflow.",
+      "confidence": "high",
+      "availability_after_index": 46,
+      "feedback_target": "Proposed migration-skill synthesis",
+      "limitations": [
+        "Delegated assignment rather than direct endorsement. The assistant's resulting corrections are not user-established facts."
+      ]
+    }
+  ]
+}

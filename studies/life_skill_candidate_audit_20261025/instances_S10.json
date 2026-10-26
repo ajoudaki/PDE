@@ -1,0 +1,1037 @@
+{
+  "sample": "S10",
+  "packet_sha256": "dde9a1b73731257eb9b3b9f7493baa327672e28206958629d8310143373ed4b7",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "substantive_user_indices": [
+      2,
+      6,
+      15,
+      17,
+      20,
+      23,
+      25,
+      65,
+      84,
+      90,
+      100,
+      103,
+      106,
+      109,
+      118,
+      120,
+      127,
+      136,
+      138,
+      147,
+      154,
+      157,
+      164,
+      171,
+      177,
+      179,
+      180,
+      182,
+      183,
+      184,
+      186,
+      189,
+      193,
+      194,
+      196,
+      199,
+      203,
+      206,
+      207,
+      209,
+      211,
+      212,
+      214,
+      216,
+      217,
+      219,
+      220,
+      222,
+      224,
+      227,
+      228
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      18,
+      19,
+      21,
+      22,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      85,
+      86,
+      87,
+      88,
+      89,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      101,
+      104,
+      105,
+      107,
+      108,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      119,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      137,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      148,
+      149,
+      150,
+      151,
+      152,
+      155,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      172,
+      173,
+      174,
+      175,
+      178,
+      181,
+      185,
+      190,
+      191,
+      192,
+      195,
+      197,
+      198,
+      200,
+      201,
+      202,
+      204,
+      205,
+      208,
+      210,
+      215,
+      218,
+      221,
+      223,
+      225,
+      226,
+      229
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "All 32 complete bounded reading pages read; setup bodies excluded.",
+      "Historical science not validated; no linked sources or attachments fetched.",
+      "Realtime tails repeat prior speech and quote assistant statements; these are not independent observations."
+    ]
+  },
+  "instances": [
+    {
+      "local_id": "S10-001",
+      "kind": [
+        "scope_preference"
+      ],
+      "initial_user_index": 6,
+      "assistant_answer_indices": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "followup_user_index": 15,
+      "signal_indices": [
+        6
+      ],
+      "context_indices": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "lesson": "For explicit requests to fully digest named studies, read complete contents rather than headline summaries.",
+      "future_trigger": "A future full-study digestion request.",
+      "scope": "Specific reading request; not authorization to cross study boundaries in later tasks.",
+      "rationale": "The user explicitly requested full digestion before advancing to a new question.",
+      "confidence": "high",
+      "availability_after_index": 6,
+      "feedback_target": "Depth of reading.",
+      "limitations": [
+        "No follow-up verifies or praises the assistant full-reading claim."
+      ]
+    },
+    {
+      "local_id": "S10-002",
+      "kind": [
+        "scope_clarification"
+      ],
+      "initial_user_index": 15,
+      "assistant_answer_indices": [
+        16
+      ],
+      "followup_user_index": 17,
+      "signal_indices": [
+        17
+      ],
+      "context_indices": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "lesson": "Retain both hidden layers, both nonlinear activations, canonical Gaussian initialization and original gradient flow in this architecture search.",
+      "future_trigger": "Considering an easier architecture or optimizer variant.",
+      "scope": "Specific canonical two-hidden-layer investigation.",
+      "rationale": "The user explicitly answered a clarification by ruling out changed initialization or optimization.",
+      "confidence": "high",
+      "availability_after_index": 17,
+      "feedback_target": "Architecture and dynamics constraints.",
+      "limitations": []
+    },
+    {
+      "local_id": "S10-003",
+      "kind": [
+        "correction",
+        "scope_clarification"
+      ],
+      "initial_user_index": 15,
+      "assistant_answer_indices": [
+        16,
+        18,
+        19
+      ],
+      "followup_user_index": 20,
+      "signal_indices": [
+        20
+      ],
+      "context_indices": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "lesson": "Use one fixed activation pair across every compatible triple and every fixed label magnitude; a gain chosen from dataset and label bound does not meet the target.",
+      "future_trigger": "Considering instance-dependent activation scaling.",
+      "scope": "Activation pair fixed; theorem constants may depend on fixed inputs and labels.",
+      "rationale": "Explicit user answer rejects the offered gain alternative.",
+      "confidence": "high",
+      "availability_after_index": 20,
+      "feedback_target": "Dataset-dependent output gain.",
+      "limitations": []
+    },
+    {
+      "local_id": "S10-004",
+      "kind": [
+        "dissatisfaction",
+        "work_method"
+      ],
+      "initial_user_index": 15,
+      "assistant_answer_indices": [
+        16,
+        18,
+        19,
+        21,
+        22
+      ],
+      "followup_user_index": 23,
+      "signal_indices": [
+        23
+      ],
+      "context_indices": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "lesson": "For an explicitly requested research resolution, undertake sustained creative proof work rather than stop after checking existing candidates and reporting no example found.",
+      "future_trigger": "Ending active research with an unresolved-state summary before substantive new attempts.",
+      "scope": "Persistence preference for this request, not permission to invent a resolution.",
+      "rationale": "The user directly criticizes insufficient effort and demands deeper unconditional positive or negative work.",
+      "confidence": "high",
+      "availability_after_index": 23,
+      "feedback_target": "Premature stopping in M22.",
+      "limitations": [
+        "M25 repeats/revises M23; not a second independent signal."
+      ]
+    },
+    {
+      "local_id": "S10-005",
+      "kind": [
+        "correction",
+        "search_strategy"
+      ],
+      "initial_user_index": 25,
+      "assistant_answer_indices": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "followup_user_index": 65,
+      "signal_indices": [
+        65
+      ],
+      "context_indices": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "lesson": "When repeated failure constructions hit obstacles, seriously pursue proving the opposite direction rather than allocate nearly all effort to similar constructions.",
+      "future_trigger": "A long proof search has accumulated one-sided obstructions.",
+      "scope": "Specific conjecture search; one successful example alone does not refute existential failure.",
+      "rationale": "M65 explicitly challenges the allocation after many negative routes.",
+      "confidence": "high",
+      "availability_after_index": 65,
+      "feedback_target": "Proof-search direction.",
+      "limitations": [
+        "M65 wording is awkward; M66 and context clarify the intended shift."
+      ]
+    },
+    {
+      "local_id": "S10-006",
+      "kind": [
+        "research_strategy"
+      ],
+      "initial_user_index": 84,
+      "assistant_answer_indices": [
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      "followup_user_index": 90,
+      "signal_indices": [
+        84,
+        90
+      ],
+      "context_indices": [
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "lesson": "Try normalized finite-moment conditions instead of maximum-coordinate bounds when they may be easier to track; investigate low exponents such as two or four.",
+      "future_trigger": "A convergence exclusion assumes a maximum readout bound.",
+      "scope": "User proof strategy, not an established moment-boundedness result.",
+      "rationale": "M84 gives the practical reason and M90 pursues closing the route.",
+      "confidence": "high",
+      "availability_after_index": 90,
+      "feedback_target": "Finite-p replacement for infinity norm.",
+      "limitations": [
+        "Assistant scientific claims are interaction context only."
+      ]
+    },
+    {
+      "local_id": "S10-007",
+      "kind": [
+        "scope_priority"
+      ],
+      "initial_user_index": 106,
+      "assistant_answer_indices": [
+        107,
+        108
+      ],
+      "followup_user_index": 109,
+      "signal_indices": [
+        109
+      ],
+      "context_indices": [
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "lesson": "Compare the paper Taylor and Legendre targets and pursue whichever is easier for the actual architecture and input configuration.",
+      "future_trigger": "Selecting a compression proof route.",
+      "scope": "Does not endorse the assistant unilateral activation-pair choice in M110.",
+      "rationale": "User clarification prioritizes the paper main compression targets and pragmatic route selection.",
+      "confidence": "high",
+      "availability_after_index": 109,
+      "feedback_target": "Taylor versus Legendre.",
+      "limitations": [
+        "User did not actually resolve which of two activation pairs was meant."
+      ]
+    },
+    {
+      "local_id": "S10-008",
+      "kind": [
+        "scope_clarification",
+        "research_priority"
+      ],
+      "initial_user_index": 106,
+      "assistant_answer_indices": [
+        107,
+        108,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117
+      ],
+      "followup_user_index": 118,
+      "signal_indices": [
+        118,
+        120,
+        127
+      ],
+      "context_indices": [
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "lesson": "Do not treat orthogonal-input compression as completion of the general-input target; keep fitting and compression scopes distinct and work to lift restrictions for both.",
+      "future_trigger": "Reporting a combined result requiring orthogonality.",
+      "scope": "User asks arbitrary configurations then removal of orthogonality and closure of compression; no extension is validated here.",
+      "rationale": "M118 checks scope, M120 requests the extension, M127 continues the compression gap.",
+      "confidence": "high",
+      "availability_after_index": 127,
+      "feedback_target": "Orthogonal-input restriction.",
+      "limitations": [
+        "M118 is a question, not endorsement."
+      ]
+    },
+    {
+      "local_id": "S10-009",
+      "kind": [
+        "dissatisfaction",
+        "research_priority"
+      ],
+      "initial_user_index": 136,
+      "assistant_answer_indices": [
+        137
+      ],
+      "followup_user_index": 138,
+      "signal_indices": [
+        138
+      ],
+      "context_indices": [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "lesson": "A merely subquadratic storage theorem does not meet the desired final compression goal: work toward polylogarithmic storage for the same all-time approximation result.",
+      "future_trigger": "Only polynomial or near-quadratic compression has been proved.",
+      "scope": "Preserve the original approximation/training scope; fitting-only constant-size reduction is a different claim.",
+      "rationale": "User directly asks to work much harder for the same result with polylogarithmic storage.",
+      "confidence": "high",
+      "availability_after_index": 138,
+      "feedback_target": "Compression size.",
+      "limitations": []
+    },
+    {
+      "local_id": "S10-010",
+      "kind": [
+        "correction",
+        "dissatisfaction"
+      ],
+      "initial_user_index": 147,
+      "assistant_answer_indices": [
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "followup_user_index": 157,
+      "signal_indices": [
+        157
+      ],
+      "context_indices": [
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        154,
+        155,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163
+      ],
+      "lesson": "A wide activation class means broad structural regularity assumptions resembling the compression admissibility conditions, not a specially engineered tail parameterization.",
+      "future_trigger": "Formulating a broad convergence theorem.",
+      "scope": "User names smoothness, global Lipschitz continuity and linear growth; no assertion that these alone imply convergence.",
+      "rationale": "The user expressly rejects the bespoke family as missing the intended breadth.",
+      "confidence": "high",
+      "availability_after_index": 157,
+      "feedback_target": "Activation class in M152.",
+      "limitations": []
+    },
+    {
+      "local_id": "S10-011",
+      "kind": [
+        "research_priority"
+      ],
+      "initial_user_index": 154,
+      "assistant_answer_indices": [
+        155
+      ],
+      "followup_user_index": null,
+      "signal_indices": [
+        154
+      ],
+      "context_indices": [
+        152,
+        154,
+        155,
+        157,
+        158,
+        163
+      ],
+      "lesson": "Exact tanh/tanh on linearly independent inputs is a specific desired target; agreement with tanh on bounded intervals does not silently substitute for it.",
+      "future_trigger": "An activation theorem modifies tails or only approximates tanh.",
+      "scope": "Requested exponential zero-loss convergence under the existing canonical setup; unproved in this record.",
+      "rationale": "M154 directly requests the exact network.",
+      "confidence": "high",
+      "availability_after_index": 154,
+      "feedback_target": "Exact tanh/tanh coverage.",
+      "limitations": [
+        "No complete direct answer-follow-up triple for M154; M157 steers the broader investigation."
+      ]
+    },
+    {
+      "local_id": "S10-012",
+      "kind": [
+        "correction",
+        "dissatisfaction",
+        "scope_priority"
+      ],
+      "initial_user_index": 164,
+      "assistant_answer_indices": [
+        165,
+        166,
+        167,
+        168,
+        169,
+        170
+      ],
+      "followup_user_index": 171,
+      "signal_indices": [
+        171
+      ],
+      "context_indices": [
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175
+      ],
+      "lesson": "Keep width-uniform success probability tending to one as the central target. Positive bad-basin probability at each fixed width is insufficient; a negative resolution needs a width-independent probability lower bound.",
+      "future_trigger": "Presenting a fixed-width obstruction during the large-width investigation.",
+      "scope": "Fixed inputs, labels and activations; unchanged canonical dynamics; finite-width time limit first. Exact zero terminal loss is distinct from vanishing positive loss floors.",
+      "rationale": "User directly objects that the assistant emphasized a result missing the exercise purpose.",
+      "confidence": "high",
+      "availability_after_index": 171,
+      "feedback_target": "M170 fixed-width bad basin.",
+      "limitations": []
+    },
+    {
+      "local_id": "S10-013",
+      "kind": [
+        "interface_context",
+        "correction"
+      ],
+      "initial_user_index": 186,
+      "assistant_answer_indices": [],
+      "followup_user_index": 189,
+      "signal_indices": [
+        186,
+        189
+      ],
+      "context_indices": [
+        185,
+        186,
+        189,
+        190,
+        191,
+        192
+      ],
+      "lesson": "In this incident the user meant ChatGPT phone Remote voice differing from the selected voice; an answer about Codex CLI addressed the wrong interface.",
+      "future_trigger": "Troubleshooting this remote voice mismatch.",
+      "scope": "Interface context and desire to change voice, not a verified durable claim about release versions/settings.",
+      "rationale": "M186 contains repeated voice-change requests; M189 names the phone Remote context.",
+      "confidence": "high",
+      "availability_after_index": 189,
+      "feedback_target": "Voice troubleshooting interface.",
+      "limitations": [
+        "Relevant prior assistant reply is embedded in M186, so assistant_answer_indices is empty. No follow-up verifies troubleshooting. Realtime assistant lines are not user evidence."
+      ]
+    },
+    {
+      "local_id": "S10-014",
+      "kind": [
+        "research_goal",
+        "scope_clarification"
+      ],
+      "initial_user_index": 196,
+      "assistant_answer_indices": [
+        197,
+        198
+      ],
+      "followup_user_index": 199,
+      "signal_indices": [
+        199,
+        203
+      ],
+      "context_indices": [
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206
+      ],
+      "lesson": "The population-Euler direction aims to use tensor programs directly at infinite width to prove convergence for compatible labels, beyond computing trajectories or classifying stationary states.",
+      "future_trigger": "Explaining the purpose of population computation research.",
+      "scope": "User goal/belief, not an established convergence result. User discusses parity obstructions; precise compatibility still requires label realizability.",
+      "rationale": "M199 confirms the topic and goal; M203 acknowledges limitations while retaining that goal.",
+      "confidence": "high",
+      "availability_after_index": 203,
+      "feedback_target": "Population Euler objective.",
+      "limitations": [
+        "Realtime repeated speech is not independent evidence; assistant scientific summaries not checked."
+      ]
+    },
+    {
+      "local_id": "S10-015",
+      "kind": [
+        "research_proposal"
+      ],
+      "initial_user_index": 207,
+      "assistant_answer_indices": [
+        208,
+        210
+      ],
+      "followup_user_index": 214,
+      "signal_indices": [
+        207,
+        214
+      ],
+      "context_indices": [
+        207,
+        208,
+        209,
+        210,
+        214,
+        215
+      ],
+      "lesson": "Retain the user proposed generic-input route: investigate whether canonically initialized training failure is confined to a measure-zero input set so tiny random perturbations avoid it.",
+      "future_trigger": "Seeking an alternative to every-dataset convergence.",
+      "scope": "Proposed weaker target, not proved; distinguish actual trajectory failure from existence of bad equilibria.",
+      "rationale": "User develops the idea in M207 and returns next day asking to recover it.",
+      "confidence": "high",
+      "availability_after_index": 214,
+      "feedback_target": "Generic-input route.",
+      "limitations": [
+        "M209 duplicates M207; M214 is recall, not validation."
+      ]
+    },
+    {
+      "local_id": "S10-016",
+      "kind": [
+        "technical_teaching",
+        "research_proposal"
+      ],
+      "initial_user_index": 214,
+      "assistant_answer_indices": [
+        215
+      ],
+      "followup_user_index": 216,
+      "signal_indices": [
+        216
+      ],
+      "context_indices": [
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223
+      ],
+      "lesson": "A qualitative escape argument needs quantitative cumulative progress across successive difficult states; escaping one trap does not guarantee loss zero if improvements shrink too fast.",
+      "future_trigger": "A proof route supplies local descent or escape without a global progress bound.",
+      "scope": "High-level user proposal; no model-specific progress estimate is proved here.",
+      "rationale": "M216 explicitly identifies the need for reductions whose total forces zero loss.",
+      "confidence": "high",
+      "availability_after_index": 216,
+      "feedback_target": "Quantitative completeness of convergence route.",
+      "limitations": [
+        "Repeated speech and assistant statements in later handoffs are not fresh endorsements."
+      ]
+    },
+    {
+      "local_id": "S10-017",
+      "kind": [
+        "dissatisfaction",
+        "reasoning_standard"
+      ],
+      "initial_user_index": 222,
+      "assistant_answer_indices": [
+        223
+      ],
+      "followup_user_index": 224,
+      "signal_indices": [
+        224
+      ],
+      "context_indices": [
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226
+      ],
+      "lesson": "Distinguish a standard sufficient proof framework from a mechanism derived from the actual equations; do concrete checking before describing a research direction as promising.",
+      "future_trigger": "Responding with generic encouragement or a standard convergence criterion.",
+      "scope": "User challenges whether genuine model-specific thought occurred; not a requirement to solve an open problem before discussing it.",
+      "rationale": "Direct follow-up questions the substance of M223; assistant admits the core estimate was not derived.",
+      "confidence": "high",
+      "availability_after_index": 224,
+      "feedback_target": "Grounding of progress/measure-zero assessment.",
+      "limitations": [
+        "Assistant admission and subsequent construction are context, not accepted scientific facts or independent user evidence."
+      ]
+    },
+    {
+      "local_id": "S10-018",
+      "kind": [
+        "correction",
+        "technical_teaching",
+        "research_proposal"
+      ],
+      "initial_user_index": 224,
+      "assistant_answer_indices": [
+        225,
+        226
+      ],
+      "followup_user_index": 227,
+      "signal_indices": [
+        227
+      ],
+      "context_indices": [
+        224,
+        225,
+        226,
+        227,
+        228,
+        229
+      ],
+      "lesson": "Center the actual proposal: seek a potential of exact deterministic population tensor-program history along canonically generated histories, using successive response geometry and history extension. An arbitrary bad stationary state does not directly answer this route.",
+      "future_trigger": "Discussing population convergence using stationary-state constructions or finite-width limit objections.",
+      "scope": "Potential proposed, not constructed. User describes an expanding response Gram representation; exact closure by ordinary pairwise Grams is unproved. A decreasing upper bound alone need not force loss zero.",
+      "rationale": "M227 details the intended history-based construction after the prior critique.",
+      "confidence": "high",
+      "availability_after_index": 227,
+      "feedback_target": "Population-history potential approach.",
+      "limitations": [
+        "Noisy realtime handoff includes both speakers; only user speech supports lesson. Final fragment unclear and not interpreted. M228 repeats a tail."
+      ]
+    }
+  ]
+}

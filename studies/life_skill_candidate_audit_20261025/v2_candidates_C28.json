@@ -1,0 +1,359 @@
+{
+  "sample": "C28",
+  "packet_sha256": "0fe98411dc87dffe3228e918069fdd2d0d1c138a1b9a398d1400f2e56d94df60",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "substantive_user_indices": [
+      2,
+      16,
+      20,
+      26,
+      28,
+      31,
+      33
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      27,
+      29,
+      30,
+      32,
+      35,
+      36,
+      37
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "The four reading pages were read completely, including messages split across page boundaries; page byte counts and SHA-256 hashes match the manifest.",
+      "Setup messages 1, 24, 25 and 34 are excluded from behavioral evidence. A metadata inspection accidentally included original payload text and was truncated; a bounded metadata-only reread repaired that inspection. The complete reading-page outputs themselves were not truncated.",
+      "No linked scientific sources, attachments, study history or other conversations were read. Scientific claims and claimed executions are transcript context only and were not verified.",
+      "The opening continuation request has the form of a pasted handoff, with uncertain original authorship; it is not treated as independent direct human feedback on its scientific narrative.",
+      "There is no user response after the final mathematical explanation."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C28-001",
+      "signal_indices": [
+        2
+      ],
+      "context_before_indices": [],
+      "initial_user_index": 2,
+      "assistant_answer_indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "followup_user_index": 16,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_work_instruction",
+        "contextual_research_constraints"
+      ],
+      "signal_attribution": "Uncertain original authorship: user-role continuation handoff, plausibly adopted or pasted text; its submission is visible, but it is not independent human testimony about the prior work.",
+      "interaction_summary": "The opening handoff specifies an aggregate-model continuation with precise prediction fidelity, cost accounting and experiment constraints. The assistant carries out a bounded round and reports failure to close the requested gap. The next user asks about the relationship to the prior closure, rather than endorsing the run or its conclusions.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For an approximation or compression study, preserve the actual end-to-end target and metric when judging success; training fit or an internal invariant is insufficient.",
+          "future_trigger": "A future request to approximate a reference model while retaining predictions on unseen inputs.",
+          "response_change": "State the prediction comparison target and raw metric before testing, report it beside training loss, and avoid presenting stability or exact surrogate identities as evidence that the requested approximation succeeds.",
+          "persistence_reason": "The handoff emphatically distinguishes several common substitutes for the requested outcome, suggesting a reusable safeguard for research reporting.",
+          "scope": "Approximation research, especially this scalarization setting; numerical thresholds and named benchmarks are task-specific.",
+          "uncertainty": "The passage may be an adopted agent-authored summary. It supports a tentative work lesson, not a proven global personal preference."
+        },
+        {
+          "lesson": "Audit the complete representation cost when calling a model small or compressed.",
+          "future_trigger": "A proposed reduction has few training states but also query-dependent states, static tensors, initialization contractions or stored reference arrays.",
+          "response_change": "Separate evolving training and query states, static coefficients, width-dependent initialization and runtime; expose hidden population-sized or growing query representations before claiming compression.",
+          "persistence_reason": "The handoff explicitly warns against several ways a superficially small state could hide a large representation.",
+          "scope": "Claims of model compression and related numerical research; the precise near-quadratic target belongs to this investigation.",
+          "uncertainty": "A detailed project requirement may not generalize to unrelated tasks, and the original authorship is uncertain."
+        },
+        {
+          "lesson": "When proposing a closure, supply its autonomous evolution and disclose every approximation instead of only naming missing correlations.",
+          "future_trigger": "A mechanism diagnosis suggests missing moments or an added aggregate feedback variable.",
+          "response_change": "Derive the retained-state dynamics, identify the discarded dependencies needed to close them, and label internal identities, restricted approximation results and empirical target fidelity separately.",
+          "persistence_reason": "This is an explicit distinction between a useful construction and an incomplete mechanistic diagnosis, with relevance beyond a single candidate model.",
+          "scope": "Mechanistic approximation research; it does not establish that any historical scientific conclusion was correct.",
+          "uncertainty": "The lesson is extracted from a handoff specification, without later direct human approval of the assistant implementation."
+        },
+        {
+          "lesson": "Continue research from saved evidence with a bounded, predeclared test plan and preserve negative results.",
+          "future_trigger": "A continuation request follows completed experiments and saved model endpoints.",
+          "response_change": "Reconcile prior failures, avoid unnecessary retraining, freeze a small candidate set before experiments, use hard cases plus a discriminating control, and expand testing only when the unchanged candidate passes the declared gate.",
+          "persistence_reason": "The handoff makes experiment efficiency, distinct controls and negative-result preservation explicit workflow instructions.",
+          "scope": "Continuation of expensive empirical research; exact thread counts and run limits are contextual rather than durable defaults.",
+          "uncertainty": "These may be temporary budget constraints or copied recommendations, so reuse should remain tentative."
+        }
+      ],
+      "availability_after_index": 2,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        20,
+        26
+      ],
+      "confidence": "medium",
+      "limitations": [
+        "No preceding human discussion is supplied for this handoff.",
+        "Later messages question the methodological direction and reject older constructions; they do not validate the opening scientific account."
+      ]
+    },
+    {
+      "local_id": "C28-002",
+      "signal_indices": [
+        16
+      ],
+      "context_before_indices": [
+        15
+      ],
+      "initial_user_index": 16,
+      "assistant_answer_indices": [
+        17,
+        18,
+        19
+      ],
+      "followup_user_index": 20,
+      "other_context_indices": [],
+      "signal_type": [
+        "methodological_clarification"
+      ],
+      "signal_attribution": "Direct human question in a user-role message; no wrapper or quoted authorship is apparent.",
+      "interaction_summary": "After a report about new scalar models, the user asks whether the scalarization was built on the existing q-closures, which order was used and whether that parent closure was close to the dense model in the relevant RMS test metric. The assistant says the latest candidates instead came directly from dense equations and acknowledges the missing matched comparison. The user then asks why the older route was abandoned.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Make a reduction model’s ancestry and parent validation explicit rather than allowing a new approximation to be mistaken for compression of an already validated closure.",
+          "future_trigger": "Reporting a reduced model in a project that already has an intermediate closure or approximation family.",
+          "response_change": "Identify the exact parent model and order, say whether it is actually used, and give its prediction error under comparable conditions before interpreting the reduced model’s success or failure.",
+          "persistence_reason": "The user asks about model lineage, approximation order and parent fidelity together, showing that this separation matters for assessing the work.",
+          "scope": "Research involving successive approximations; this does not require using the specific older cubic or P1 model in future work.",
+          "uncertainty": "This is an ordinary methodological question, not an explicit general preference or complaint. The assistant’s acknowledgment is not separate human corroboration."
+        }
+      ],
+      "availability_after_index": 16,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        26,
+        33
+      ],
+      "confidence": "medium",
+      "limitations": [
+        "The transcript does not independently validate the parent-closure numbers or the assistant’s account of model ancestry.",
+        "The later rejection of older work prevents treating this question as durable endorsement of those constructions."
+      ]
+    },
+    {
+      "local_id": "C28-003",
+      "signal_indices": [
+        20
+      ],
+      "context_before_indices": [
+        15,
+        16,
+        19
+      ],
+      "initial_user_index": 20,
+      "assistant_answer_indices": [
+        21,
+        22,
+        23
+      ],
+      "followup_user_index": 26,
+      "other_context_indices": [],
+      "signal_type": [
+        "methodological_challenge",
+        "accuracy_cost_clarification"
+      ],
+      "signal_attribution": "Direct human user-role message.",
+      "interaction_summary": "The user asks why the assistant moved away from the older construction to direct dense compression, whether accuracy can be increased in a principled way through an order parameter, and how the learned state depends on that order and sample count. The assistant admits a methodological detour and the absence of such a refinement family for its latest proposals. In the next substantive user turn, the user rejects the older material, which limits any inference that the user wanted it restored.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When presenting a research approximation, explain the reason for changing routes and give the accuracy-versus-state-size refinement story, or explicitly state that none exists.",
+          "future_trigger": "A proposed small model is presented after departing from an earlier route, or its scalability and accuracy are being assessed.",
+          "response_change": "State why the new route is warranted, identify any true approximation-order parameter, describe how error and learned state scale with that parameter and sample count, and distinguish numerical integration precision from reducing model error.",
+          "persistence_reason": "The user combines methodological justification with the tradeoff between principled accuracy and state size, a reusable evaluation criterion for reduced models.",
+          "scope": "Approximation and compression research; the question does not prescribe a particular hierarchy or require an existing route to be retained.",
+          "uncertainty": "The request is specific to these failed proposals, so a broad preference for accuracy-controlled families is plausible rather than established. The next user message explicitly rejects older work."
+        }
+      ],
+      "availability_after_index": 20,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        26,
+        33
+      ],
+      "confidence": "medium",
+      "limitations": [
+        "The emphatic later rejection must remain attached to this interaction so the older route is not remembered as the user’s preferred fallback.",
+        "No scientific theorem or complexity assertion in the assistant response was independently checked."
+      ]
+    },
+    {
+      "local_id": "C28-004",
+      "signal_indices": [
+        26
+      ],
+      "context_before_indices": [
+        19,
+        20,
+        23
+      ],
+      "initial_user_index": 26,
+      "assistant_answer_indices": [
+        27
+      ],
+      "followup_user_index": 28,
+      "other_context_indices": [
+        32
+      ],
+      "signal_type": [
+        "rejection",
+        "direction_revision"
+      ],
+      "signal_attribution": "Direct human user-role message with emphatic negative evaluation of the older work.",
+      "interaction_summary": "After the assistant described older constructions as a possible research foundation, the user says to forget the older material and strongly rejects it. The assistant agrees to stop using it as a foundation. The user later requests an explanation of all three proposals, including the older cubic model, so setting it aside for future construction did not amount to forbidding historical explanation.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Treat an explicit rejection of older approaches as a revision to the active research direction; do not keep presenting those same approaches as fallbacks without new authorization.",
+          "future_trigger": "Continuing this scalarization project after the rejection, especially when proposing a next route or summarizing available foundations.",
+          "response_change": "Mark the rejected older constructions as inactive for forward research and separate that status from answering later requests to explain or inventory them.",
+          "persistence_reason": "The user gives a direct, emphatic instruction about what should cease guiding the project.",
+          "scope": "The older material in this discussion. It is not a general preference against prior work, and the exact extent of “older stuff” is not specified.",
+          "uncertainty": "The instruction is contextual and later qualified by a request to explain all three proposals. The assistant’s broad archival interpretation was not explicitly approved."
+        }
+      ],
+      "availability_after_index": 26,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        33
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The referent of “older stuff” is contextual rather than exhaustively enumerated.",
+        "The following inventory questions do not establish satisfaction with the assistant’s interpretation."
+      ]
+    },
+    {
+      "local_id": "C28-005",
+      "signal_indices": [
+        28,
+        31
+      ],
+      "context_before_indices": [
+        26,
+        27
+      ],
+      "initial_user_index": 28,
+      "assistant_answer_indices": [
+        29,
+        30
+      ],
+      "followup_user_index": 31,
+      "other_context_indices": [
+        32
+      ],
+      "signal_type": [
+        "inventory_clarification",
+        "repeated_clarification"
+      ],
+      "signal_attribution": "Direct human user-role questions; neither contains an explicit complaint.",
+      "interaction_summary": "The user asks which studies contain the current proposals and tentatively remembers two. The assistant answers that two recent proposals share one study, while also mentioning an older construction. The user then asks whether that makes three proposals. The assistant enumerates three total and distinguishes the two recent ones from the older model.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "In research inventories, distinguish the count of study folders from the count and active status of proposals, and enumerate the objects when those counts can be confused.",
+          "future_trigger": "The user asks where current proposals live or how many approaches exist, especially when older and recent work coexist in one study.",
+          "response_change": "Give one concise mapping of proposal names to study location and current versus older status, with explicit totals for each category, instead of using an unqualified count.",
+          "persistence_reason": "A concrete follow-up was needed to reconcile the two recent proposals with the third construction the assistant also mentioned.",
+          "scope": "Project navigation and inventory summaries; it does not imply the user was angry or unable to understand the preceding answer.",
+          "uncertainty": "This could be ordinary checking rather than a durable communication preference. The observed need is narrow and contextual."
+        }
+      ],
+      "availability_after_index": 31,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        33
+      ],
+      "confidence": "medium",
+      "limitations": [
+        "No explicit satisfaction or dissatisfaction follows the final enumeration.",
+        "The third-proposal question is clarification, not a duplicated independent preference signal."
+      ]
+    },
+    {
+      "local_id": "C28-006",
+      "signal_indices": [
+        33
+      ],
+      "context_before_indices": [
+        30,
+        31,
+        32
+      ],
+      "initial_user_index": 33,
+      "assistant_answer_indices": [
+        35,
+        36,
+        37
+      ],
+      "followup_user_index": null,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_explanation_style_request",
+        "named_skill_request"
+      ],
+      "signal_attribution": "Direct human user-role request naming a local explanation skill; the linked skill content is not part of the allowed historical inputs.",
+      "interaction_summary": "The user explicitly asks the assistant to use explain-with-canonical-notation to explain all three proposals cleanly and understandably. The assistant says it will use that skill and produces a comparison in a common setup. The packet ends without user feedback on the explanation.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For mathematical explanations of this project, a clean, understandable presentation using the user-named canonical-notation skill is a plausible response standard.",
+          "future_trigger": "The user asks for an explanation of mathematical research proposals or derivations in this project.",
+          "response_change": "Consult the named skill when available and organize the explanation to reduce notation translation and make the objects and assumptions understandable; do not assume the assistant’s particular long answer or pacing was approved.",
+          "persistence_reason": "The user names an existing reusable explanation skill rather than requesting only the mathematical content, which may indicate an established presentation convention.",
+          "scope": "Mathematical explanation, most directly comparisons of these proposals. The request does not establish a preference for answer length, tables, all-at-once teaching or the assistant’s exact notation choices.",
+          "uncertainty": "This may simply be a one-off invocation for this explanation. There is no reaction establishing that the result met the request, so this is retained only as a low-confidence candidate for later filtering."
+        }
+      ],
+      "availability_after_index": 33,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": [
+        "No subsequent user reaction is present.",
+        "The request alone does not justify importing stylistic choices introduced by the assistant as user preferences.",
+        "The historical skill link was not followed and no current installed skill was edited."
+      ]
+    }
+  ]
+}

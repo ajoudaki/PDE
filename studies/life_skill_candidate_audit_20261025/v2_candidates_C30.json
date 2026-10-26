@@ -1,0 +1,126 @@
+{
+  "sample": "C30",
+  "packet_sha256": "ea843614ffd2dd33956f8296fffe9b3ef2a1cd5e967dad0a8a216c5b2faa9be0",
+  "extractor_role": "coordinator",
+  "coverage": {
+    "read_pages": [
+      1
+    ],
+    "substantive_user_indices": [
+      2,
+      5,
+      7,
+      12,
+      16
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      17
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "The coordinator read every assigned reading page in complete bounded output while other extractors worked. This is not a blind extraction: earlier audit findings were already in coordinator context.",
+      "Historical product/version/security assertions and claimed execution outcomes are not independently verified. Referenced attachments and sources were not fetched."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C30-001",
+      "signal_indices": [
+        5
+      ],
+      "context_before_indices": [],
+      "initial_user_index": 2,
+      "assistant_answer_indices": [
+        3,
+        4
+      ],
+      "followup_user_index": 5,
+      "other_context_indices": [
+        6
+      ],
+      "signal_type": [
+        "clarification"
+      ],
+      "signal_attribution": "pasted diagnostic text supplied by the human; original authorship uncertain",
+      "interaction_summary": "The user pasted a follow-up diagnostic report saying the host already exposed two working GPUs, after an earlier answer described device exposure failure in the execution environment. The next answer reconciled the reports as different execution contexts.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Resolve apparently conflicting infrastructure reports by identifying which execution context each describes.",
+          "future_trigger": "A user brings a second diagnostic report that appears to contradict an environment-failure claim.",
+          "response_change": "Separate host, sandbox and interpreter observations and verify the relevant boundary before proposing repairs to working drivers or libraries.",
+          "persistence_reason": "The provided contrast identifies a recurring diagnostic failure class, even though no personal preference is explicitly expressed.",
+          "scope": "Infrastructure troubleshooting; all hardware and software facts are mutable.",
+          "uncertainty": "This is pasted assistant material and new context, not direct negative human feedback; the candidate is deliberately low-confidence and may be filtered later."
+        }
+      ],
+      "availability_after_index": 5,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": [
+        "This is pasted assistant material and new context, not direct negative human feedback; the candidate is deliberately low-confidence and may be filtered later."
+      ]
+    },
+    {
+      "local_id": "C30-002",
+      "signal_indices": [
+        12
+      ],
+      "context_before_indices": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "initial_user_index": 7,
+      "assistant_answer_indices": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "followup_user_index": 12,
+      "other_context_indices": [
+        13,
+        14,
+        15
+      ],
+      "signal_type": [
+        "clarification"
+      ],
+      "signal_attribution": "direct human request or correction",
+      "interaction_summary": "After receiving composer/menu-based instructions for GPU access, the user explicitly requested a terminal-based solution and stated that both users and sudo were available. The next answer switched to a command-line workflow, and the user supplied terminal output.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When this remote-administration user explicitly requests terminal delivery, supply a concrete terminal workflow rather than continuing UI-only instructions.",
+          "future_trigger": "A remote host fix where the user states terminal access or asks for terminal-based remediation.",
+          "response_change": "Use the requested execution surface, name the relevant user/interpreter and provide a verification step; reassess permissions for the current task.",
+          "persistence_reason": "The human explicitly corrected the requested delivery surface after a UI-oriented answer.",
+          "scope": "This episode and similar remote-admin contexts, not a universal preference for terminal solutions or standing authorization to change permissions.",
+          "uncertainty": "This may be a one-off practical constraint; the submitted output does not establish all final verification steps succeeded. Historical full-access instructions must not be treated as present permission."
+        }
+      ],
+      "availability_after_index": 12,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        16,
+        17
+      ],
+      "confidence": "low",
+      "limitations": [
+        "This may be a one-off practical constraint; the submitted output does not establish all final verification steps succeeded. Historical full-access instructions must not be treated as present permission."
+      ]
+    }
+  ]
+}

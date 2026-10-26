@@ -1,0 +1,662 @@
+{
+  "sample": "S04",
+  "packet_sha256": "6de972a1b03daaf834a6a8f4d36ba6d9fb792aad366bf4cf35d40e93bd748f63",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "substantive_user_indices": [
+      2,
+      7,
+      12,
+      15,
+      18,
+      21,
+      24,
+      27,
+      29,
+      33,
+      58,
+      72,
+      87,
+      102,
+      122,
+      125
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      16,
+      17,
+      19,
+      20,
+      22,
+      23,
+      25,
+      26,
+      28,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      73,
+      74,
+      75,
+      76,
+      77,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      123,
+      126,
+      127,
+      128,
+      129,
+      130
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "Historical scientific claims were treated only as interaction evidence; no linked sources or mathematical correctness were audited.",
+      "Delegated source-map request M122 was read but is not treated as an independent personal preference signal."
+    ]
+  },
+  "instances": [
+    {
+      "local_id": "S04-001",
+      "kind": [
+        "method_preference",
+        "scope_preference"
+      ],
+      "initial_user_index": 7,
+      "assistant_answer_indices": [
+        11
+      ],
+      "followup_user_index": 12,
+      "signal_indices": [
+        7,
+        12
+      ],
+      "context_indices": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "lesson": "When assessing a theory document, distinguish an executable general-purpose algorithm from a compiler blueprint and restricted implementations; explain dependency sharing, accepted object grammar, and whether the working compiler is substantively integrated into the top-level exposition.",
+      "future_trigger": "A future request to assess whether research machinery can actually compute arbitrary observables or merely describes a conceptual program.",
+      "scope": "MFP document assessment; potentially transferable to other symbolic research tools, without assuming the historical implementation state remains current.",
+      "rationale": "The user specifically asks about DAG reuse, programmatic automation, and theoretical-document integration rather than accepting a broad conceptual yes.",
+      "confidence": "high",
+      "availability_after_index": 12,
+      "feedback_target": "Computational maturity and integration of the quadratic compiler",
+      "limitations": []
+    },
+    {
+      "local_id": "S04-002",
+      "kind": [
+        "method_preference",
+        "positive_feedback",
+        "scope_preference"
+      ],
+      "initial_user_index": 27,
+      "assistant_answer_indices": [
+        32
+      ],
+      "followup_user_index": 33,
+      "signal_indices": [
+        27,
+        29,
+        33
+      ],
+      "context_indices": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "lesson": "For extending a difficult theoretical calculation, start with the simplest useful base case and extend one axis at a time. Here the user explicitly endorsed the proposed sequence from two hidden layers and one input, through batch extensions, then depth; do not introduce a Hermite approximation into this program.",
+      "future_trigger": "Planning a continuation of this MFP coefficient calculation or proposing a comparable staged extension.",
+      "scope": "The precise extension order and no-Hermite requirement belong to this program; the staged-base-case method may generalize.",
+      "rationale": "M29 simplifies the requested base case and M33 explicitly says the extension order is liked and should be executed.",
+      "confidence": "high",
+      "availability_after_index": 33,
+      "feedback_target": "The proposed extension order in M32",
+      "limitations": []
+    },
+    {
+      "local_id": "S04-003",
+      "kind": [
+        "emphatic_priority",
+        "output_requirement"
+      ],
+      "initial_user_index": 33,
+      "assistant_answer_indices": [
+        57
+      ],
+      "followup_user_index": 58,
+      "signal_indices": [
+        33,
+        58
+      ],
+      "context_indices": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "lesson": "Explicit Gaussian normal form is an acceptance condition: show actual defined Gaussian activation/derivative moments and deterministic coefficients, rather than only promising a recursion or compiler. Derivations and the resulting correction must be fully audited.",
+      "future_trigger": "Reporting coefficients from MFP or related symbolic Gaussian calculations.",
+      "scope": "This scientific program; no historical coefficient or claimed audit pass is accepted as established by this review.",
+      "rationale": "M33 emphatically requires explicit moments and correctness audits; M58 sharpens the same requirement into a detailed deliverable contract.",
+      "confidence": "high",
+      "availability_after_index": 58,
+      "feedback_target": "The normal-form deliverable and audit standard",
+      "limitations": []
+    },
+    {
+      "local_id": "S04-004",
+      "kind": [
+        "output_requirement",
+        "claim_discipline"
+      ],
+      "initial_user_index": 58,
+      "assistant_answer_indices": [
+        71
+      ],
+      "followup_user_index": null,
+      "signal_indices": [
+        58
+      ],
+      "context_indices": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "lesson": "For a requested flattened result, supply a finite formula in a declared canonical moment alphabet, with covariances specified if any multivariate atoms remain. Auxiliary tangent/backward variables, implicit Stein operations, and instructions to evaluate a recursion do not satisfy that final-output requirement; report exact unresolved branches if flattening fails.",
+      "future_trigger": "Preparing a higher-order MFP report or deciding whether an intermediate representation satisfies the requested deliverable.",
+      "scope": "The requested fifth-order calculation; factored finite arithmetic expressions are allowed.",
+      "rationale": "The user explicitly lists excluded substitutes and a fallback deliverable, preventing a future agent from presenting an incomplete recursion as completion.",
+      "confidence": "high",
+      "availability_after_index": 58,
+      "feedback_target": "Final mathematical representation of the fifth-order coefficients",
+      "limitations": [
+        "Standalone detailed user requirement; no subsequent user evaluation of M71 is present."
+      ]
+    },
+    {
+      "local_id": "S04-005",
+      "kind": [
+        "method_preference",
+        "claim_discipline"
+      ],
+      "initial_user_index": 58,
+      "assistant_answer_indices": [
+        71
+      ],
+      "followup_user_index": null,
+      "signal_indices": [
+        58
+      ],
+      "context_indices": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "lesson": "Use independent derivations and literal atom-by-atom comparison, exact finite-width identities, parity and constant/affine/linear/quadratic controls, a smooth nonpolynomial regression, and explicit regularity/integrability hypotheses. Separate exact identities, candidate normal forms, algebraic audits, and theorem-level limits.",
+      "future_trigger": "Designing verification for symbolic neural-network coefficient calculations.",
+      "scope": "The detailed gates were requested for fifth-order MFP; adapt the controls to a new problem rather than asserting they universally suffice.",
+      "rationale": "The user enumerates these mandatory audits and forbids promotion before they pass.",
+      "confidence": "high",
+      "availability_after_index": 58,
+      "feedback_target": "Evidence and claim levels required for acceptance",
+      "limitations": [
+        "This records requested verification standards, not proof that the assistant actually met them."
+      ]
+    },
+    {
+      "local_id": "S04-006",
+      "kind": [
+        "correction",
+        "output_requirement",
+        "method_preference"
+      ],
+      "initial_user_index": 72,
+      "assistant_answer_indices": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "followup_user_index": 87,
+      "signal_indices": [
+        87
+      ],
+      "context_indices": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101
+      ],
+      "lesson": "A fixed-dimensional response-aware compiler is not the same as a readable deterministic moment-only recurrence. Contract the layer transitions themselves into explicit scalar arithmetic, show initialization, transitions and terminal readout, report state dimensions without unproved minimality, and prefer canonical factoring over distributing thousands of monomials.",
+      "future_trigger": "A future attempt to simplify a symbolic compiler or present an arbitrary-depth result to this user.",
+      "scope": "Unit-Gram shared-activation order-five recurrence; the user accepts proof intermediates during derivation but excludes them from the requested final formulation.",
+      "rationale": "M87 explicitly distinguishes the existing 66-entry proof representation from the desired recurrence and explains that flattened transitions need not mean a fully expanded final polynomial.",
+      "confidence": "high",
+      "availability_after_index": 87,
+      "feedback_target": "The response-aware arbitrary-depth construction reported during M73–M86",
+      "limitations": [
+        "No final answer to M72 precedes the steering request; the actual intervening assistant answers are commentary, not an invented final response."
+      ]
+    },
+    {
+      "local_id": "S04-007",
+      "kind": [
+        "method_preference",
+        "claim_discipline"
+      ],
+      "initial_user_index": 102,
+      "assistant_answer_indices": [
+        121
+      ],
+      "followup_user_index": null,
+      "signal_indices": [
+        102
+      ],
+      "context_indices": [
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121
+      ],
+      "lesson": "When a proposed extension originates in a side conversation, independently rederive and audit it before integration. Audit existing-node dictionaries and distinguish similarly named frozen-line and moving-flow objects rather than importing an asserted correspondence.",
+      "future_trigger": "Continuing research based on side-chat suggestions or reusing a previously built computational graph.",
+      "scope": "The amortized multi-observable MFP extension; no outside conversation contents were inspected in this audit.",
+      "rationale": "The user explicitly prohibits adopting side-conversation conclusions and names a concrete semantic confusion to avoid.",
+      "confidence": "high",
+      "availability_after_index": 102,
+      "feedback_target": "Provenance and semantic validity of the new observable head",
+      "limitations": [
+        "Standalone request; no direct user assessment of the final answer appears."
+      ]
+    },
+    {
+      "local_id": "S04-008",
+      "kind": [
+        "output_requirement",
+        "teaching_preference"
+      ],
+      "initial_user_index": 102,
+      "assistant_answer_indices": [
+        121
+      ],
+      "followup_user_index": null,
+      "signal_indices": [
+        102
+      ],
+      "context_indices": [
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121
+      ],
+      "lesson": "Explain a reusable computational graph semantically: identify universal backbone versus observable-specific heads, meanings of states, nearest-neighbour transitions and distinct sweep maps, lower-order projections, terminal readouts, and cost of attaching one head versus heads at every layer.",
+      "future_trigger": "Writing a guide for a complicated symbolic DAG or adding new observables to an existing derivation.",
+      "scope": "The MFP multi-observable architecture; do not assume the claimed historical architecture is correct without current verification.",
+      "rationale": "The user asks for a clean semantic guide and intuitive state meanings in addition to formulas and audits.",
+      "confidence": "high",
+      "availability_after_index": 102,
+      "feedback_target": "Understandability and reuse of the existing graph",
+      "limitations": [
+        "No follow-up user evaluation is available."
+      ]
+    },
+    {
+      "local_id": "S04-009",
+      "kind": [
+        "workflow_preference",
+        "documentation_priority"
+      ],
+      "initial_user_index": 102,
+      "assistant_answer_indices": [
+        121
+      ],
+      "followup_user_index": null,
+      "signal_indices": [
+        102
+      ],
+      "context_indices": [
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121
+      ],
+      "lesson": "Before a substantial cleanup/refactor, create a rollback checkpoint. Then consolidate all important theory, core analysis and proofs into the authoritative top-level document so it is self-contained; references may carry low-level derivations or experimental detail.",
+      "future_trigger": "An authorized cleanup or consolidation of research documentation.",
+      "scope": "Historical request specifically targets mean_field_peeling and includes a commit of uncommitted work; future work must obey current shared-index ownership and promotion rules rather than treating that broad historical commit wording as continuing authorization.",
+      "rationale": "The user explains the rollback purpose and strongly emphasizes that core theory and proofs must not be omitted from the top-level authority.",
+      "confidence": "high",
+      "availability_after_index": 102,
+      "feedback_target": "Checkpoint-before-cleanup ordering and self-contained canonical documentation",
+      "limitations": [
+        "Historical repository paths and authority may be superseded by current instructions.",
+        "No user response verifies satisfaction with M121."
+      ]
+    },
+    {
+      "local_id": "S04-010",
+      "kind": [
+        "claim_discipline",
+        "scope_preference"
+      ],
+      "initial_user_index": 102,
+      "assistant_answer_indices": [
+        121
+      ],
+      "followup_user_index": null,
+      "signal_indices": [
+        102
+      ],
+      "context_indices": [
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121
+      ],
+      "lesson": "Keep an exploratory higher-order roadmap separately labelled and unpromoted until explicitly constructed and independently audited; do not turn expected family counts, derivative ceilings, sweep/state counts, closure, or complexity into results.",
+      "future_trigger": "Writing a research roadmap adjacent to completed lower-order results.",
+      "scope": "The user specifically applied this to the seventh-order MFP roadmap; the underlying evidence discipline is reusable.",
+      "rationale": "M102 repeatedly marks the roadmap as not a result and enumerates claims that must remain open.",
+      "confidence": "high",
+      "availability_after_index": 102,
+      "feedback_target": "Status of the seventh-order extension",
+      "limitations": [
+        "Assistant claims of success are not independent user evidence."
+      ]
+    },
+    {
+      "local_id": "S04-011",
+      "kind": [
+        "scope_correction",
+        "output_requirement"
+      ],
+      "initial_user_index": 125,
+      "assistant_answer_indices": [
+        130
+      ],
+      "followup_user_index": null,
+      "signal_indices": [
+        125
+      ],
+      "context_indices": [
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "lesson": "When asking about one concrete gradient-descent step, the user wants the finite-learning-rate output or loss as an explicit Gaussian-integral expression, not local curvature, a finite learning-rate Taylor jet, or continuous gradient-flow evolution. Output is acceptable in place of loss when that captures the substantive question.",
+      "future_trigger": "A future discussion of extending jet-based MFP to a finite discrete update.",
+      "scope": "One-step mean-field feature-learning question; the user asks feasibility, not an unlimited authorization to build a deep compiler.",
+      "rationale": "M125 explicitly contrasts the requested exact one-step quantity with the local expansion work and says loss itself is secondary.",
+      "confidence": "high",
+      "availability_after_index": 125,
+      "feedback_target": "The quantity and approximation regime requested in the one-step extension",
+      "limitations": [
+        "The packet ends at the assistant answer; there is no user evaluation of its formula or feasibility claim."
+      ]
+    }
+  ]
+}

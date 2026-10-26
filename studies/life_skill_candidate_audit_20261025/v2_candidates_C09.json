@@ -1,0 +1,1089 @@
+{
+  "sample": "C09",
+  "packet_sha256": "5e5e769cdfb25a09398fe2922f4d2547196d9e76379c175f4e211f3a49e2f504",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "substantive_user_indices": [
+      2,
+      8,
+      11,
+      16,
+      25,
+      30,
+      63,
+      71,
+      77,
+      80,
+      85,
+      94,
+      97,
+      105,
+      112,
+      147,
+      153,
+      159,
+      165,
+      169,
+      174,
+      179,
+      191,
+      202,
+      206,
+      210,
+      225,
+      246,
+      268,
+      306
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13,
+      14,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      72,
+      73,
+      74,
+      75,
+      76,
+      78,
+      79,
+      81,
+      82,
+      83,
+      84,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      95,
+      96,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      148,
+      149,
+      150,
+      151,
+      152,
+      154,
+      155,
+      156,
+      157,
+      158,
+      160,
+      161,
+      162,
+      163,
+      164,
+      166,
+      167,
+      168,
+      170,
+      171,
+      172,
+      173,
+      175,
+      176,
+      177,
+      178,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      203,
+      204,
+      205,
+      207,
+      208,
+      209,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "All 19 reading pages were read completely in bounded outputs; no output truncation occurred. Page byte lengths and SHA-256 hashes were checked against the manifest.",
+      "Automatic setup messages were excluded as behavioral evidence. The complete reading view contains 30 substantive user messages and 285 assistant messages.",
+      "Only the assigned packet, page manifest, reading pages, and extraction instructions were inspected. No linked project research, other chats, prior reports, attachments, or external sources were read.",
+      "Scientific assertions, runtime reports, agent-isolation claims, and claimed audit/execution successes are historical assistant text and were not independently verified.",
+      "This is high-recall individual-interaction extraction. Several contextual or uncertain work lessons are retained for later filtering; mathematical requests alone were not converted into preferences."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C09-001",
+      "signal_indices": [
+        8,
+        11
+      ],
+      "context_before_indices": [
+        2,
+        6
+      ],
+      "initial_user_index": 8,
+      "assistant_answer_indices": [
+        9,
+        10
+      ],
+      "followup_user_index": 11,
+      "other_context_indices": [
+        12,
+        13,
+        14
+      ],
+      "signal_type": [
+        "explicit_preference",
+        "correction"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After receiving source pointers and a summary of two other research chats, the user asked the assistant to read all identified material and understand it in depth. When the assistant described the source chain as a handoff, the user explicitly corrected that framing: this was information gathering and source understanding, with no formal chat handoff or transfer from the other project. The assistant then acknowledged the distinction and later claimed to have read the sources.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When asked to get fully up to date on a research program, treat the requested outcome as detailed source understanding rather than completion of a source map alone.",
+          "future_trigger": "The user asks to read all identified material and fully digest developments after receiving pointers or a short summary.",
+          "response_change": "Read the identified sources at the requested depth and explain the reconciled understanding, rather than answering only with another reading list.",
+          "persistence_reason": "The user explicitly distinguished locating updates from fully understanding their sources, which can recur during research catch-up.",
+          "scope": "Applies to explicitly requested in-depth catch-up; it does not authorize reading unrelated studies or imply that every answer requires exhaustive reading.",
+          "uncertainty": "The request may be specific to this large research transition. The assistant self-report does not independently establish that the full reading occurred."
+        },
+        {
+          "lesson": "Describe cross-chat source consultation accurately as information gathering unless the user actually requested a chat or project handoff.",
+          "future_trigger": "The user asks to read updates or request source pointers from another project or chat.",
+          "response_change": "Use source-reading language and keep conversation transfer, mirroring, or state handoff out of the account unless separately requested.",
+          "persistence_reason": "The user directly corrected a workflow category, not a mathematical detail.",
+          "scope": "The user had authorized asking the named chats for pointers; the correction concerns transfer/handoff framing, not a blanket prohibition on authorized cross-chat consultation.",
+          "uncertainty": "The transcript does not show an actual handoff operation; the objection may have been prompted by terminology alone."
+        }
+      ],
+      "availability_after_index": 11,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "Only the historical conversation was read. No referenced source or other chat was inspected."
+      ]
+    },
+    {
+      "local_id": "C09-002",
+      "signal_indices": [
+        97
+      ],
+      "context_before_indices": [
+        93
+      ],
+      "initial_user_index": 94,
+      "assistant_answer_indices": [
+        95,
+        96
+      ],
+      "followup_user_index": 97,
+      "other_context_indices": [
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104
+      ],
+      "signal_type": [
+        "challenge",
+        "clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user requested a two-input extension whose relevant kernel should predict actual MSE loss. After the assistant proposed a symmetric scalar channel, the user challenged whether it genuinely modeled the two-input MSE or was a fake substitute. The assistant subsequently spelled out the full matrix dynamics, the symmetry assumptions, and a source-versus-target indexing error it said the challenge exposed.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When simplifying a learning system, explicitly connect the reduced observable and update direction to the actual requested objective, with the assumptions and finite-width boundary visible.",
+          "future_trigger": "A proposed scalar or symmetry-reduced model is offered for a multi-example or multi-output loss.",
+          "response_change": "Derive the relationship to the full loss gradient and distinguish an exact symmetric limit from a generic finite realization before presenting reduced computations as the answer.",
+          "persistence_reason": "The user interrupted the calculation to question model fidelity itself, suggesting that a mathematically convenient surrogate is not an adequate substitute without this bridge.",
+          "scope": "Scientific model-reduction discussions, especially this MSE research program; this is not a remembered preference for a particular kernel formula.",
+          "uncertainty": "The challenge is phrased as a question rather than a general instruction. It does not prove prior dissatisfaction, and the claimed implementation repair is assistant-originated."
+        }
+      ],
+      "availability_after_index": 97,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "No independent verification of the scalar reduction, indexing correction, or claimed audit was performed."
+      ]
+    },
+    {
+      "local_id": "C09-003",
+      "signal_indices": [
+        112
+      ],
+      "context_before_indices": [
+        104
+      ],
+      "initial_user_index": 105,
+      "assistant_answer_indices": [
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "followup_user_index": 112,
+      "other_context_indices": [
+        113,
+        114,
+        119,
+        127,
+        142,
+        152
+      ],
+      "signal_type": [
+        "correction",
+        "priority_clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user initially proposed three correlation values for a derivative calculation. The assistant treated fixed-correlation specialization as the primary computation. The user then clarified that full algebraic dependence on the correlation was preferred if tractable; the suggested numerical points were only a remedy for symbolic inefficiency. Later the user reduced the requested derivative order, without retracting the preference for an algebraic answer.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Treat user-supplied example parameter values as a possible fallback, and prefer the general algebraic result when the user clarifies that generality is the real objective.",
+          "future_trigger": "A symbolic calculation has been narrowed to several parameter values for efficiency, or the user presents sample values with conditional wording.",
+          "response_change": "Check symbolic tractability first, preserve the samples as holdouts or fallback, and report the exact point where resource growth limits generality.",
+          "persistence_reason": "The user explicitly corrected the hierarchy between the desired result and a computational workaround, a distinction that can recur in parameterized research calculations.",
+          "scope": "Applies to exact symbolic calculations under a tractability condition; it does not imply that symbolic answers are always required or that arbitrary resource use is welcome.",
+          "uncertainty": "The initial wording did not state the hierarchy clearly. This may be a task-specific priority rather than a global symbolic-over-numeric preference."
+        }
+      ],
+      "availability_after_index": 112,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        147
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The later order reduction at M147 qualifies the target extent, not the preference for algebraic parameter dependence. Assistant reports of completed symbolic audits are not independently verified."
+      ]
+    },
+    {
+      "local_id": "C09-004",
+      "signal_indices": [
+        147
+      ],
+      "context_before_indices": [
+        112,
+        119,
+        122,
+        127,
+        134,
+        142,
+        146
+      ],
+      "initial_user_index": 147,
+      "assistant_answer_indices": [
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "followup_user_index": 153,
+      "other_context_indices": [],
+      "signal_type": [
+        "scope_relaxation"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After a long sequence of resource-limited attempts at higher derivative orders, the user explicitly said to ignore the ninth derivative and accept whatever lower order had been achieved. The assistant said it stopped the unfinished higher-order run and packaged the validated symbolic order-five result. The next user request asked to list and analyze the available results.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When a user explicitly relaxes an expensive computational target, immediately rebase the work on the useful validated result already available.",
+          "future_trigger": "A lengthy computation has reached reliable partial results and the user says lower order is enough.",
+          "response_change": "Stop now-unnecessary higher-order work and finish a concrete report of the accepted lower-order result and remaining limits.",
+          "persistence_reason": "The intervention identifies a useful way to respond when computation has outgrown the value of its original target.",
+          "scope": "A contextual response to an explicit relaxation, not a standing preference for premature stopping or for incomplete research.",
+          "uncertainty": "This is a particularly uncertain memory candidate because the derivative-order change is a one-off task instruction. Its reusable element is responsiveness to changed stopping criteria. Later research prompts strongly demand persistence toward complete resolution."
+        }
+      ],
+      "availability_after_index": 147,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        210,
+        225,
+        246,
+        268
+      ],
+      "confidence": "low",
+      "limitations": [
+        "There is no explicit user praise or criticism of the stopping behavior. Later persistence instructions concern other research goals and prevent generalizing this relaxation into a blanket preference."
+      ]
+    },
+    {
+      "local_id": "C09-005",
+      "signal_indices": [
+        159
+      ],
+      "context_before_indices": [
+        158
+      ],
+      "initial_user_index": 159,
+      "assistant_answer_indices": [
+        160,
+        161,
+        162,
+        163,
+        164
+      ],
+      "followup_user_index": 165,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_work_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user requested identity-activation derivative jets at two depths and explicitly added, use the fastest method you can. The assistant selected a small linear-Gaussian covariance recurrence instead of adapting the nonlinear compilers. The user next requested moment and PSD postprocessing without evaluating the method choice.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For exact computational extensions, reconsider the mathematical structure and choose the fastest valid specialized method rather than mechanically reusing the most recent general engine.",
+          "future_trigger": "The user asks for related calculations in a simpler model and emphasizes speed.",
+          "response_change": "Compare direct closed forms or small structural recurrences before launching a more expensive generic compiler.",
+          "persistence_reason": "The explicit instruction concerns how to carry out work and can guide similar future computational choices.",
+          "scope": "Exact derivative or symbolic research computations; speed remains constrained by correctness and the requested model.",
+          "uncertainty": "This may be specific to the cheap identity-activation case. The later request is continuation, not evidence that the user endorsed the assistant's runtime claims."
+        }
+      ],
+      "availability_after_index": 159,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "Runtime and validation success are assistant claims only. No later user evaluation of efficiency is present."
+      ]
+    },
+    {
+      "local_id": "C09-006",
+      "signal_indices": [
+        179
+      ],
+      "context_before_indices": [
+        173
+      ],
+      "initial_user_index": 174,
+      "assistant_answer_indices": [
+        175,
+        176,
+        177,
+        178
+      ],
+      "followup_user_index": 179,
+      "other_context_indices": [
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189
+      ],
+      "signal_type": [
+        "praise",
+        "positive_direction"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "Asked for another finite-order PSD audit, the assistant instead also presented a closed-form flow and explicit all-order representing measure for the one-hidden-layer identity network. The user reacted with very cool, very very cool and specifically asked whether the next depth could produce a similar closed form enabling an all-moment result. The same message permitted numerical fallback for a separate centered-quadratic case.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When a tractable special case allows it, look for a structural closed form or explicit representation that explains all orders, beyond a longer table of finite-order checks.",
+          "future_trigger": "A finite-prefix calculation has a simple solvable flow or an apparent all-order pattern.",
+          "response_change": "Investigate a derivable closed form or representation and clearly separate a proven all-order statement from a finite-prefix pass.",
+          "persistence_reason": "The praise has an identifiable target: the exact closed-form/all-order upgrade, and the user immediately asks to extend that kind of result.",
+          "scope": "An opportunity in mathematical research, not a requirement to force an elementary formula or mislabel a coefficient fit as a proof.",
+          "uncertainty": "The enthusiasm may attach to the particular theorem rather than to a general response style. The mathematical claim itself is not being adopted as memory."
+        }
+      ],
+      "availability_after_index": 179,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "The assistant's closed form and measure were not independently checked. The follow-up explicitly allows numerical fallback for a different model, limiting any global preference inference."
+      ]
+    },
+    {
+      "local_id": "C09-007",
+      "signal_indices": [
+        191
+      ],
+      "context_before_indices": [
+        189
+      ],
+      "initial_user_index": 191,
+      "assistant_answer_indices": [
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "followup_user_index": 202,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_process_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user broadened the objective from Stieltjes positivity to an autonomous compressed loss-dynamics description and explicitly requested two phases: first use investigate-conjectures to solidify and sharpen the conjecture, then use solve-math-rigorously to resolve it completely. The assistant reported a frozen non-vacuity contract followed by a theorem. The user called the result super elegant and moved to a controlled extension.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For ambitious conjecture-resolution requests, first sharpen and freeze an admissible non-vacuous target, then move to the rigorous proof phase rather than allowing the target to drift during proof search.",
+          "future_trigger": "The user asks to resolve a broad research conjecture and invokes the conjecture-investigation and rigorous-solution workflows in sequence.",
+          "response_change": "Make the object, readouts, admissibility criteria, and proof obligations explicit before trying to certify resolution.",
+          "persistence_reason": "The user explicitly prescribes a reusable order of work, separate from the particular network or positivity conjecture.",
+          "scope": "Comparable open mathematical research programs; not a rule that routine calculations require both skills or a contract document.",
+          "uncertainty": "The named-skill sequence could have been intended only for this theorem. The later praise is directed at the result and does not independently validate the process or proof."
+        }
+      ],
+      "availability_after_index": 191,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "M202 is included as subsequent reaction, but is not counted as praise for the workflow itself. The theorem and its cited inputs were not checked."
+      ]
+    },
+    {
+      "local_id": "C09-008",
+      "signal_indices": [
+        202,
+        206
+      ],
+      "context_before_indices": [
+        200
+      ],
+      "initial_user_index": 202,
+      "assistant_answer_indices": [
+        203,
+        204,
+        205
+      ],
+      "followup_user_index": 206,
+      "other_context_indices": [],
+      "signal_type": [
+        "pacing_preference",
+        "praise"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After praising the autonomous linear result, the user named a larger depth-three goal but asked to walk toward it slowly, starting with an average of multidimensional outputs. Following the assistant's active-head reduction, the user said this is very cool and proposed the next intermediate step, a frozen random readout.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When the user frames a hard generalization as a gradual route, respect the chosen controlled intermediate systems and use each to isolate the next obstacle.",
+          "future_trigger": "The user names an eventual research goal but says to approach it slowly and specifies an easier preliminary extension.",
+          "response_change": "Solve the requested intermediate system and explain the mechanism relevant to the next step before jumping to the full target.",
+          "persistence_reason": "The explicit pacing request and approving continuation identify a way of collaborating on difficult generalizations.",
+          "scope": "Research progression in this discussion; this is not a universal preference for short lessons or for withholding the requested full answer.",
+          "uncertainty": "The praise may target the active-head result rather than the pacing. Later prompts explicitly request autonomous persistence and complete resolution, so slow progression should not become a standing instruction to stop after each lemma."
+        }
+      ],
+      "availability_after_index": 206,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        210
+      ],
+      "confidence": "medium",
+      "limitations": [
+        "No mathematical correctness claim is independently assessed. M210 changes from user-steered intermediate steps to an autonomous isolated proof search."
+      ]
+    },
+    {
+      "local_id": "C09-009",
+      "signal_indices": [
+        210
+      ],
+      "context_before_indices": [
+        209
+      ],
+      "initial_user_index": 210,
+      "assistant_answer_indices": [
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223
+      ],
+      "followup_user_index": 225,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_workflow_preference",
+        "persistence_instruction"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user requested the unfrozen-readout extension and explicitly proposed multiple creative agents receiving fully isolated, self-contained information. They were not to see project files or other agents' files, work, or prompts, to maximize diversity. The user also asked the supervisor not to stop until the problem was fully resolved. The assistant described several independent derivation and hostile-audit routes and eventually claimed resolution; the next user requested a nonlinear extension using the same strategy.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For diversified proof search, give each route a compact self-contained problem statement and isolate it from repository history and other routes' work or prompts.",
+          "future_trigger": "A difficult new proof obligation invites independent creative strategies or the user explicitly asks for unbiased agents.",
+          "response_change": "Spawn genuinely separate routes without inherited discussion or project-file access; vary strategies while providing complete mathematical inputs.",
+          "persistence_reason": "The user gives a concrete causal rationale, maximizing diversity, rather than merely requesting parallel labor.",
+          "scope": "Independent idea generation and review for this research search; no blanket ban on scoped source-reading agents in other tasks.",
+          "uncertainty": "The transcript describes isolation but does not expose all agent assignments, so actual compliance is not verified."
+        },
+        {
+          "lesson": "When assigned the supervisor role for an unresolved conjecture, actively pursue diverse routes and audits toward a complete result rather than returning after the first candidate or failed attempt.",
+          "future_trigger": "The user asks for creative autonomous proof search and explicitly requests persistence until resolution.",
+          "response_change": "Continue meaningful independent derivation and adversarial checking, keeping exact proof obligations visible and never substituting a claimed proof for a missing one.",
+          "persistence_reason": "This is an explicit expectation about supervisory effort and autonomy in open research.",
+          "scope": "The current conjecture program and similarly authorized searches; it does not imply that every mathematical problem is guaranteed solvable or that false completion is acceptable.",
+          "uncertainty": "The request supplies no practical stopping criterion for a genuinely open problem; the assistant's claimed success is not evidence that this instruction can always be fulfilled."
+        }
+      ],
+      "availability_after_index": 210,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "The no-DMFT and finite-field mathematical requirements remain task-specific acceptance conditions, not personal preferences extracted from the topic. The subsequent nonlinear request is not an independent verification of the claimed theorem."
+      ]
+    },
+    {
+      "local_id": "C09-010",
+      "signal_indices": [
+        225
+      ],
+      "context_before_indices": [
+        223
+      ],
+      "initial_user_index": 225,
+      "assistant_answer_indices": [
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244
+      ],
+      "followup_user_index": 246,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_workflow_preference",
+        "iterative_audit_instruction"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "For the quadratic nonlinear extension, the user again authorized isolated diversified strategies and specified an iterative supervisor loop: generate candidate strategies, audit promising ones, try to close the surviving route, and return to fresh diversified agents if no candidate survives. The assistant ultimately reported an exact algebraic representation but an unresolved positive-time theorem. The user then proposed reconsidering the activation rather than treating quadratic as fixed.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Structure long research searches as repeated rounds of independent idea generation, adversarial auditing, and targeted completion, reopening the search when all leads fail.",
+          "future_trigger": "Several plausible conjecture-resolution routes exist, or an initial round produces no audited survivor.",
+          "response_change": "Use fresh self-contained agent assignments for new rounds and direct follow-up work at the precise surviving proof gap instead of cycling the same unsupported claim.",
+          "persistence_reason": "The user spells out the supervisory loop and authorizes as many iterations as needed, which can guide future management of similarly difficult searches.",
+          "scope": "This nonlinear closure investigation; the quadratic activation itself is not a durable preference and is explicitly reconsidered later.",
+          "uncertainty": "The assistant reached an honest open endpoint rather than the requested complete resolution. The next user pivot does not explicitly express dissatisfaction with the iteration process."
+        }
+      ],
+      "availability_after_index": 225,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        246
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The reported audit outcomes, corrections, and mathematical obstructions are assistant-originated and not independently checked. M246 relaxes the activation choice while retaining the overarching goal."
+      ]
+    },
+    {
+      "local_id": "C09-011",
+      "signal_indices": [
+        246
+      ],
+      "context_before_indices": [
+        244
+      ],
+      "initial_user_index": 246,
+      "assistant_answer_indices": [
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267
+      ],
+      "followup_user_index": 268,
+      "other_context_indices": [],
+      "signal_type": [
+        "priority_revision",
+        "emphatic_constraint",
+        "explicit_workflow_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After the unresolved quadratic attempt, the user explained that square activation had only been suggested as an expected easy target. They delegated activation choice to the assistant, asking for a thorough comparison of algebraic description difficulty against convergence-proof difficulty based on the actual failed proof mechanisms. They emphatically retained the fixed-size, one-time, Markovian IDE contract, asked for maximally isolated and unprimed diversified agents in multiple rounds, and required conjecture auditing before the rigorous proof phase. The assistant selected arctangent and claimed a completed depth-two theorem. The next user requested the depth-three extension with all methodological obligations carried forward.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Treat an initially suggested research target as revisable when it was only a convenience; choose alternatives by the mechanisms blocking the full objective, not by surface algebraic simplicity or familiarity.",
+          "future_trigger": "A candidate model has easy formal equations but proof attempts fail on a property specific to that candidate.",
+          "response_change": "Compare alternatives against both representation and convergence obligations, explain the failure mechanism being repaired, and exercise the delegated judgment before freezing a new target.",
+          "persistence_reason": "The user explicitly revises their earlier heuristic and authorizes the assistant to optimize the choice using lessons from failed attempts.",
+          "scope": "Activation selection within this compact-dynamics program; the particular winning activation is not itself a personal preference.",
+          "uncertainty": "The user also permits returning to square activation if it truly wins the tradeoff, so this is not a preference for changing targets after every failure."
+        },
+        {
+          "lesson": "Before freezing a new research contract, let unprimed independent routes challenge the leading candidate and use adversarial checks to prevent selection bias.",
+          "future_trigger": "The supervisor has a natural contender but is still choosing the exact model or theorem to pursue.",
+          "response_change": "Give agents only compact complete problem inputs, withhold the supervisor's preferred answer and other routes' outputs, and audit the choice before starting the final proof phase.",
+          "persistence_reason": "The user explains why isolation and avoiding a suggested activation matter: diversity, least bias, and escaping repeated dead ends.",
+          "scope": "Candidate selection, independent idea generation, and fresh audits in this search; not a requirement to hide necessary definitions from reviewers.",
+          "uncertainty": "Full agent prompts are not present in the allowed reading, so compliance and actual diversity are unverified."
+        },
+        {
+          "lesson": "Preserve emphatically fixed acceptance conditions across a research pivot; do not let an easier candidate silently replace the requested object with a weaker formal or history-dependent surrogate.",
+          "future_trigger": "The user allows one modeling choice to change while emphasizing that autonomy, fixed state size, and convergence remain obligatory.",
+          "response_change": "Maintain an explicit checklist, distinguish formal equations from a convergence theorem, and reject representations that evade the fixed one-time contract by repackaging a growing history.",
+          "persistence_reason": "The user repeatedly marks these as strict acceptance gates and links them to what would count as failure.",
+          "scope": "The strict compact IDE program; this is not a universal dislike of DMFT or two-time methods in unrelated work.",
+          "uncertainty": "The scientific admissibility conditions are task requirements. The reusable hypothesis is preserving them faithfully during pivots, not turning the equations requested here into a personal preference."
+        },
+        {
+          "lesson": "Separate exploratory contract selection from rigorous resolution, and continue through fresh rounds when an approach fails rather than treating a provisional promising lead as the endpoint.",
+          "future_trigger": "An ambitious search requires selecting a viable formulation before proving its convergence.",
+          "response_change": "Use the requested investigation workflow to challenge and freeze the formulation, then the rigorous-solution workflow for a self-contained proof with further isolated audits.",
+          "persistence_reason": "The user gives detailed role and phase instructions and repeats the supervisory persistence expectation.",
+          "scope": "This authorized sustained proof program, with honest claim boundaries if a theorem remains open.",
+          "uncertainty": "The assistant's final PASS claims are not independent evidence of resolution; the user has not supplied a correctness review."
+        }
+      ],
+      "availability_after_index": 246,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        268,
+        306
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The extremely emphatic language concerns the stated research contract. It is not used to infer a general personal aversion to all time-indexed methods. Later M268 changes depth, and M306 reopens activation selection while retaining other obligations."
+      ]
+    },
+    {
+      "local_id": "C09-012",
+      "signal_indices": [
+        268
+      ],
+      "context_before_indices": [
+        267
+      ],
+      "initial_user_index": 268,
+      "assistant_answer_indices": [
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304
+      ],
+      "followup_user_index": 306,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_continuity_instruction",
+        "reaffirmed_workflow_preference"
+      ],
+      "signal_attribution": "direct human request with explicitly re-adopted text from the preceding user prompt",
+      "interaction_summary": "The user requested the arctangent extension from two to three hidden layers and explicitly said to apply every point of the preceding prompt, with only depth changed. They re-adopted the earlier strict one-time finite-state contract, isolated diversified agent strategy, investigation-then-proof sequence, and persistence requirement. The assistant reported exact algebra but an open continuous-time width limit. The user then allowed a change in activation while preserving the rest of the goal.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When the user requests an extension with only one distinction and explicitly carries previous instructions forward, transfer the full prior acceptance and workflow obligations into the new task.",
+          "future_trigger": "A research continuation says the only change is depth or another single model feature, with all earlier points still applying.",
+          "response_change": "Restate and enforce inherited requirements, reuse no lower theorem as proof of the new bridge, and keep the actual convergence obligation separate from formal algebra.",
+          "persistence_reason": "The user explicitly anticipates loss of prior constraints and supplies the preceding prompt to prevent that omission.",
+          "scope": "This depth extension and comparable explicitly constrained continuations; it does not license importing private context across study boundaries.",
+          "uncertainty": "Much of M268 is an intentionally pasted previous prompt. It is adopted instruction in this new request, not an independent repeated observation or fresh complaint."
+        },
+        {
+          "lesson": "Maintain the distinction between a valid compact state-space formula and a complete convergence theorem when presenting the outcome of an ambitious extension.",
+          "future_trigger": "The formal extension is easy but a new probabilistic or analytic bridge remains unproved.",
+          "response_change": "Keep all requested proof obligations in the claim map and do not label the conjecture resolved merely because the equations satisfy the size and autonomy contract.",
+          "persistence_reason": "The user explicitly asks both for the IDE and for convergence of the finite model to it, reinforcing a response decision that matters before the next feedback.",
+          "scope": "Research-theorem reporting under this compact IDE contract; no conclusion about the truth of the assistant's open or proved classifications is inferred.",
+          "uncertainty": "This is extracted from the explicit dual deliverable and retained as a plausible work lesson, not from independent user criticism of an overclaim."
+        }
+      ],
+      "availability_after_index": 268,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        306
+      ],
+      "confidence": "medium",
+      "limitations": [
+        "The repeated pasted material is counted once within this interaction. M306 revises the fixed-arctangent assumption, so that assumption must not be retained as a durable choice. No independent proof verification was performed."
+      ]
+    },
+    {
+      "local_id": "C09-013",
+      "signal_indices": [
+        306
+      ],
+      "context_before_indices": [
+        304
+      ],
+      "initial_user_index": 306,
+      "assistant_answer_indices": [
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332
+      ],
+      "followup_user_index": null,
+      "other_context_indices": [],
+      "signal_type": [
+        "contract_revision",
+        "explicit_process_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After the depth-three arctangent theorem remained open, the user proposed continuing with a thoroughly investigated activation change. They offered a leaky-arctangent formula as a possible way to improve derivative conditioning, allowed other activations that might balance formal closure and convergence better, and explicitly said every other obligation remained intact. The assistant explored several alternatives, froze tanh, and ultimately still reported an open nonzero-label convergence bridge. There is no subsequent user message in the packet.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Treat a user-proposed technical candidate as a hypothesis to investigate when the user explicitly invites alternatives; do not mistake it for an already chosen final target.",
+          "future_trigger": "The user offers an alternative mechanism with conditional wording and asks for thorough investigation before a new contract is frozen.",
+          "response_change": "Compare the proposal with genuinely different choices, test whether the apparent repair merely moves the obstruction, and freeze only after the comparison and adversarial checks.",
+          "persistence_reason": "The user delegates judgment and distinguishes a promising suggestion from the final research contract.",
+          "scope": "Activation choice in the depth-three program; no durable preference for leaky arctangent, arctangent, asinh, or tanh is inferred.",
+          "uncertainty": "The assistant's final choice and negative diagnostics are not validated by later human feedback."
+        },
+        {
+          "lesson": "Implement a narrow contract revision precisely: change the explicitly released design choice while preserving all other inherited obligations and the requested exploration-then-proof sequence.",
+          "future_trigger": "A continuation says only one assumption may change and everything else remains intact.",
+          "response_change": "Carry forward the autonomous one-time loss-dynamics and convergence requirements, perform the investigation phase before freezing, then attempt the rigorous theorem for that exact contract.",
+          "persistence_reason": "The user explicitly guards against solving an easier altered problem while allowing a strategic pivot.",
+          "scope": "The continuing compact IDE research objective; it does not make the particular scientific specification a global personal preference.",
+          "uncertainty": "The resulting theorem remained open according to the assistant, and no user reaction is available to assess satisfaction with the work."
+        }
+      ],
+      "availability_after_index": 306,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "The exchange is complete through the assistant's final response but has no subsequent user evaluation. References to all prior obligations are direct user adoption; no outside chat or attachment was consulted."
+      ]
+    }
+  ]
+}

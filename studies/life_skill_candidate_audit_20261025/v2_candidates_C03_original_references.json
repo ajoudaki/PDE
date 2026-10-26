@@ -1,0 +1,1051 @@
+{
+  "sample": "C03",
+  "packet_sha256": "1a353e27f9a1f95d39f72b4ac088c1dabcecd12bb3e53a7ca916ad288ba1310e",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "substantive_user_indices": [
+      2,
+      6,
+      12,
+      15,
+      17,
+      19,
+      21,
+      23,
+      25,
+      27,
+      31,
+      33,
+      35,
+      37,
+      39,
+      41,
+      44,
+      47,
+      50,
+      56,
+      61,
+      65,
+      70,
+      75,
+      80,
+      87,
+      94,
+      100,
+      106,
+      108,
+      111,
+      117,
+      119,
+      121,
+      124,
+      127,
+      143,
+      146,
+      151
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      29,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      45,
+      46,
+      48,
+      49,
+      51,
+      52,
+      53,
+      54,
+      57,
+      58,
+      59,
+      60,
+      62,
+      63,
+      66,
+      67,
+      68,
+      71,
+      72,
+      73,
+      76,
+      77,
+      78,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      95,
+      96,
+      97,
+      98,
+      101,
+      102,
+      103,
+      104,
+      107,
+      109,
+      110,
+      112,
+      113,
+      114,
+      115,
+      116,
+      118,
+      120,
+      122,
+      123,
+      125,
+      126,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      144,
+      145,
+      147,
+      148,
+      149,
+      152,
+      153,
+      154,
+      155
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "All 28 assigned pages were read completely in bounded outputs; their 329544 total bytes and individual SHA-256 hashes were checked against page_manifest.json.",
+      "Automatic setup bodies at indices 1,5,28,43,55,64,69,74,79,99,105,142,150 are excluded from behavioral evidence.",
+      "The frozen chat and its metadata are the only conversation inputs; referenced files, attachments, other chats, books, studies, external sources, and reported execution outcomes were not independently inspected.",
+      "An intermediate metadata print accidentally included original_payload and was truncated; its intended index coverage was repaired with an explicit index/role/is_setup-only print. No page read was truncated."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C03-001",
+      "signal_indices": [
+        2
+      ],
+      "context_before_indices": [],
+      "initial_user_index": 2,
+      "assistant_answer_indices": [
+        3,
+        4
+      ],
+      "followup_user_index": null,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_preference",
+        "scope_constraint"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user supplied a research program and a sample derivation, expressly said it was too early to sharpen the theory, and requested a comprehensive, explicit account that clarified rather than conceptually changed the proposal, followed by a worked example to check understanding. The assistant acknowledged that scope but introduced formal qualifications and a calculation later challenged on procedural grounds.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When the user is first explaining a research method, reconstruct the intended procedure faithfully before proposing conceptual changes or a stronger theorem.",
+          "future_trigger": "The user supplies raw theory notes and asks to clarify or formalize their current program before revising it.",
+          "response_change": "First state the existing procedure, its operation order, and ambiguities; label substantive corrections separately and demonstrate understanding with the requested example.",
+          "persistence_reason": "The user explicitly separates gathering and clarifying their idea from sharpening it, exposing a potentially reusable collaboration order.",
+          "scope": "Early-stage clarification of a user-authored method; this does not prohibit criticism during an expressly requested audit.",
+          "uncertainty": "This may be a phase-specific instruction for this program. No user reaction immediately assesses whether the first formalization honored it."
+        }
+      ],
+      "availability_after_index": 2,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "No preceding discussion is present in the packet; the supplied mathematical notes are evidence of task context, not independently checked claims."
+      ]
+    },
+    {
+      "local_id": "C03-002",
+      "signal_indices": [
+        6
+      ],
+      "context_before_indices": [
+        4
+      ],
+      "initial_user_index": 6,
+      "assistant_answer_indices": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "followup_user_index": 12,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_preference",
+        "workflow_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked for a document containing the original raw notes, the assistant's current detailed understanding, and worked derivations, to be maintained as the investigation continued. They suggested Markdown because it has minimal syntax. The assistant reported creating a living source record and maintained interpretation; the next user requested rendering changes.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For an evolving research explanation, the user may value a maintained Markdown record that preserves the original proposal alongside the current understanding and detailed worked examples.",
+          "future_trigger": "An investigation has accumulated raw notes, revisions, and calculations that will continue over later turns.",
+          "response_change": "Maintain a clear current source and preserve the original notes as identifiable provenance; favor a simple editable format when the user has chosen Markdown.",
+          "persistence_reason": "The user asks for ongoing maintenance, not merely a one-time export, and gives an explicit reason for the format.",
+          "scope": "This investigation and similar living research notes; the later consolidation favors fewer sources and separates historical notes from maintained prose.",
+          "uncertainty": "The requested document is task-specific. Do not infer Markdown is preferred for every artifact; the same user later specifically needs a PDF for offline reading."
+        }
+      ],
+      "availability_after_index": 6,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        111,
+        117,
+        127
+      ],
+      "confidence": "medium",
+      "limitations": [
+        "Creation and preservation of repository files are reported by the assistant and were not independently verified in this audit."
+      ]
+    },
+    {
+      "local_id": "C03-003",
+      "signal_indices": [
+        12,
+        21
+      ],
+      "context_before_indices": [
+        11
+      ],
+      "initial_user_index": 12,
+      "assistant_answer_indices": [
+        13,
+        14,
+        22
+      ],
+      "followup_user_index": 21,
+      "other_context_indices": [
+        20
+      ],
+      "signal_type": [
+        "correction",
+        "rendering_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After the living document was created, the user asked for dollar-delimited inline and block math so it would render in the document. The assistant reported converting it and later also used dollar delimiters in chat. The user then specifically requested the assistant's native chat syntax instead of double-dollar blocks, asking for the previous answer again. The assistant reissued it using native chat math delimiters.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Choose mathematical delimiters for the actual output surface: dollar delimiters were requested for the Markdown document, while chat replies should use the native math syntax that renders there.",
+          "future_trigger": "Preparing mathematics either in an editable Markdown artifact or directly in the chat.",
+          "response_change": "Use $...$ and $$...$$ in the requested Markdown source; use the native chat renderer in conversational explanations instead of blindly propagating the file convention.",
+          "persistence_reason": "Both corrections explicitly concern successful rendering for this user, and the later one supplies the necessary surface distinction.",
+          "scope": "The document and chat renderer visible in this historical exchange; reassess if the interface changes.",
+          "uncertainty": "The later message qualifies the earlier request rather than supporting a universal delimiter rule. Rendering itself was not inspected here."
+        }
+      ],
+      "availability_after_index": 21,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        21
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The record groups a document-format instruction and its later chat-specific qualification; they are not independent global preferences."
+      ]
+    },
+    {
+      "local_id": "C03-004",
+      "signal_indices": [
+        15
+      ],
+      "context_before_indices": [
+        2,
+        4
+      ],
+      "initial_user_index": 15,
+      "assistant_answer_indices": [
+        16
+      ],
+      "followup_user_index": 17,
+      "other_context_indices": [],
+      "signal_type": [
+        "correction",
+        "method_fidelity"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user challenged the backward-kernel derivation because it extracted the lowest weight layer instead of the highest group specified by the program. The assistant acknowledged that starting from a top boundary did not make its generic calculation a top-down execution and explained how the same leading formula had hidden a procedural mismatch. The next user asked about an introduced symbol, without assessing the correction's mathematical success.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When the purpose is to exercise the user's algorithm, obtaining the expected formula does not replace faithfully executing the prescribed operation order.",
+          "future_trigger": "The user asks to apply a named procedure, especially as a demonstration or test of that procedure.",
+          "response_change": "Trace the actual highest-group extraction at each step and check procedural compliance separately from checking the final answer; do not silently substitute a more familiar derivation.",
+          "persistence_reason": "The user identifies the method substitution itself as the error, even though the assistant claims the result agreed.",
+          "scope": "Demonstrations and audits of this peeling program and analogous user-specified methods.",
+          "uncertainty": "This is strongest when method validation is the explicit purpose; it does not establish that alternative proofs are unwelcome in ordinary solution requests."
+        }
+      ],
+      "availability_after_index": 15,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "The audit records the correction and assistant admission, not an independent verdict about the mathematics."
+      ]
+    },
+    {
+      "local_id": "C03-005",
+      "signal_indices": [
+        17,
+        19
+      ],
+      "context_before_indices": [
+        16
+      ],
+      "initial_user_index": 17,
+      "assistant_answer_indices": [
+        18,
+        20
+      ],
+      "followup_user_index": 19,
+      "other_context_indices": [],
+      "signal_type": [
+        "confusion",
+        "frustration",
+        "explicit_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked what H meant after the assistant had introduced H=L-1. The assistant defined it and admitted the alias was unnecessary. The user then emphatically asked the assistant to stop introducing symbols and repeat the explanation with a minimal set. The assistant reissued the derivation using the original layer notation. In a later full-derivation request, the user again explicitly referred to using minimal symbols as noted earlier.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Minimize new mathematical symbols and retain the user's existing notation; do not introduce an alias such as H for L-1 unless it materially helps.",
+          "future_trigger": "Explaining a derivation whose source notation already expresses the required object or layer.",
+          "response_change": "Use L and L-1 directly, define any indispensable new symbol at first use, and rewrite cluttered explanations instead of adding a glossary for avoidable aliases.",
+          "persistence_reason": "The user makes an emphatic general instruction to stop introducing symbols and explicitly carries it into a later request.",
+          "scope": "Mathematical exposition; sufficient indices and definitions are still needed for a correct explicit calculation.",
+          "uncertainty": "The strongest evidence targets unnecessary aliases and excess notation, not an absolute ban on all new mathematical symbols."
+        }
+      ],
+      "availability_after_index": 19,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        50
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The user did not explicitly evaluate the rewritten answer before requesting a rendering correction."
+      ]
+    },
+    {
+      "local_id": "C03-006",
+      "signal_indices": [
+        23,
+        25
+      ],
+      "context_before_indices": [
+        20,
+        22
+      ],
+      "initial_user_index": 23,
+      "assistant_answer_indices": [
+        24,
+        26
+      ],
+      "followup_user_index": 25,
+      "other_context_indices": [],
+      "signal_type": [
+        "correction",
+        "frustration",
+        "repeated_clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After a corrected top-down outline still asserted what the Stein correction would do, the user demanded actual execution. The assistant produced further transition rules and width counting. The user again objected that it had only pretended to execute the program and asked for the correction to be carried through, with an exact account of whether and why it could be ignored. The assistant then worked a concrete network through the lower layers and final branch orders.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Do not replace execution of a correction branch with a description, generic counting assertion, or statement that it is negligible.",
+          "future_trigger": "A user asks for a worked method execution and a term is about to be dropped as subleading or harmless.",
+          "response_change": "Write the branch explicitly, propagate its generated factors and indices through the remaining operations, evaluate its final scale, and only then explain whether it is ignorable.",
+          "persistence_reason": "The user corrects two successive attempts and specifies the missing action, making this more than an ordinary request for another example.",
+          "scope": "Detailed mathematical program exercises and audits where accounting for correction terms is central.",
+          "uncertainty": "The depth required is especially high in this exercise; it need not force a full low-level expansion in every future short factual answer."
+        }
+      ],
+      "availability_after_index": 25,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "M25 reiterates and sharpens the unmet M23 request after another assistant answer; these are retained in one interaction rather than counted independently.",
+        "The final execution's correctness is not independently established by this behavioral extraction."
+      ]
+    },
+    {
+      "local_id": "C03-007",
+      "signal_indices": [
+        27,
+        31,
+        33
+      ],
+      "context_before_indices": [
+        26
+      ],
+      "initial_user_index": 27,
+      "assistant_answer_indices": [
+        29,
+        30,
+        32,
+        34
+      ],
+      "followup_user_index": 31,
+      "other_context_indices": [
+        33
+      ],
+      "signal_type": [
+        "explicit_preference",
+        "praise",
+        "pacing_feedback"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user requested mathematical depth and detail using a named teaching workflow. The assistant began with the exact finite-width setup, chain-rule derivation, normalization, and scalarization, and stopped before the next peel. The user said great and requested the next step; after the next single peel the user again said great and requested the next step.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For an interactive technical lesson, a carefully derived, exact block followed by the next operation can be a useful pace for this user.",
+          "future_trigger": "The user is learning a derivation interactively and asks for depth rather than a finished report.",
+          "response_change": "Establish one concrete object and derive its equations and prefactors before advancing; keep notation stable and let a next-step request control the progression.",
+          "persistence_reason": "The user gives identifiable approval twice immediately after this blockwise treatment.",
+          "scope": "Interactive teaching mode; later requests explicitly demand the entire self-contained calculation at once and should take precedence.",
+          "uncertainty": "The user did not independently specify one block per answer; the pacing preference is inferred from positive reactions to the assistant's chosen structure."
+        }
+      ],
+      "availability_after_index": 33,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        50,
+        61
+      ],
+      "confidence": "medium",
+      "limitations": [
+        "The praise supports the immediately preceding teaching responses; it does not validate all mathematical claims or all instructions in the named skill."
+      ]
+    },
+    {
+      "local_id": "C03-008",
+      "signal_indices": [
+        35
+      ],
+      "context_before_indices": [
+        34
+      ],
+      "initial_user_index": 35,
+      "assistant_answer_indices": [
+        36,
+        38,
+        40,
+        42
+      ],
+      "followup_user_index": 41,
+      "other_context_indices": [
+        37,
+        39
+      ],
+      "signal_type": [
+        "explicit_preference",
+        "methodological_caution",
+        "clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked whether a mean-field average could become an expectation at this stage, but insisted that every term, sum, and index be fully explicit and that moving a sum be justified by checking it has no occurrence in lower groups. The assistant displayed index ownership, distinguished the eligible top-row sum from open lower indices, and discussed expectation versus random-kernel control. Follow-up questions clarified group ownership and whether factors should be delegated to the next peel; the user then said agreed and moved to group 2.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Before rearranging sums or replacing an indexed average, show the complete expression and explicitly account for every occurrence of the index across groups.",
+          "future_trigger": "A derivation moves a summation, applies an averaging limit, or discards an index-dependent factor.",
+          "response_change": "Display all summation ranges and factors, identify which indices remain open in lower groups, and justify the exact sum movement or defer the index accounting to the next stage.",
+          "persistence_reason": "The user emphasizes this as a rule of care, then uses follow-up questions to resolve the ownership issue before agreeing to proceed.",
+          "scope": "Indexed peeling calculations and analogous derivations with shared contraction indices.",
+          "uncertainty": "The exchange is about this mathematical method; the ordinary follow-up questions are not treated as independent evidence of dissatisfaction."
+        }
+      ],
+      "availability_after_index": 35,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "M37 and M39 are scientific clarification questions, included for context rather than promoted to separate personal memories.",
+        "Agreement at M41 is with the local clarification and next-step decision, not a blanket mathematical endorsement."
+      ]
+    },
+    {
+      "local_id": "C03-009",
+      "signal_indices": [
+        50
+      ],
+      "context_before_indices": [
+        42,
+        44,
+        46
+      ],
+      "initial_user_index": 50,
+      "assistant_answer_indices": [
+        51,
+        52,
+        53,
+        54
+      ],
+      "followup_user_index": 56,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_preference",
+        "completion_requirement",
+        "self_check_requirement"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After several incremental teaching steps, the user asked the assistant to finish the last layer, perform any remaining mean-field justification, and output the whole calculation as one fully detailed, self-contained analysis. They asked for a correctness and writing check before output, minimal symbols as previously stated, and remarks at the end about changes to the lemma. The assistant reported completing and adding the derivation. The next user escalated to a multi-agent verification request rather than explicitly accepting the result.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When the user switches from next-step teaching to a complete derivation, consolidate the full setup and all needed justifications instead of continuing to deliver isolated fragments.",
+          "future_trigger": "The user asks to finish the whole analysis or requests one self-contained account after a sequence of lessons.",
+          "response_change": "Complete the remaining stages, reconcile notation and assumptions, check the full derivation before presenting it, and place implications for the general method after the worked calculation.",
+          "persistence_reason": "The request explicitly references earlier notation feedback and distinguishes the complete account from the earlier incremental mode.",
+          "scope": "Full mathematical writeups for the active investigation.",
+          "uncertainty": "This may be a deliverable-specific requirement rather than a standing preference for long answers; short or incremental requests should still be honored."
+        }
+      ],
+      "availability_after_index": 50,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "The subsequent audit request does not by itself prove that the user disliked the preceding answer.",
+        "The assistant's claimed checks and repository update are not verified here."
+      ]
+    },
+    {
+      "local_id": "C03-010",
+      "signal_indices": [
+        56
+      ],
+      "context_before_indices": [
+        54
+      ],
+      "initial_user_index": 56,
+      "assistant_answer_indices": [
+        57,
+        58,
+        59,
+        60
+      ],
+      "followup_user_index": 61,
+      "other_context_indices": [],
+      "signal_type": [
+        "verification_request",
+        "workflow_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user explicitly authorized multiple agents to verify every mathematical step of the prior program execution and report any required changes to the program document. The assistant described independent algebra, probability, and document-claim audits, then reported that concrete algebra agreed while broader theorem and concentration claims needed qualification. The user next asked for a full detailed execution, without giving an independent verdict on the audit.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For a high-confidence audit of a developing method, check both the concrete calculations and the strength of the general claims, preferably with independent checks when the user authorizes them.",
+          "future_trigger": "The user asks to verify a research derivation and determine what its general theory document must change.",
+          "response_change": "Separate algebra/index checks from limiting-probability assumptions and document claim status, and return concrete required amendments rather than only a pass label.",
+          "persistence_reason": "The user explicitly asks for complete verification plus a final report on document changes; this can guide similar research audit requests.",
+          "scope": "This audit request; authorization to use multiple agents and the named model configuration is local, not a permanent model or resource preference.",
+          "uncertainty": "This is partly a one-off verification assignment. No human feedback independently confirms that the proposed audit decomposition was preferred or sufficient."
+        }
+      ],
+      "availability_after_index": 56,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "The named model upgrade is not extracted as a persistent model preference.",
+        "Independent-agent execution and agreement are assistant-reported, not audited in this assignment."
+      ]
+    },
+    {
+      "local_id": "C03-011",
+      "signal_indices": [
+        61
+      ],
+      "context_before_indices": [
+        60
+      ],
+      "initial_user_index": 61,
+      "assistant_answer_indices": [
+        62,
+        63
+      ],
+      "followup_user_index": 65,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_preference",
+        "method_audit_requirement",
+        "scope_constraint"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After the audit report, the user again requested full step-by-step execution of the backward-kernel example, explaining that its purpose was to sharpen and debug the program itself. They expressly forbade skipping steps merely because a result was known by another route, asked for self-contained mathematical depth, and directed that the notes stay out of the main program description with proposed modifications confined to concluding remarks. The assistant produced separate detailed notes.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When a worked example is being used to debug a method, preserve the complete operational trace even if the answer is already known.",
+          "future_trigger": "The user calls an example a test, exercise, audit, or debugging case for a proposed algorithm.",
+          "response_change": "Carry out each prescribed calculation and justify each limit directly within the method; put proposed changes to the method after the execution and keep separate notes separate when requested.",
+          "persistence_reason": "The user states the underlying reason for exhaustive detail: the execution is evidence about the procedure, not just a route to a numerical or symbolic result.",
+          "scope": "Method-development case studies, especially this peeling program; later consolidation is allowed when expressly requested.",
+          "uncertainty": "The instruction to keep this writeup outside the main description applies to this stage and should not be inflated into a permanent file-placement rule."
+        }
+      ],
+      "availability_after_index": 61,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        80
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The subsequent scientific request is not an explicit evaluation of the detailed notes."
+      ]
+    },
+    {
+      "local_id": "C03-012",
+      "signal_indices": [
+        75
+      ],
+      "context_before_indices": [
+        73
+      ],
+      "initial_user_index": 75,
+      "assistant_answer_indices": [
+        76,
+        77,
+        78
+      ],
+      "followup_user_index": 80,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_preference",
+        "dual_audit_requirement"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "For a two-step extension, the user insisted on strict execution of the peeling technique rather than intuitive alternatives, asked that a possibly new linear term be checked rather than assumed, and required audits of both mathematical correctness and procedural compliance before the full notes were output. The assistant reported checks and produced a two-step calculation; a later consolidation response itself qualified the nonlinear construction as formal.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "A successful research-method execution should be audited on two axes: mathematical validity and adherence to the requested procedure.",
+          "future_trigger": "Extending a previously audited method to a new case where a familiar shortcut or expected cancellation is tempting.",
+          "response_change": "Verify requested potentially vanishing terms explicitly, audit the actual operation sequence, and distinguish unresolved formal steps before presenting the calculation as complete.",
+          "persistence_reason": "The user explicitly says both audit criteria must pass and rejects intuitive substitutions, giving a reusable standard for this method-development work.",
+          "scope": "The two-step peeling exercise and closely similar method audits; this does not imply exhaustive audit before every casual response.",
+          "uncertainty": "No immediate human response confirms all audits passed. The later assistant qualification means its reported success cannot be used as proof of a completed nonlinear theorem."
+        }
+      ],
+      "availability_after_index": 75,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        85,
+        86
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The record preserves the later assistant qualification of its own claim status; scientific validity is not independently reviewed."
+      ]
+    },
+    {
+      "local_id": "C03-013",
+      "signal_indices": [
+        80
+      ],
+      "context_before_indices": [
+        68,
+        73,
+        78
+      ],
+      "initial_user_index": 80,
+      "assistant_answer_indices": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "followup_user_index": 87,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_preference",
+        "consolidation_requirement"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked to consolidate the backward-kernel, one-step, and two-step results into one case study, repeatedly specifying that all low-level reasoning should remain, with the complete setup and clear self-contained writing. The assistant reported producing a companion case study and explicitly qualifying formal versus verified portions. The next user requested a PDF for travel.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When consolidating earlier research work for this user, retain the low-level reasoning and setup that make the result independently readable instead of compressing it to a formula summary.",
+          "future_trigger": "Combining several earlier derivations or case studies into a maintained report.",
+          "response_change": "Reconcile the setup and notation, preserve the detailed operation-level arguments and qualifications, and use cross-references to eliminate duplication without erasing unique reasoning.",
+          "persistence_reason": "The user explicitly distinguishes consolidation from losing detailed execution, and later organizational requests continue to protect unique mathematical content.",
+          "scope": "Substantive research consolidation; repetition and layout waste can still be removed.",
+          "uncertainty": "The exact three-part case study is a requested deliverable, not a personal preference; the candidate lesson is the preservation standard during consolidation."
+        }
+      ],
+      "availability_after_index": 80,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "No human assessment directly confirms the reported case study met the requirement."
+      ]
+    },
+    {
+      "local_id": "C03-014",
+      "signal_indices": [
+        87,
+        100
+      ],
+      "context_before_indices": [
+        86
+      ],
+      "initial_user_index": 87,
+      "assistant_answer_indices": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        101,
+        102,
+        103,
+        104
+      ],
+      "followup_user_index": 100,
+      "other_context_indices": [],
+      "signal_type": [
+        "frustration",
+        "correction",
+        "layout_preference",
+        "temporary_deadline"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user needed a readable, substantive, self-contained PDF quickly before a flight. The assistant reported a 95-page compendium made from a guide plus complete existing documents. The user objected to the page count, empty material, bullet points and empty pages, and asked for compression without removing actual mathematics. The assistant then reported a 49-page compact rebuild and content-preservation checks.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Make research PDFs compact through substantive editing and restrained typesetting; avoid bullet-heavy whitespace, decorative dividers, and empty pages while preserving mathematical content.",
+          "future_trigger": "Preparing an offline research report or converting substantial notes into PDF.",
+          "response_change": "Use dense readable prose, compact headings and equation spacing, eliminate duplicative front matter and forced page breaks, then verify unique equations and derivations survive.",
+          "persistence_reason": "The user gives strong direct feedback on the artifact's layout and explicitly states the tradeoff: fewer pages without losing actual mathematics.",
+          "scope": "Long research reports; this does not establish a universal page target or preference for tiny typography.",
+          "uncertainty": "The assistant's claimed 95-to-49-page reduction and no-loss checks were not independently inspected. The flight deadline was temporary and is not a standing speed preference."
+        }
+      ],
+      "availability_after_index": 100,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "The original PDF was not opened; its defects are evidenced by the user's complaint.",
+        "The urgent 10-minute target applies to the travel circumstance, not all later scientific work."
+      ]
+    },
+    {
+      "local_id": "C03-015",
+      "signal_indices": [
+        111,
+        117
+      ],
+      "context_before_indices": [
+        110
+      ],
+      "initial_user_index": 111,
+      "assistant_answer_indices": [
+        112,
+        113,
+        114,
+        115,
+        116,
+        118,
+        120
+      ],
+      "followup_user_index": 117,
+      "other_context_indices": [
+        119
+      ],
+      "signal_type": [
+        "explicit_preference",
+        "organization_concern",
+        "clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After an inventory of several overlapping documents, the user said fragmentation was getting out of hand and requested a careful content review and advice on merging. The assistant proposed canonical theory and case-study sources with one report. The user then questioned whether LaTeX would be retained and asked for a nice, principled structure that did not overcomplicate things. Further discussion distinguished current reports from archival material, and the user later explicitly accepted the restructuring plan.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Keep research-document organization simple and principled, with clear source roles and fewer overlapping maintained versions.",
+          "future_trigger": "An investigation has accumulated several reports, notes, wrappers, and duplicate exports.",
+          "response_change": "Review detailed overlaps before reorganizing; propose a small set of authoritative sources and a reproducible current report, retire redundant maintained copies, and explain each remaining file's role.",
+          "persistence_reason": "The user identifies fragmentation as a problem and explicitly requests simplicity without overengineering, then adopts the plan.",
+          "scope": "Research-document maintenance; the specific two-source architecture is local to this project rather than a universal file-count rule.",
+          "uncertainty": "The user asked whether everything should merge into one file, not that one file was mandatory. The assistant's exact architecture becomes locally adopted only at M127."
+        },
+        {
+          "lesson": "Preserve the editable LaTeX/build entry point when retaining a current PDF, while avoiding duplicated mathematical prose across formats.",
+          "future_trigger": "Proposing cleanup of scientific Markdown, TeX, and PDF artifacts.",
+          "response_change": "Explain how the PDF is reproducibly rebuilt and retain the necessary editable wrapper/build source with the current report.",
+          "persistence_reason": "The user specifically challenges the apparent loss of LaTeX and asks whether it should be kept.",
+          "scope": "Current maintained scientific reports; archival or obsolete TeX/PDF snapshots can be handled separately.",
+          "uncertainty": "The user's later archive question is a request for justification, not clear evidence that all current TeX and PDFs must live in an archive."
+        }
+      ],
+      "availability_after_index": 117,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        127
+      ],
+      "confidence": "high",
+      "limitations": [
+        "This record does not attribute the assistant's proposed exact folder layout or all cleanup choices to the user before M127."
+      ]
+    },
+    {
+      "local_id": "C03-016",
+      "signal_indices": [
+        121,
+        124
+      ],
+      "context_before_indices": [
+        118,
+        119,
+        120
+      ],
+      "initial_user_index": 121,
+      "assistant_answer_indices": [
+        122,
+        123,
+        125,
+        126
+      ],
+      "followup_user_index": 124,
+      "other_context_indices": [],
+      "signal_type": [
+        "confusion",
+        "repeated_clarification",
+        "content_preservation_concern"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user questioned what a supposedly wrapper-only TeX file would actually contain and how Markdown could become a typeset PDF. After the assistant explained a current/proposed build pipeline, the user separately asked where the existing 49-page TeX content would go. The assistant responded with a section-to-destination migration map and a proposed preservation checklist.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "A restructuring proposal should explain the actual build mechanism and account for existing content concretely, rather than relying on abstract source-role labels.",
+          "future_trigger": "Proposing to replace a content-bearing report with canonical source files and a presentation wrapper.",
+          "response_change": "Distinguish what works now from what is proposed, show the transformation pipeline, and map the old report's unique prose and formulas to explicit destinations before removal.",
+          "persistence_reason": "The user follows an abstract organization recommendation with two concrete clarification requests about mechanism and content fate.",
+          "scope": "Documentation/build migrations and similar proposals that could appear to discard an existing artifact.",
+          "uncertainty": "These are local clarification questions, not evidence that the user generally distrusts Markdown or dislikes wrappers; the reusable lesson is to make the migration reviewable."
+        }
+      ],
+      "availability_after_index": 124,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        127
+      ],
+      "confidence": "medium",
+      "limitations": [
+        "No underlying build scripts or report contents were read; the mechanism and mapping are assistant-described."
+      ]
+    },
+    {
+      "local_id": "C03-017",
+      "signal_indices": [
+        127
+      ],
+      "context_before_indices": [
+        126
+      ],
+      "initial_user_index": 127,
+      "assistant_answer_indices": [
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141
+      ],
+      "followup_user_index": 143,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_preference",
+        "migration_safeguard",
+        "iterative_audit_requirement"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user accepted the restructuring plan and required a frozen backup of all files and reports before changes, incremental comparison against the originals to ensure no nonduplicate content was removed, and a rigorous final audit with further revisions until complete. The assistant reported taking a checksum snapshot, restoring a distinct idea caught by an audit, rebuilding, and leaving the result uncommitted. The next user asked whether it had been pushed.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For a substantive research-document restructuring, establish a frozen baseline before editing and prove that unique content survives through incremental comparison and a final audit.",
+          "future_trigger": "Merging or retiring overlapping mathematical documents, reports, and build sources.",
+          "response_change": "Take and verify a complete snapshot first, maintain a source-to-destination content map, compare equations and unique reasoning during the migration, and iterate on final audit findings before declaring completion.",
+          "persistence_reason": "The user specifies a general safeguard sequence and explicitly requires revisions until the job is truly done.",
+          "scope": "Potentially lossy scientific-document migrations; routine small reversible edits need not incur the same backup overhead.",
+          "uncertainty": "The backup and audit requirements were authorized for this large restructuring. Do not infer a permanent requirement to copy an entire repository for every edit."
+        }
+      ],
+      "availability_after_index": 127,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "All backup checks, audit passes, restored omissions, and build results are assistant reports; this extraction does not certify them.",
+        "The follow-up push-status question is not dissatisfaction with the mathematical migration."
+      ]
+    },
+    {
+      "local_id": "C03-018",
+      "signal_indices": [
+        143,
+        146
+      ],
+      "context_before_indices": [
+        141
+      ],
+      "initial_user_index": 143,
+      "assistant_answer_indices": [
+        144,
+        145,
+        147,
+        148,
+        149
+      ],
+      "followup_user_index": 146,
+      "other_context_indices": [],
+      "signal_type": [
+        "delivery_expectation",
+        "clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After the restructuring was reported complete but left uncommitted, the user asked whether it had been pushed to the project Git repository, specifically distinguishing that from work branches. The assistant said the current restructuring existed only locally and that the older pushed work branch lacked it. The user then instructed it to push all changes, and the assistant reported committing and pushing to origin/main with matching local and remote states.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When discussing whether project work is published to Git, distinguish local edits, a pushed task branch, and the project's requested remote branch explicitly.",
+          "future_trigger": "Reporting delivery status of repository work or responding to whether recent changes are pushed.",
+          "response_change": "State the actual branch and remote status, identify any work that remains local, and verify the requested remote contains the latest result after a specifically authorized push.",
+          "persistence_reason": "The user expressly distinguishes the project repository delivery from work-branch existence, exposing a potential misunderstanding worth preventing.",
+          "scope": "Git status and authorized publication for this project. This is not blanket authorization to push future changes or always commit directly to main.",
+          "uncertainty": "The phrasing may concern only the current delivery. A standing preference to bypass branches would overgeneralize this interaction."
+        }
+      ],
+      "availability_after_index": 146,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "Push success and clean status are assistant-reported.",
+        "M146 is the specific authorization for the push; no future push permission is inferred."
+      ]
+    },
+    {
+      "local_id": "C03-019",
+      "signal_indices": [
+        151
+      ],
+      "context_before_indices": [
+        149
+      ],
+      "initial_user_index": 151,
+      "assistant_answer_indices": [
+        152,
+        153,
+        154,
+        155
+      ],
+      "followup_user_index": null,
+      "other_context_indices": [],
+      "signal_type": [
+        "scope_constraint",
+        "exploratory_mode"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked about the feasibility and generality of expressing the mathematical procedure as a compiler, explicitly said this was exploratory and not an implementation request, and grounded the question in the existing case studies and theory. The assistant treated it as a read-only feasibility audit with separate formal, certified, and compact-compiler claims. No subsequent user reaction is present.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Respect an explicitly exploratory research question as a request for feasibility analysis, rather than automatically turning it into implementation work.",
+          "future_trigger": "The user asks whether a proposed tool or theory could exist and expressly says they are not asking to implement it.",
+          "response_change": "Analyze feasibility, required assumptions, scope, unresolved obligations, and concrete conceptual bottlenecks; avoid creating or modifying an implementation without a later request.",
+          "persistence_reason": "The user explicitly states the intended work mode, which could recur in exploratory research collaboration.",
+          "scope": "Questions that clearly mark exploration rather than execution; a later implementation instruction supersedes this boundary.",
+          "uncertainty": "This may be a one-off scope clarification. It does not imply the user generally prefers discussion over action."
+        }
+      ],
+      "availability_after_index": 151,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "No later human reaction assesses the feasibility answer.",
+        "The compiler specification itself is a requested scientific object, not extracted as a personal preference."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "sample": "C16",
+  "packet_sha256": "05b9e0a565a4447e9a11740d5bfa2d9e2ba5318793e6f15c1fc8266d1777bf45",
+  "extractor_role": "coordinator",
+  "coverage": {
+    "read_pages": [
+      1,
+      2
+    ],
+    "substantive_user_indices": [
+      2,
+      7,
+      15,
+      17,
+      21,
+      24,
+      28
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      18,
+      19,
+      20,
+      22,
+      23,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "Coordinator extraction with prior audit context; not a blind independent review.",
+      "Initial combined read was truncated; C16 page2 and all C10 pages were fully reread in separate bounded outputs. C16 page1 was complete in the initial output.",
+      "Referenced attachments and other sources were not fetched. Scientific results, review verdicts and operational success claims remain historical interaction evidence only."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C16-001",
+      "signal_indices": [
+        15
+      ],
+      "context_before_indices": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "initial_user_index": 7,
+      "assistant_answer_indices": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "followup_user_index": 15,
+      "other_context_indices": [
+        16
+      ],
+      "signal_type": [
+        "decision_clarification"
+      ],
+      "signal_attribution": "direct human request, clarification or approval; quoted assistant material is not treated as independent human evidence",
+      "interaction_summary": "After a detailed reconstruction of a partially inaccessible research thread, the user asked whether the latest work suggested an impending breakthrough or was mostly circling and stuck.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Connect research-status reporting to whether a central bottleneck has actually moved.",
+          "future_trigger": "The user asks for the current state or significance of a long research effort.",
+          "response_change": "State what was newly closed, what remains decisive and why that changes the progress assessment, rather than relying only on an inventory of lemmas or assignments.",
+          "persistence_reason": "The user explicitly asked for the decision-relevant implication of a status reconstruction.",
+          "scope": "Research supervision/status questions; do not infer imminent success from activity.",
+          "uncertainty": "This is an additional assessment question rather than explicit criticism of the reconstruction. The unavailable latest reply and verdicts limit conclusions."
+        }
+      ],
+      "availability_after_index": 15,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": [
+        "This is an additional assessment question rather than explicit criticism of the reconstruction. The unavailable latest reply and verdicts limit conclusions."
+      ]
+    },
+    {
+      "local_id": "C16-002",
+      "signal_indices": [
+        21,
+        24
+      ],
+      "context_before_indices": [
+        7,
+        14,
+        15,
+        16
+      ],
+      "initial_user_index": 17,
+      "assistant_answer_indices": [
+        18,
+        19,
+        20
+      ],
+      "followup_user_index": 21,
+      "other_context_indices": [
+        22,
+        23,
+        25,
+        26,
+        27
+      ],
+      "signal_type": [
+        "scope_clarification"
+      ],
+      "signal_attribution": "direct human request, clarification or approval; quoted assistant material is not treated as independent human evidence",
+      "interaction_summary": "The user interpreted partial two-input results as a complete theorem for every fixed angle with angle-specific activations, then repeated the question with a deeper-reading request. The assistant distinguished finite-width optimization, the full joint theorem, and pointwise versus universal activation quantifiers, while correcting which agent results were actually complete.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When explaining what research results imply, map the user paraphrase to the exact conclusion and quantifier level before discussing a stronger remaining goal.",
+          "future_trigger": "The user asks whether current evidence already gives a relaxed or pointwise version of a desired theorem.",
+          "response_change": "Separate which component is proved, which remains open and which constants or design choices may depend on the data; verify final artifacts instead of treating assignments as completed results.",
+          "persistence_reason": "The repeated interpretation question shows a concrete ambiguity in translating a partial result into the overall claim.",
+          "scope": "Logical scope and state reconciliation; no historical activation or theorem claim is accepted as current truth.",
+          "uncertainty": "The repetition may reflect missing source access rather than a stable communication preference. Scientific correctness and attachment contents were not checked; retain as uncertain."
+        }
+      ],
+      "availability_after_index": 24,
+      "duplicate_or_revision_indices": [
+        24
+      ],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": [
+        "The repetition may reflect missing source access rather than a stable communication preference. Scientific correctness and attachment contents were not checked; retain as uncertain."
+      ]
+    },
+    {
+      "local_id": "C16-003",
+      "signal_indices": [
+        28
+      ],
+      "context_before_indices": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "initial_user_index": 28,
+      "assistant_answer_indices": [
+        29,
+        30,
+        31
+      ],
+      "followup_user_index": null,
+      "other_context_indices": [],
+      "signal_type": [
+        "method_interest"
+      ],
+      "signal_attribution": "direct human request, clarification or approval; quoted assistant material is not treated as independent human evidence",
+      "interaction_summary": "The user asked to recover the most comprehensive and thorough past prompt for checking a standalone proof. The assistant returned a full-document adversarial audit prompt and distinguished the strongest single prompt from the complementary full audit suite.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "The requested comprehensive proof-audit specification may be a useful reusable workflow asset rather than a theorem-specific task fact.",
+          "future_trigger": "The user later asks for similarly thorough checking of a substantial proof.",
+          "response_change": "Recover or construct a complete-scope audit specification with isolated inputs, exact obligations and honest gap reporting, while distinguishing one review from a campaign.",
+          "persistence_reason": "The human explicitly sought the prior audit method by its thoroughness, making later reuse plausible.",
+          "scope": "Proof-review workflow examples; no fixed number of reviewers or universal protocol is endorsed.",
+          "uncertainty": "The user asked to retrieve a prompt and did not explicitly approve its details afterward. This is weak evidence of a durable preference and does not authorize future reviews by itself."
+        }
+      ],
+      "availability_after_index": 28,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": [
+        "The user asked to retrieve a prompt and did not explicitly approve its details afterward. This is weak evidence of a durable preference and does not authorize future reviews by itself."
+      ]
+    }
+  ]
+}

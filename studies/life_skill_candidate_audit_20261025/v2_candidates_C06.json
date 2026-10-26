@@ -1,0 +1,832 @@
+{
+  "sample": "C06",
+  "packet_sha256": "68a92d454fb1656ec816e2d5697a89a52591f260a7827eb70d1f5c780c4f52d5",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "substantive_user_indices": [
+      2,
+      16,
+      21,
+      23,
+      36,
+      45,
+      55,
+      96,
+      99,
+      102,
+      120,
+      134,
+      148,
+      155,
+      171,
+      180
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      17,
+      18,
+      19,
+      20,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      56,
+      57,
+      58,
+      59,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      97,
+      98,
+      100,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      181,
+      182,
+      183
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "Automatic setup bodies M1, M15, M60, M101, M103, M104, and M147 were excluded by the supplied reading view and not used as behavioral evidence.",
+      "All ten pages were read. A combined output truncated part of page 8; page 8 was reread alone in full. Each reading-page hash was checked against page_manifest.json.",
+      "Only the assigned packet, manifest, and reading pages plus the extraction instructions were accessed. Attachments, linked research sources, other chats, and study history were not opened.",
+      "Scientific claims, reported tests, repository states, and claimed execution success are historical evidence only and were not independently verified.",
+      "M36, M45, and M180 are agent-originated delegation wrappers, not automatically direct human feedback. Candidate records from M36 and M45 preserve this attribution uncertainty; the routine M180 source-map request was not converted into a personal preference.",
+      "One-off experiment parameters, the specific push approval, ordinary next-step requests, and assistant self-assessments were not treated as durable user preferences merely because they occur."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C06-001",
+      "signal_indices": [
+        2
+      ],
+      "context_before_indices": [],
+      "initial_user_index": 2,
+      "assistant_answer_indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "followup_user_index": 16,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_continuity_request"
+      ],
+      "signal_attribution": "Direct human request.",
+      "interaction_summary": "The user asked this thread to become a near mirror of a named existing research chat by asking the source chat for a comprehensive, detailed compactification sufficient to resume its work. The assistant reported locating the exact unsuffixed chat, obtaining a full transfer, repairing truncation/readability issues, and preserving evidence caveats. The next human request asked for more exact details and takeover of a particular paused experiment.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For a requested research-chat continuation, aim for a faithful, detailed working-state transfer and obtain it from the source chat rather than relying on a shallow topical summary.",
+          "future_trigger": "The user asks to mirror, take over, or resume a named long-running research chat.",
+          "response_change": "Identify the exact source chat, obtain a self-contained continuation brief that includes decisions and unfinished work, and verify that the complete brief was actually ingested before claiming readiness to resume.",
+          "persistence_reason": "The user explicitly connects the depth and completeness of the transfer to being able to continue the work, suggesting a reusable continuity requirement for future handoffs.",
+          "scope": "Multi-chat research continuation; this does not establish a preferred length for ordinary answers.",
+          "uncertainty": "This is one requested handoff deliverable rather than an explicit standing policy. The assistant implementation and its claimed completeness have not been independently verified."
+        }
+      ],
+      "availability_after_index": 2,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": [
+        "No preceding substantive context exists in this packet.",
+        "The next user request continues the takeover; it is not an explicit evaluation of transfer quality.",
+        "The external source chat and its handoff were not independently accessed."
+      ]
+    },
+    {
+      "local_id": "C06-002",
+      "signal_indices": [
+        16,
+        21,
+        23
+      ],
+      "context_before_indices": [
+        2,
+        14
+      ],
+      "initial_user_index": 16,
+      "assistant_answer_indices": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "followup_user_index": 21,
+      "other_context_indices": [
+        22,
+        24,
+        25,
+        26
+      ],
+      "signal_type": [
+        "correction",
+        "repeated_clarification",
+        "explicit_continuity_preference"
+      ],
+      "signal_attribution": "Direct human request and corrections. M16 also contains pasted historical material; the embedded pause language is not a separate current human instruction.",
+      "interaction_summary": "The user requested takeover of the FP64 experiment and authorized inquiries to the original thread, while pasting earlier material that ended with a request to pause processes. The assistant began a pause audit. The user corrected this: there was nothing to pause, the pasted text was for completeness, and the desired action was the FP64 experiment. After the assistant proposed qualification steps, the user clarified again that it should basically resume what had been paused and ask the other thread whenever in doubt. The assistant then described reconstructing the exact prior state.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Distinguish the current request from commands embedded in pasted historical context; completeness of a paste does not make every old instruction active.",
+          "future_trigger": "A takeover request includes a pasted prior exchange, especially one ending in an operational command.",
+          "response_change": "Read the user-authored framing first and pursue its active objective; treat historical stop/pause commands as context unless the framing adopts them.",
+          "persistence_reason": "The user explicitly corrected an action caused by misreading pasted history, a mistake that could recur in future handoffs.",
+          "scope": "Pasted-chat and handoff interpretation. It does not imply ignoring a genuinely current pause request.",
+          "uncertainty": "The historical request is unusually mixed with the paste, so ambiguity was real. The lesson concerns attribution, not a general presumption that pause instructions are stale."
+        },
+        {
+          "lesson": "When asked to resume paused work, recover and continue its actual state; use the originating thread to resolve uncertainty instead of replacing the task with a fresh redesign.",
+          "future_trigger": "The user asks to take over a paused research experiment and identifies an available originating thread.",
+          "response_change": "Recover the prior route decisions, artifacts, and next concrete step from that thread, then continue; inquire there when unsure what the paused work meant.",
+          "persistence_reason": "The user repeats the continuation requirement and explicitly names source-thread inquiry as the way to resolve doubt.",
+          "scope": "Authorized cross-chat continuation of the same task. It is not general authorization to message unrelated chats.",
+          "uncertainty": "The record does not show that every new safeguard or qualification was unwanted; later delegated messages address that more explicitly, with uncertain human attribution."
+        }
+      ],
+      "availability_after_index": 23,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        23
+      ],
+      "confidence": "high",
+      "limitations": [
+        "M22 and M24-M26 are later assistant replies and are therefore listed as other context rather than answers before the first correction.",
+        "No independent operational verification was performed."
+      ]
+    },
+    {
+      "local_id": "C06-003",
+      "signal_indices": [
+        36
+      ],
+      "context_before_indices": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "initial_user_index": 36,
+      "assistant_answer_indices": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "followup_user_index": null,
+      "other_context_indices": [],
+      "signal_type": [
+        "delegated_execution_priority",
+        "scope_correction"
+      ],
+      "signal_attribution": "Agent-originated codex_delegation wrapper. Its text says the user explicitly directed this, but the original human instruction is not present in the allowed packet.",
+      "interaction_summary": "After many assistant updates about additional hostile audits and failure-path safeguards, a delegated message instructed it to stop experimental-design, auditing, and failure-bookkeeping work, freeze the current tested implementation, and immediately run the bounded preflight and A-to-M-to-V experiment. The assistant acknowledged stopping refinement and subsequently reported numerical results.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Once a bounded experimental implementation is tested and the user directs execution, avoid repeatedly expanding protocol safeguards or waiting for another audit before producing the requested numbers.",
+          "future_trigger": "A numerical experiment has a tested implementation and fixed gates, but the conversation is accumulating more audit and bookkeeping iterations without a launch.",
+          "response_change": "Freeze the current adequate snapshot and execute the already bounded path; stop for actual runtime failures or scientific gate failures rather than inventing another protocol-refinement phase.",
+          "persistence_reason": "The message gives an explicit process correction aimed at a recognizable failure mode: excessive governance delaying the scientific deliverable.",
+          "scope": "This particular ready-to-run bounded experiment. It does not waive necessary checks universally or establish permanent permission to skip audits.",
+          "uncertainty": "The instruction is relayed by another agent, so its wording and durable human endorsement are unconfirmed. The assistant report of success is not independent validation of the lesson."
+        }
+      ],
+      "availability_after_index": 36,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": [
+        "No direct human reaction to this precise instruction or its execution is available.",
+        "The next delegated message is a new experiment request, not an independent human evaluation."
+      ]
+    },
+    {
+      "local_id": "C06-004",
+      "signal_indices": [
+        45
+      ],
+      "context_before_indices": [
+        43,
+        44
+      ],
+      "initial_user_index": 45,
+      "assistant_answer_indices": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "followup_user_index": 55,
+      "other_context_indices": [],
+      "signal_type": [
+        "delegated_scope_instruction",
+        "execution_priority"
+      ],
+      "signal_attribution": "Agent-originated codex_delegation wrapper. Exact human adoption of its wording is unverified; the subsequent direct human message requests the next width experiment.",
+      "interaction_summary": "A delegated message specified an empirical successive-improvement comparison using already accepted coefficients and the validated FP64 simulator. It insisted on actual error tables and plots, no new coefficient theory or governance infrastructure, and running available one-input configurations immediately rather than delaying them for optional two-input engineering. The assistant reported completing that comparison. The next human message asked to commit/push it and repeat at a larger width.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For an empirical comparison with established theoretical ingredients, reuse the accepted inventory and existing simulation machinery and prioritize the requested numerical comparison over reopening theory or protocol design.",
+          "future_trigger": "The user asks to compare existing approximation levels against a neural reference, and all necessary coefficients and simulation tools already exist.",
+          "response_change": "Run and analyze the comparison with the available inventory; put the actual nodewise and aggregate errors and plots in the deliverable rather than another proposal or coefficient derivation.",
+          "persistence_reason": "The instruction distinguishes the scientific output from process expansion and supplies a concrete way to finish promptly.",
+          "scope": "Empirical validation using already accepted ingredients; it is not a permanent prohibition on new theory or a fixed choice of width.",
+          "uncertainty": "This is a delegated task instruction without original human wording. It may be narrowly corrective of the preceding delay rather than a general preference."
+        },
+        {
+          "lesson": "Do not hold runnable core configurations hostage to engineering an optional branch when the request explicitly allows partial coverage.",
+          "future_trigger": "Some requested configurations are immediately runnable while an optional extension requires new simulator work.",
+          "response_change": "Launch the runnable core first, include optional cases only if the adaptation is minimal, and state any excluded scope in the result.",
+          "persistence_reason": "This changes a transferable scheduling decision before any future feedback: delivering available evidence while containing optional engineering.",
+          "scope": "Only where the task allows the optional branch to be deferred; it is not permission to omit a required configuration.",
+          "uncertainty": "The particular optional two-input cases are task-specific, and there is no direct human reaction to their exclusion."
+        }
+      ],
+      "availability_after_index": 45,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        55
+      ],
+      "confidence": "low",
+      "limitations": [
+        "M55 is an ordinary next-step request, not proof that every choice in M45 was preferred.",
+        "The larger-width request in M55 explicitly supersedes the earlier width-only cap for the successor stage.",
+        "Scientific results and execution claims were not independently verified."
+      ]
+    },
+    {
+      "local_id": "C06-005",
+      "signal_indices": [
+        99
+      ],
+      "context_before_indices": [
+        54,
+        95
+      ],
+      "initial_user_index": 99,
+      "assistant_answer_indices": [
+        100
+      ],
+      "followup_user_index": null,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_visual_presentation_request"
+      ],
+      "signal_attribution": "Direct human request.",
+      "interaction_summary": "After the larger-width result was reported as a table and report link, the user asked for plots similar to the earlier smaller-width experiment, or to be shown the plots if they already existed. The assistant responded with the existing proxy-curve, aggregate-error, and width-comparison images inline.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When reporting a successor numerical experiment, show its available comparison plots in the conversation using the same visual form as the earlier run.",
+          "future_trigger": "A result follows a similar earlier experiment whose plots were shown, and figures for the new run already exist.",
+          "response_change": "Include the existing curve/error/comparison images with the result instead of making the user request their display separately.",
+          "persistence_reason": "The user refers to the earlier plotting style and explicitly asks to see existing plots, suggesting continuity of visual presentation matters across repeated experiments.",
+          "scope": "Comparative numerical-result reporting; not a preference for visuals in every answer.",
+          "uncertainty": "This may be a one-time missing deliverable rather than a durable personal preference. There is no subsequent human evaluation of the displayed images."
+        }
+      ],
+      "availability_after_index": 99,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "No followup human reaction to the images is present; the next substantive human message starts a different research objective."
+      ]
+    },
+    {
+      "local_id": "C06-006",
+      "signal_indices": [
+        102
+      ],
+      "context_before_indices": [
+        54,
+        95,
+        100
+      ],
+      "initial_user_index": 102,
+      "assistant_answer_indices": [
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "followup_user_index": 120,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_research_workflow_preference",
+        "emphatic_instruction",
+        "strategy_constraint"
+      ],
+      "signal_attribution": "Direct human request.",
+      "interaction_summary": "The user commissioned a sustained conjecture-resolution effort and gave detailed supervisory guidance: genuinely diverse strategies, self-contained isolated subagent assignments, iterations between theory and surgical experiments, and avoidance of work whose best possible outcome is another favorable finite-moment data point. The user allowed exploring weaker or stronger versions before locking a target, suggested exploratory and rigorous-proof workflows in sequence, and emphasized a complete theoretical resolution. The assistant launched multiple routes and reported a block-metric counterexample. The user next called its frozen-layer aspect weird and requested a nondegenerate extension. Later direct requests explicitly authorized additional finite-order computations.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For a hard research-resolution program, make strategy diversity real by launching independent routes from self-contained problem statements rather than letting all attempts inherit one favored approach.",
+          "future_trigger": "The user delegates supervision of an open conjecture or another research problem where several plausible proof mechanisms compete.",
+          "response_change": "Assign structurally different theoretical and experimental routes in isolation, give each the necessary setup and broad objective, and use the supervisor to compare and iterate their findings.",
+          "persistence_reason": "The user explains this as a general way to improve the chance of success and stresses the supervisory responsibility, beyond the particular conjecture.",
+          "scope": "Open-ended supervised research with authorized subagents; it is not a demand for multiple agents on routine tasks.",
+          "uncertainty": "The exact number and kinds of routes are left to judgment; diversity does not itself establish independence or correctness."
+        },
+        {
+          "lesson": "Choose research computations for their ability to discriminate a mechanism or certify a counterexample, and do not substitute repeated supportive finite-order evidence for the all-order theorem being sought.",
+          "future_trigger": "A conjecture already has substantial empirical or finite-moment support and the requested objective is a complete resolution.",
+          "response_change": "Before extending an experiment or symbolic calculation, identify how either outcome could advance a general proof or decisive disproof; redirect routes whose ceiling is merely another favorable point.",
+          "persistence_reason": "The user repeatedly spells out the failure mode and the reason it cannot meet the goal, making this more than a request for one particular experiment.",
+          "scope": "The conjecture-resolution phase. Later M134 and M148 explicitly ask for higher-order finite calculations, so this is not a blanket ban on collecting moments.",
+          "uncertainty": "The user allows surgical calculations with strategic purpose, and later requests show that the preferred evidence standard depends on the active phase."
+        },
+        {
+          "lesson": "Separate exploratory target selection from rigorous resolution, and do not claim that a finite-data success completes a theorem-level objective.",
+          "future_trigger": "Several versions or strengths of a conjecture are available, and a research effort is moving from exploration toward a claimed solution.",
+          "response_change": "Use exploratory work to choose a tractable, substantive target; then freeze its statement and require a complete proof or exact counterexample, reporting the unresolved related versions clearly.",
+          "persistence_reason": "The user explicitly authorizes flexibility about theorem strength while repeatedly insisting that the selected target actually be resolved.",
+          "scope": "This sustained research objective; it does not authorize unbounded computation indefinitely or make a broader counterexample an answer to every narrower question.",
+          "uncertainty": "The next human message asks to strengthen a degenerate counterexample, showing that formal target validity alone may not meet the desired substantive value."
+        }
+      ],
+      "availability_after_index": 102,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        120,
+        134,
+        148
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The assistant claimed a theoretical resolution, but its correctness and choice of target are not independently assessed here.",
+        "The user later accepts finite-order extensions as explicit new work, which qualifies any inferred global aversion to additional data points."
+      ]
+    },
+    {
+      "local_id": "C06-007",
+      "signal_indices": [
+        120
+      ],
+      "context_before_indices": [
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "initial_user_index": 120,
+      "assistant_answer_indices": [
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133
+      ],
+      "followup_user_index": 134,
+      "other_context_indices": [],
+      "signal_type": [
+        "qualified_interest",
+        "substantive_counterexample_correction",
+        "exactness_requirement"
+      ],
+      "signal_attribution": "Direct human reaction and request.",
+      "interaction_summary": "The user found the boundary counterexample interesting but called it a weird construction because it freezes layers. They requested a more substantial strictly positive-learning-rate extension: derive the exact parameter-dependent fixed-order jet and determinant, and certify a rational positive interval of violation, with a numerical scan explicitly ruled out. The assistant reported an exact interval certificate. The next user message recognized the computational breakthrough and requested higher derivative extensions.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When a counterexample relies on turning off a meaningful part of a model, look for a certified perturbation into a nondegenerate regime before presenting it as the most substantial resolution.",
+          "future_trigger": "A new disproof works only at a zero learning rate, frozen layer, or another special boundary configuration.",
+          "response_change": "Assess whether the violation persists at fixed nonzero parameter values or on an explicit positive interval, and prioritize that strengthening if feasible.",
+          "persistence_reason": "The user explicitly explains why the degenerate construction is less satisfying and identifies robustness as the substantive improvement.",
+          "scope": "Counterexamples whose scientific relevance depends on all parts remaining active. Boundary counterexamples can still be logically valid.",
+          "uncertainty": "This is a preference for the significance of this result, not a universal rejection of boundary examples."
+        },
+        {
+          "lesson": "For a claimed interval of counterexample parameters, provide an exact whole-interval certificate rather than inferring it from a numerical scan.",
+          "future_trigger": "The desired conclusion quantifies over every parameter value in a nonzero range.",
+          "response_change": "Derive the exact dependence and prove a sign bound over an explicit rational interval, or identify the exact obstruction instead of extrapolating sampled values.",
+          "persistence_reason": "The user states the evidence standard explicitly, and it transfers to future quantified mathematical claims.",
+          "scope": "Exact theorem and interval-certification work; exploratory scans may still be useful before certification.",
+          "uncertainty": "The particular derivative order, interval size, and parameter slice are one-off specifications, not standing preferences."
+        }
+      ],
+      "availability_after_index": 120,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "The reported exact interval and proofs are not independently checked by this audit.",
+        "M134 recognizes the computational capability and opens new work; it does not separately validate every theorem claim."
+      ]
+    },
+    {
+      "local_id": "C06-008",
+      "signal_indices": [
+        134
+      ],
+      "context_before_indices": [
+        133
+      ],
+      "initial_user_index": 134,
+      "assistant_answer_indices": [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "followup_user_index": null,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_conditional_scope",
+        "resource_sensitive_extension"
+      ],
+      "signal_attribution": "Direct human request.",
+      "interaction_summary": "Noticing that the new method made high derivatives cheaper, the user asked for an exact extension to the next order and only then one further order if the first was easy; if the first was already hard, stopping there was acceptable. The assistant described a staged resource check, reported both extensions completed, and explicitly stopped without opening the next order.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Treat optional research extensions as conditional on the observed cost of the preceding stage, rather than treating the largest mentioned target as mandatory.",
+          "future_trigger": "The user asks to push a computation one step further and conditionally another step if it is easy.",
+          "response_change": "Run the first requested stage, assess actual runtime and resource scaling, open the optional stage only when that evidence supports it, and stop at the authorized boundary.",
+          "persistence_reason": "The user gives a reusable decision rule about effort and diminishing returns rather than only asking for a particular output.",
+          "scope": "Cost-sensitive symbolic or numerical extensions. No general runtime threshold is supplied.",
+          "uncertainty": "The stop condition belongs to this campaign; a later explicit request can authorize additional work. The assistant-selected numeric resource gates were not directly specified by the user."
+        }
+      ],
+      "availability_after_index": 134,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "There is no subsequent human reaction explicitly evaluating compliance with the cost condition.",
+        "The next human message requests a different observable and is not treated as evidence that every implementation choice here was preferred."
+      ]
+    },
+    {
+      "local_id": "C06-009",
+      "signal_indices": [
+        148
+      ],
+      "context_before_indices": [
+        146
+      ],
+      "initial_user_index": 148,
+      "assistant_answer_indices": [
+        149,
+        150,
+        151,
+        152,
+        153,
+        154
+      ],
+      "followup_user_index": 155,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_invitation_to_correct",
+        "premise_check_request"
+      ],
+      "signal_attribution": "Direct human request.",
+      "interaction_summary": "The user tentatively believed an existing theory covered hidden-layer RMS evolution, explicitly invited correction, and asked to reuse the computational breakthrough if that theory was present. The assistant first checked scope, distinguished squared RMS from literal RMS and an independent companion from an inherited identity, then reported the calculations. The next human message summarized the results and asked for a comprehensive independent audit.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When the user offers a tentative technical premise and invites correction, verify that the existing theory actually covers the named observable before extending a computation.",
+          "future_trigger": "A research request begins with a belief such as having the required theory already, especially when nearby observables have similar names.",
+          "response_change": "Check the precise observable and transformation, correct any mismatch clearly, and reuse the computational method only within the verified scope.",
+          "persistence_reason": "The user explicitly permits correction rather than seeking agreement, and the distinction can prevent scientifically misleading reuse in future tasks.",
+          "scope": "Technical premise checking and transfers between observables. The specific hidden-layer calculations are task deliverables, not personal preferences.",
+          "uncertainty": "The request may simply express normal scientific caution; no later user feedback specifically endorses the assistant distinction between squared and literal RMS."
+        }
+      ],
+      "availability_after_index": 148,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "The theory and exact computations were not independently validated.",
+        "The followup asks to audit a larger body of claims; it does not prove satisfaction with this particular answer."
+      ]
+    },
+    {
+      "local_id": "C06-010",
+      "signal_indices": [
+        155
+      ],
+      "context_before_indices": [
+        133,
+        146,
+        154
+      ],
+      "initial_user_index": 155,
+      "assistant_answer_indices": [
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170
+      ],
+      "followup_user_index": 171,
+      "other_context_indices": [
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179
+      ],
+      "signal_type": [
+        "explicit_audit_workflow",
+        "authoritative_state_requirement",
+        "recoverability_preference"
+      ],
+      "signal_attribution": "Direct human request, containing a provisional user summary and descriptions of attached side chats. Attachment contents were not available within this reading scope.",
+      "interaction_summary": "The user summarized the recent results and side-chat claims, then asked for everything to be fully digested and independently verified, including the assistant own claims. Only solidified novel results were to be integrated comprehensively into the named top-level research-state document. Before repository cleanup/refactoring, the user required a complete checkpoint commit, followed by cleanup and a second commit so errors would be recoverable. Strategic advice was to follow the audit and cleanup. The assistant reported corrections, integration, a recovery checkpoint, and conservative cleanup; the user interrupted to flag a concurrently committing task.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Treat side-chat summaries and earlier assistant claims as material to reconcile and independently audit before adding them to authoritative research state.",
+          "future_trigger": "The user brings a mixture of their own summary, prior assistant conclusions, and side-chat results and asks to consolidate the research picture.",
+          "response_change": "Check definitions, qualifications, and evidence levels; correct false or overstated claims; integrate all important verified novelty into the maintained top-level account while keeping unverified claims out.",
+          "persistence_reason": "The user emphatically asks both for no false or unaudited leakage and no important omissions, indicating a reusable standard for maintaining research authority.",
+          "scope": "Authorized scientific-state consolidation in the designated project document; it is not permission to promote unrelated findings or write other studies.",
+          "uncertainty": "The exact set of new results and authority path are task-specific. The extractor cannot verify the side-chat claims or the assistant audit."
+        },
+        {
+          "lesson": "Create a complete recovery checkpoint before broad cleanup or refactoring, then commit the cleanup separately so the earlier state remains recoverable.",
+          "future_trigger": "The user authorizes structural cleanup after a substantial body of uncommitted scientific/code work.",
+          "response_change": "Finish and verify the pre-cleanup snapshot, commit it first, perform the cleanup against that checkpoint, and create a separate post-cleanup commit.",
+          "persistence_reason": "The user states the reason explicitly: recovery if refactoring goes wrong. That rationale plausibly persists across future cleanup tasks.",
+          "scope": "Authorized repository cleanup with substantial uncommitted work; it does not grant general permission to commit unrelated changes or delete evidence.",
+          "uncertainty": "The requested complete snapshot depends on coordination with concurrent writers, made explicit in the later M171 warning."
+        }
+      ],
+      "availability_after_index": 155,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        171
+      ],
+      "confidence": "high",
+      "limitations": [
+        "M171 is a later coordination warning; the eventual answer M179 and replies M172-M178 are correctly kept as other context after that followup.",
+        "No attachments, linked studies, or reported scientific proof artifacts were read.",
+        "The final claimed clean repository and test results are historical assistant reports, not verified outcomes of this audit."
+      ]
+    },
+    {
+      "local_id": "C06-011",
+      "signal_indices": [
+        171
+      ],
+      "context_before_indices": [
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170
+      ],
+      "initial_user_index": 171,
+      "assistant_answer_indices": [
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179
+      ],
+      "followup_user_index": null,
+      "other_context_indices": [],
+      "signal_type": [
+        "coordination_warning",
+        "explicit_shared_repository_preference"
+      ],
+      "signal_attribution": "Direct human warning and request.",
+      "interaction_summary": "While this task was checkpointing and cleaning the repository and had observed live producers, the user pointed out another named task was also trying to commit and requested coordination to avoid conflicting commits. The assistant reported contacting the exact task, arranging single-writer ownership and ordering, yielding ownership for its consolidation commit, and then completing the remaining cleanup commit.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Before staging or committing in a checkout used by multiple active tasks, explicitly coordinate Git ownership and commit order with the other task.",
+          "future_trigger": "Another active task shares the repository or is reported to be writing and committing concurrently.",
+          "response_change": "Identify the named task, agree on one Git writer at a time and the relevant path/commit order, and verify the combined result before taking ownership again.",
+          "persistence_reason": "The user specifically warns about conflicting commits in a shared workspace, a condition likely to recur in multi-task repository work.",
+          "scope": "Concurrent tasks sharing a checkout/index. Communication with a different chat still requires authorization; M171 provided it for this named task.",
+          "uncertainty": "The exact handoff arrangement was chosen by the assistant, not specified by the user. The general coordination need is clear, while a particular lock protocol is not established here."
+        }
+      ],
+      "availability_after_index": 171,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "No direct human reaction to the reported coordination outcome is present.",
+        "The following source-map request M180 is agent-originated and is not treated as user praise or confirmation."
+      ]
+    }
+  ]
+}

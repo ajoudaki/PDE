@@ -1,0 +1,355 @@
+{
+  "sample": "C01",
+  "packet_sha256": "9cdbf005e2c939b0ca9ad93e127e6606ac93141848ac80a1f39410b3a4389c8d",
+  "coverage": {
+    "read_pages": [
+      1,
+      2
+    ],
+    "substantive_user_indices": [
+      2,
+      7,
+      11,
+      15,
+      17,
+      22,
+      25
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      16,
+      18,
+      19,
+      20,
+      23,
+      24,
+      26
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "Both reading pages were read fully in separate bounded, nontruncated outputs; message 10 spans the page boundary. Page byte lengths and SHA-256 hashes match the manifest.",
+      "An initial overly broad packet-metadata output was truncated. A subsequent complete compact metadata read supplied all original indices, roles, setup flags and payload hashes; full discussion coverage comes from the two complete page reads.",
+      "Setup messages 1, 6 and 21 are excluded from behavioral evidence.",
+      "The attachment mentioned in message 7 and all linked repository/scientific sources were outside the assigned input scope and were not read. Scientific assertions and assistant execution claims were not independently verified."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C01-001",
+      "signal_indices": [
+        7
+      ],
+      "context_before_indices": [],
+      "initial_user_index": 2,
+      "assistant_answer_indices": [
+        3,
+        4,
+        5
+      ],
+      "followup_user_index": 7,
+      "other_context_indices": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "signal_type": [
+        "correction",
+        "clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked about 'mean field peeling' in the project. After the assistant interpreted that as progressively reducing network structure into causal/PDE closures, the user clarified that they meant the elaborate expectation-calculation technique involving higher derivatives, depth and activation, and pointed to attached example notes. The assistant then identified derivative/Wick calculus and mapped technical notes. The next user turn asked to consolidate that technique, supporting continuation with the clarified subject without establishing approval of every claim in the source map.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "In this project's historical vocabulary, this user's 'mean field peeling' referred to the derivative/Wick expectation calculus, rather than the causal/PDE reduction initially described.",
+          "future_trigger": "The user again asks about 'mean field peeling', or refers to elaborate mean-field expectations involving derivatives, depth and activations in the same project context.",
+          "response_change": "Start from the clarified derivative/Wick-calculus referent and its calculation structure; use any supplied example to disambiguate the intended technique before giving a broad conceptual account.",
+          "persistence_reason": "The user supplied a concrete correction to an informal project term and immediately continued planning a document about that corrected subject, making the referent plausibly reusable.",
+          "scope": "This project's terminology and the described expectation-calculation technique; it does not establish a universal definition of 'peeling'.",
+          "uncertainty": "The attached notes were not available within this audit's allowed reading scope, and the assistant's technical identification is not independently verified. The term may be informal or evolve."
+        }
+      ],
+      "availability_after_index": 7,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "No independent assessment of the linked sources or attachment; user continuation is evidence of subject continuity, not proof that all assistant claims were correct."
+      ]
+    },
+    {
+      "local_id": "C01-002",
+      "signal_indices": [
+        15,
+        17,
+        22
+      ],
+      "context_before_indices": [
+        7,
+        10
+      ],
+      "initial_user_index": 11,
+      "assistant_answer_indices": [
+        12,
+        13,
+        14
+      ],
+      "followup_user_index": 15,
+      "other_context_indices": [
+        16,
+        18,
+        19,
+        20
+      ],
+      "signal_type": [
+        "correction",
+        "frustration",
+        "approval_with_identifiable_target"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user requested a new comprehensive document beginning with a canonical MLP setup. The assistant created a seven-page LaTeX file in the repository root. The user asked whether project structure had been respected, then responded 'oh no' and instructed the assistant to inspect the structure and choose the best location. The assistant reported moving the draft into a new study. The user's later 'ok great, put it there' supports that placement while the remainder of that message separately restricted the document's content.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Choose a new research document's location by inspecting and respecting the actual project's organization before creating the file.",
+          "future_trigger": "Creating a research note, synthesis or new document inside this user's organized repository, especially when several study scopes might apply.",
+          "response_change": "Read the applicable structure and scope instructions first, select the justified study location, and create the artifact there instead of placing it in the root and rationalizing that choice afterward.",
+          "persistence_reason": "The user interrupted scientific work specifically to challenge structural compliance and repeated the request after the assistant's initial defense, suggesting that repository placement is a meaningful working expectation.",
+          "scope": "Research repositories with established structural conventions. The historical destination was accepted here; it does not authorize reusing this study or creating the same hierarchy in unrelated work.",
+          "uncertainty": "The transcript does not independently establish the repository's historical rules or verify the relocation. The user's concern is clear, while the exact future folder layout must be discovered from current instructions."
+        }
+      ],
+      "availability_after_index": 22,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        22
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The two location corrections are grouped as one continuing interaction, not counted independently. The approval in message 22 applies to placement, not to the detailed draft content."
+      ]
+    },
+    {
+      "local_id": "C01-003",
+      "signal_indices": [
+        22
+      ],
+      "context_before_indices": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "initial_user_index": 22,
+      "assistant_answer_indices": [
+        23,
+        24
+      ],
+      "followup_user_index": 25,
+      "other_context_indices": [
+        26
+      ],
+      "signal_type": [
+        "scope_constraint",
+        "explicit_preference",
+        "revision"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After the assistant had produced and relocated a detailed setup, the user clarified that nothing concrete had yet been adopted: the new study should contain only high-level notes, and the assistant should add nothing unless directed. The assistant reported replacing the detailed setup with a high-level placeholder. The user's subsequent correction concerned seeing the notes inline, not retracting the content restriction.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For this developing document, preserve the distinction between planning a scientific direction and adopting a concrete model, equations or claims; the explicit high-level-only instruction controls subsequent additions.",
+          "future_trigger": "Continuing this study/document while the last known user instruction still says that no concrete setup is adopted and nothing further should be added without direction.",
+          "response_change": "Keep the saved material at the agreed high-level scope and wait for an explicit content request before adding technical conventions, derivations or claims. When invited to extend it, treat that new request as scoped authorization rather than carrying forward an indefinite ban.",
+          "persistence_reason": "The user directly constrained future work ('don't put anything inside it unless I told you') after the assistant had substantially populated the draft, so the instruction has prospective force within this document.",
+          "scope": "The derivative/Wick-calculus document at its historical early planning stage. This is not evidence that every future research task requires permission before drafting, or that the user never wants detailed mathematics.",
+          "uncertainty": "The phrase 'for now' makes this potentially temporary. Message 11 had requested a setup, and message 22 narrows or revises how much should remain in the artifact; later explicit direction may supersede it."
+        }
+      ],
+      "availability_after_index": 22,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        25
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The transcript contains no later authorization to repopulate the detailed setup. The actual file edits are assistant-reported only. Do not generalize this local hold into a global approval requirement."
+      ]
+    },
+    {
+      "local_id": "C01-004",
+      "signal_indices": [
+        25
+      ],
+      "context_before_indices": [
+        20
+      ],
+      "initial_user_index": 22,
+      "assistant_answer_indices": [
+        23,
+        24
+      ],
+      "followup_user_index": 25,
+      "other_context_indices": [
+        26
+      ],
+      "signal_type": [
+        "correction",
+        "clarification",
+        "explicit_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked for the high-level notes currently in the document. The assistant reported completion, supplied file links and summarized the contents as bullets. The user clarified that 'output it here' meant showing the notes in the chat so they could see what had been put in the document. The assistant then presented the purported exact note text inline. There is no subsequent user verdict on that final answer.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When this user asks to output notes 'here' or to see what was put in a document, provide the actual requested note text inline.",
+          "future_trigger": "The user says 'output it here', 'show me what you put', or asks to inspect the current contents of a manageable note/document in the chat.",
+          "response_change": "Paste the relevant actual contents directly in the response, with enough surrounding text to identify them, instead of substituting a completion report, file links or a paraphrase of their contents.",
+          "persistence_reason": "The user explicitly explained the intended meaning of a common instruction and the review purpose behind it, which can guide later document-inspection responses before another correction.",
+          "scope": "Requests to inspect manageable document or note contents in the conversation. It does not establish that very large files must always be pasted in full or that files should never be created.",
+          "uncertainty": "The immediately preceding request literally asked to 'report' the notes, while message 25 refers to 'output it here'; the intended inline-inspection behavior is nevertheless explicit. The exactness of the assistant's pasted notes is unverified."
+        }
+      ],
+      "availability_after_index": 25,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "No user reaction follows message 26; the corrected assistant response alone does not establish satisfaction."
+      ]
+    }
+  ],
+  "reference_repairs": [
+    {
+      "record": "coverage",
+      "field": "read_pages",
+      "before": [
+        "read_pages/0001.txt",
+        "read_pages/0002.txt"
+      ],
+      "after": [
+        1,
+        2
+      ]
+    },
+    {
+      "record": "C01-001",
+      "field": "other_context_indices",
+      "before": [
+        11
+      ],
+      "after": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "record": "C01-001",
+      "field": "assistant_answer_indices",
+      "before": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "after": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "record": "C01-001",
+      "field": "context_before_indices",
+      "before": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "after": []
+    },
+    {
+      "record": "C01-002",
+      "field": "other_context_indices",
+      "before": [],
+      "after": [
+        16,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "record": "C01-002",
+      "field": "assistant_answer_indices",
+      "before": [
+        12,
+        13,
+        14,
+        16,
+        18,
+        19,
+        20
+      ],
+      "after": [
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "record": "C01-002",
+      "field": "availability_after_index",
+      "before": 17,
+      "after": 22
+    },
+    {
+      "record": "C01-004",
+      "field": "other_context_indices",
+      "before": [],
+      "after": [
+        26
+      ]
+    },
+    {
+      "record": "C01-004",
+      "field": "assistant_answer_indices",
+      "before": [
+        23,
+        24,
+        26
+      ],
+      "after": [
+        23,
+        24
+      ]
+    }
+  ],
+  "original_report_before_reference_repair": "/home/amir/Codes/PDE/studies/life_skill_candidate_audit_20261025/v2_candidates_C01_original_references.json"
+}

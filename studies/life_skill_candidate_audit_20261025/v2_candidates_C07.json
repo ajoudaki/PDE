@@ -1,0 +1,224 @@
+{
+  "sample": "C07",
+  "packet_sha256": "039abfae915bc69aa973de750fbba941234052492bf369b20508dc923f23e5cd",
+  "extractor_role": "coordinator",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "substantive_user_indices": [
+      2,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      20,
+      24,
+      26,
+      36,
+      40
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      21,
+      22,
+      23,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      37,
+      38,
+      39,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "All four reading pages read fully without truncation. Coordinator had prior audit context; not a blind extraction.",
+      "One-off requests to write a research-state document or perform a particular move are not treated as permanent preferences by themselves.",
+      "Historical scientific conclusions and execution claims are not validated, and linked study paths/attachments were not fetched."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C07-001",
+      "signal_indices": [
+        15,
+        17
+      ],
+      "context_before_indices": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "initial_user_index": 13,
+      "assistant_answer_indices": [
+        14
+      ],
+      "followup_user_index": 15,
+      "other_context_indices": [
+        16,
+        18
+      ],
+      "signal_type": [
+        "explicit preference or refinement"
+      ],
+      "signal_attribution": "direct human steering; scientific and execution claims in replies are context only",
+      "interaction_summary": "After a proposed long scientific title and dense descriptive directory name, the user counterproposed resnet_study and then resnet_pde. The assistant accepted the latter as concise and fitting the repository context.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Use a concise, context-appropriate directory name when the surrounding project already carries the scientific detail.",
+          "future_trigger": "Naming a research directory or program within a topic-specific repository.",
+          "response_change": "Offer short intelligible names first and keep the formal descriptive title separate, while following the user selected name.",
+          "persistence_reason": "The user twice shortened the proposed naming rather than adopting the elaborate original.",
+          "scope": "Naming within an established repository, not permission to rename future studies automatically.",
+          "uncertainty": "This may be a local naming choice rather than a general brevity preference; no negative sentiment was stated."
+        }
+      ],
+      "availability_after_index": 17,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": [
+        "No linked research source, attachment or historical operation was independently checked."
+      ]
+    },
+    {
+      "local_id": "C07-002",
+      "signal_indices": [
+        20,
+        24
+      ],
+      "context_before_indices": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "initial_user_index": 20,
+      "assistant_answer_indices": [
+        21,
+        22,
+        23
+      ],
+      "followup_user_index": 24,
+      "other_context_indices": [
+        25
+      ],
+      "signal_type": [
+        "explicit preference or refinement"
+      ],
+      "signal_attribution": "direct human steering; scientific and execution claims in replies are context only",
+      "interaction_summary": "The user questioned whether two research programs were mostly decorative or lacked precise results, then asked for an evidence-level classification and the genuinely valuable science. The assistant distinguished actual experiments, complete scoped theory, incomplete work, conjecture and superseded claims.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Classify the substantive evidence behind research activity instead of giving equal weight to program names, infrastructure and completed science.",
+          "future_trigger": "Summarizing a long project or comparing the value of several investigations.",
+          "response_change": "Distinguish proved theory, conditional/unfinished theory, actually executed checks and merely implemented plans, then state the retained scientific value and limitations.",
+          "persistence_reason": "The user explicitly asked to separate real results from shell results after seeing the broad program inventory.",
+          "scope": "Research-state communication; historical results and classifications need current verification.",
+          "uncertainty": "This is an explicit analytical request, not proof that the initial summary was deceptive or a permanent reporting template."
+        }
+      ],
+      "availability_after_index": 24,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "No linked research source, attachment or historical operation was independently checked."
+      ]
+    },
+    {
+      "local_id": "C07-003",
+      "signal_indices": [
+        26,
+        36
+      ],
+      "context_before_indices": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "initial_user_index": 26,
+      "assistant_answer_indices": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "followup_user_index": 36,
+      "other_context_indices": [
+        37,
+        38,
+        39
+      ],
+      "signal_type": [
+        "correction"
+      ],
+      "signal_attribution": "direct human steering; scientific and execution claims in replies are context only",
+      "interaction_summary": "The user authorized a scoped reorganization and rollback checkpoint. The assistant consolidated the directories but retained compatibility symlinks. After a completion claim, the user objected that the old folders still appeared as duplicates and asked for an actual move. The assistant then removed the visible legacy aliases.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Honor the visible organizational outcome of a requested move; compatibility aliases can defeat the intended cleanup.",
+          "future_trigger": "A directory consolidation where old entries would remain visible as symlinks or aliases.",
+          "response_change": "Check whether retaining legacy entries undermines the requested single canonical location; expose any necessary compatibility tradeoff rather than quietly leaving apparent duplicates.",
+          "persistence_reason": "The human explicitly rejected the old visible entries after the consolidation was called complete.",
+          "scope": "Repository organization, not a general prohibition on symlinks; internal dependency links may still be justified.",
+          "uncertainty": "The old entries were symlinks rather than duplicate data. The lesson concerns the visible result, not a proven loss of scientific content."
+        },
+        {
+          "lesson": "Protect rollback and scope when reorganizing existing research material amid unrelated work.",
+          "future_trigger": "A refactor or move with pre-existing untracked changes and a narrow authorized path set.",
+          "response_change": "Checkpoint the authorized existing state when needed, limit mutations and commits to owned paths, and preserve unrelated work under current Git coordination rules.",
+          "persistence_reason": "The human explicitly explained why a pre-change checkpoint and restricted mandate were needed.",
+          "scope": "Historical authorization was limited to named paths and commits; it is not standing permission for future broad Git writes.",
+          "uncertainty": "This is a requested work procedure, not a criticism of a demonstrated data-loss incident; current shared-index rules remain authoritative."
+        }
+      ],
+      "availability_after_index": 36,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "No linked research source, attachment or historical operation was independently checked."
+      ]
+    }
+  ]
+}

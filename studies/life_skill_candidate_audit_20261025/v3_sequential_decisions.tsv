@@ -1,0 +1,413 @@
+id	decision	sets	reason
+C01-001	exclude		A corrected informal project term is useful local context, but this exchange alone does not establish a durable response strategy or preference.
+C01-002	retain	respect_existing_structure	The complaint follows creation in an unsuitable location; inspect the actual organization before placing new work.
+C01-003	retain	respect_decision_scope	The user explicitly distinguishes discussing an unadopted direction from authorizing concrete additions; carry that distinction forward, not the temporary high-level-only restriction.
+C01-004	retain	deliver_requested_content	A link and completion summary failed the request to see the notes; provide the requested text in chat when asked to output it here.
+C02-001	retain	ground_recommendations	A confident structural recommendation preceded substantive reading; understand the actual material before recommending a major design.
+C02-002	retain	deduplicate_reading	Explicit cost feedback favors reading distinct content and changes rather than paying to reread duplicates.
+C02-003	retain	keep_research_structure_simple	The rejected package layers added confusion without realized reuse; justify organizational machinery through actual research use.
+C02-004	tentative	make_structures_concrete	A concrete tree repaired ambiguous nesting; useful presentation behavior, though the signal is an ordinary clarification rather than a durable preference declaration.
+C02-005	tentative	keep_research_structure_simple	The question and approval favor explaining invented special treatment; the immediately subsequent uniformity proposal is revised, so no uniform-template preference is inferred.
+C02-006	retain	keep_research_structure_simple	Explicit reconsideration rejects uniform engineering templates in favor of simple organization grounded in actual scientific work.
+C02-007	retain	keep_research_structure_simple	The user judges cleanup by the next scientist's work inside a study; a tidy top-level tree alone misses that criterion.
+C02-008	retain	verify_content_equivalence	The requested content comparison and praise support verifying redundancy by retained content, not filenames; no deletion authority is generalized.
+C03-001	retain	respect_decision_scope	Clarify the supplied method before sharpening or changing it when the user is still communicating the idea.
+C03-002	exclude		The requested living Markdown deliverable is a document choice later revised; it does not establish a standing format preference by itself.
+C03-004	retain	execute_requested_method	A matching formula concealed use of the wrong operation order; method-validation tasks require the actual prescribed procedure.
+C03-005	retain	minimize_notation	Emphatic rejection of an unnecessary alias directly teaches reuse of existing symbols and minimal new notation.
+C03-003	retain	render_for_surface	The correction differentiates document and chat rendering; carry forward surface-aware formatting, not a universal delimiter rule.
+C03-006	retain	execute_requested_method	Repeated frustration rejects describing a correction branch or calling it negligible in place of carrying it through.
+C03-007	retain	derive_with_substance	Repeated praise follows exact setup and a single fully derived next operation; preserve depth and match pacing to the requested interactive mode.
+C03-008	retain	justify_dependencies	The requested explicit index ownership teaches checking dependencies before moving sums or replacing empirical quantities by expectations.
+C03-009	retain	self_contained_consolidation	A switch from incremental teaching to a complete analysis requires setup and justifications together; it qualifies the earlier pacing lesson.
+C03-010	exclude		This is a one-off authorization for a multi-agent audit; do not infer a standing preference for delegation from the request.
+C03-011	retain	execute_requested_method,self_contained_consolidation	The user states that worked examples debug the procedure; preserve the full trace even when another route already supplies the answer.
+C03-012	retain	execute_requested_method,qualify_claims	Explicitly check both procedural compliance and validity; neither an intuitive alternate derivation nor an unchecked new term suffices.
+C03-013	retain	self_contained_consolidation	Repeated insistence on preserving low-level reasoning makes this more than an ordinary consolidation request.
+C03-014	retain	compact_without_losing_content	The complaint identifies wasteful layout and bullets while explicitly preserving mathematics; compress presentation, not substantive reasoning.
+C03-015	retain	keep_research_structure_simple	Fragmentation and overlap prompt a principled source structure; do not infer permanent LaTeX-only or Markdown-only preferences.
+C03-016	retain	preserve_content_during_changes,make_structures_concrete	Repeated questions expose unaccounted content and an opaque build proposal; explain the mechanism and map existing content before restructuring.
+C03-017	retain	preserve_content_during_changes	The explicit accepted safeguard requires a baseline and comparison for substantive restructuring; preserve unique content and check the final result.
+C03-018	tentative	report_actual_delivery_state	The question exposes ambiguity between local edits and publication; distinguish states without treating this push authorization as permanent authority.
+C03-019	retain	respect_decision_scope	The explicit exploratory-only scope calls for analysis before implementation; it is a reusable decision distinction, not a permanent ban on building.
+C04-001	tentative	answer_actual_question	The user's favorable motive and supplied timeline refocus troubleshooting on explanation; avoid inferring a lasting account-specific preference.
+C04-002	tentative	answer_actual_question	The clarification identifies the purchasing decision behind an abstract conversion; lead with that comparison, while unofficial sourcing remains scoped to this request.
+C04-003	retain	answer_actual_question	Repeated referent correction distinguishes chat text from its checkout and Git branch; answer the actual object and storage distinctions asked about.
+C05-001	retain	finish_requested_outcome	A stranded intermediate handoff and reference to saved recovery teach following the recovery procedure through to the user's intended placement.
+C05-002	retain	verify_user_visible_outcome	The user directly corrects reassurance based on backend history; verify opening and resumability in the intended interface.
+C05-003	retain	verify_user_visible_outcome	Restoration metadata did not satisfy placement under the named project; the correction supplies an actual outcome criterion.
+C05-004	tentative	verify_user_visible_outcome	The authorized test supports checking resumability during this recovery; it is part of the same incident, not independent proof or standing permission to message chats.
+C05-005	exclude		A request for this incident's debrief does not by itself teach a persistent behavior or require future automatic skill edits.
+C05-006	retain	preserve_test_conditions	Removing the intentionally duplicated project would defeat the user's experiment; preserve deliberate conditions when conducting the authorized test.
+C05-007	tentative	make_structures_concrete	The topology clarification calls for explaining folder access versus app routing; the specific host arrangement is temporary context.
+C05-008	retain	verify_user_visible_outcome	The user reports the missing sidebar placement after a cwd-based success claim; do not substitute a proxy for the requested visible result.
+C05-009	tentative	verify_identity	Generic titles can misidentify a moved task; use immutable identity and make the distinction legible, without assuming the assistant's diagnosis was confirmed.
+C06-001	tentative	recover_actual_state	A detailed continuation request supports faithful state recovery; it is not yet corrective evidence that shallow recovery failed.
+C06-002	retain	distinguish_history_from_instruction,recover_actual_state	Two direct corrections reject executing an old pasted pause instruction and replacing continuation with redesign; recover the paused work under the current request.
+C06-003	tentative	finish_requested_outcome	Delegated text rejects endless safeguards before a bounded tested run, but the original human adoption is absent; do not treat it as independent direct feedback.
+C06-004	tentative	choose_tractable_method,finish_requested_outcome	Delegated instructions prioritize a runnable empirical core over new theory and optional engineering; human continuation supports context but not adoption of every delegated rule.
+C06-005	retain	deliver_requested_content	After a table/link-only successor report, the user asks to see available comparison plots; show the requested evidence inline.
+C06-006	retain	isolate_diverse_routes,discriminate_mechanisms	Explicit supervisory guidance favors genuinely independent routes and computations capable of deciding the mechanism; later finite-order authorizations prevent a blanket ban on them.
+C06-007	retain	controlled_generalization,qualify_claims	The user challenges frozen-layer degeneracy and requests a certified positive interval; preserve the mechanism and distinguish exact certification from numerical scans.
+C06-008	retain	respect_resource_limits	The larger optional derivative order is conditional on the first being cheap; do not silently convert the maximum mentioned extension into a mandatory target.
+C06-009	tentative	qualify_claims	The invited premise check supports verifying observable scope before reuse, but the exchange is a request rather than a demonstrated repeated error.
+C06-010	retain	qualify_claims,preserve_content_during_changes	The user requires auditing side-chat and assistant claims before authoritative integration, with a recovery checkpoint before broad cleanup.
+C06-011	retain	coordinate_shared_writes	A direct warning identifies concurrent Git writers; explicitly coordinate ownership and order without claiming automatic authority to contact unrelated chats.
+C07-001	retain	keep_research_structure_simple	The user replaces long descriptive names with concise names supported by the surrounding context; retain contextual simplicity, not the literal proposed names.
+C08-001	retain	self_contained_consolidation,qualify_claims	The user explicitly asks for one rebuilt argument and preserved qualifications across sources; an inventory of summaries would not satisfy that behavior.
+C08-002	retain	respect_disclosure_scope	Audience-specific instructions distinguish private preparation from shareable material; retain that boundary only for the relevant audience/program, not a universal secrecy or tone preference.
+C08-003	retain	minimize_notation,self_contained_consolidation	An emphatic revision asks for canonical minimal symbols and a rebuilt proof; subsequent confusion prevents claiming the request was successfully met.
+C08-004	retain	make_structures_concrete,self_contained_consolidation	The user is lost because the architecture was compressed away; establish the actual model and parameter roles before its scalar reduction.
+C08-005	retain	preserve_problem,make_structures_concrete	A reduction must account for the original layers and why they simplify; the assistant's later recasting is not accepted scientific evidence.
+C07-002	retain	qualify_claims	The user challenges decorative program labels and requests evidence-level distinctions; report substantive checked results and their limits.
+C07-003	retain	verify_user_visible_outcome,keep_research_structure_simple	Compatibility aliases left visible duplication after a claimed move; assess cleanup against the user's actual organizational outcome.
+C09-001	retain	recover_actual_state,answer_actual_question	A source map is insufficient for requested understanding, and consultation is not a formal handoff; preserve the actual requested operation.
+C09-002	retain	preserve_problem,qualify_claims	The challenge asks whether a scalar substitute predicts the actual two-input loss; explicitly justify the bridge and retained assumptions.
+C09-003	tentative	preserve_problem	Example correlations were a computational fallback, not the desired general result; preserve the clarified objective without installing an always-symbolic preference.
+C09-004	retain	respect_resource_limits	Explicit relaxation of the costly order target controls subsequent work; stop the superseded extension and retain useful validated results.
+C09-005	tentative	choose_tractable_method	The fastest-valid-method request motivates exploiting special structure; no independent user verdict establishes this engine's success.
+C09-006	retain	seek_structural_resolution	Praise targets an all-order closed-form representation beyond finite tables; inspect the original prompt and answer before attributing the strategy to either speaker.
+C09-007	retain	freeze_meaningful_target	The proposed two-stage framing is followed by praise for the resulting argument; a candidate prompting lesson is to settle a non-vacuous target before proving it.
+C09-008	retain	controlled_generalization	Praise and the next chosen intermediate step support extending a solved core through controlled systems, within the user's deliberately gradual program.
+C09-009	retain	isolate_diverse_routes,finish_requested_outcome	The user specifies independent problem-only routes and active supervision through resolution; retain the method only within authorized delegated research.
+C09-010	retain	isolate_diverse_routes,discriminate_mechanisms	The prescribed loop changes strategy after failed audits instead of repeatedly pursuing the same unclosed route; later activation revision preserves flexibility.
+C09-011	retain	ground_recommendations,preserve_problem,freeze_meaningful_target	A suggested activation was an expected convenience, not the goal; compare actual proof obstacles while preserving the fixed substantive contract.
+C09-012	retain	preserve_problem,qualify_claims	Only depth changes under explicitly inherited instructions; compact algebra and full convergence remain separate obligations.
+C09-013	retain	respect_decision_scope,preserve_problem	The proposed activation is open to alternatives, while other obligations remain; revise precisely the released choice, not the entire success criterion.
+C10-001	retain	deliver_requested_content	The repeated request asks for an exact usable replacement map; give the mapping before optional lineage discussion.
+C10-002	tentative	preserve_content_during_changes	Approval supports this provenance-aware conservative archive proposal; it is not standing archive authority and alone offers limited independent behavioral evidence.
+C11-001	retain	qualify_claims	The correction exposes model-scope loss in reporting the newest activation choice; preserve which decision belongs to which model.
+C11-002	retain	answer_actual_question,qualify_claims	Overall failure did not answer the narrow question about a provisional choice; distinguish decision status from theorem status.
+C11-003	retain	ground_recommendations,audit_external_theory,isolate_diverse_routes	Explicit breadth-first feasibility and proof-level source checking precede costly commitment; recommendation approval is qualified by the later failure of strategic locality.
+C11-004	retain	freeze_meaningful_target,discriminate_mechanisms	A precise contract and hinge experiments are requested before sustained search; later criticism prevents treating the claimed supervisory loop as successful merely because it ran.
+C11-005	retain	audit_external_theory,give_reasoned_judgment	The user invites verification of a blanket rigor claim; revise applicability according to actual hypotheses rather than simply agreeing or discarding all inspiration.
+C11-006	retain	carry_authorization_forward	Explicit in-scope GPU permission should persist during that effort, but its later pause revokes continued experimental expansion.
+C11-007	retain	respect_stop,preserve_content_during_changes,qualify_claims	The pause allows bounded completion of existing work and demands recoverable claim-level closeout; it does not authorize new search under the guise of cleanup.
+C11-008	retain	measure_real_progress,give_reasoned_judgment,discriminate_mechanisms	Direct negative assessment rejects equivalent-complexity reductions and local churn; assess real difficulty reduction and give a reasoned answer without performative agreement or balance.
+C11-009	retain	coordinate_shared_writes	An identified parallel study is outside this workstream's write scope; the new folder's later cancellation does not retract the separation requirement.
+C12-001	retain	preserve_problem,qualify_claims,finish_requested_outcome	The explicit admissibility contract rules out weaker-model proxies and confusing one failed route with universal nonexistence; repeated sends are one instruction, not separate reactions.
+C12-002	retain	preserve_problem	The user sharpens the desired phenomenon and removes a convenience normalization; reevaluate claims under the amended conditions rather than preserving an excluded proxy.
+C12-003	retain	audit_external_theory,qualify_claims	The invocation challenge demands full-source hypothesis checking and a separately justified bridge from finite steps to continuous time.
+C13-001	retain	minimize_notation	An explicit presentation preference reiterates conventional symbols and an intentionally small working vocabulary.
+C13-002	retain	coherent_explanation	The redirected lesson must begin with the conceptual objective and connect it to exact mathematical success criteria.
+C13-003	retain	minimize_notation	Strong frustration directly specifies recognizable network symbols instead of inherited source-internal names.
+C13-004	tentative	make_structures_concrete	An ordinary clarification requests an operational information-retention criterion; useful support, without inferring anger or accepting the assistant's theorem claims.
+C13-005	retain	match_reader_background,derive_with_substance	The explicit audience constraint asks for finite-vector and probability foundations while preserving deep mathematics; it is not a request to remove rigor.
+C13-006	retain	minimize_notation,make_structures_concrete	Dropping layer indices obscured which population a condition concerns; stable notation and separately displayed counterparts repair the confusion.
+C13-007	retain	coherent_explanation	Continued uncertainty asks how each obligation justifies the replacement system; a list of desired conclusions does not explain their connection.
+C13-008	retain	coherent_explanation,match_reader_background	Qualified praise is followed by explicit criticism of fragmentation and jargon; combine depth, compactness and self-containment in one connected explanation.
+C13-009	retain	distinguish_history_from_instruction	A stated replacement version controls despite the older attachment; carry the version-selection rule, not the content of either proof.
+C13-010	retain	give_reasoned_judgment,derive_with_substance,match_reader_background	Praise follows careful correction of a tentative mental model; the next request demands concrete mechanics before abstraction and theorem invocation.
+C13-011	retain	minimize_notation,derive_with_substance,qualify_claims	The adopted specification explicitly rejects aliases and hidden operations and separates supplied definitions from proved convergence; later simpler-style preference further qualifies presentation.
+C13-013	retain	answer_actual_question	The revised prompt explicitly excludes a related discarded conjecture; identify the actual requested claim instead of explaining the familiar neighboring topic.
+C13-012	retain	derive_with_substance,audit_actual_candidate	The preferred simpler proof provides a concrete exposition model; requested isolated adversarial review concerns the actual written proof, not self-reported confidence.
+C13-014	retain	preserve_problem,finish_requested_outcome	The requested unconditional extension is not discharged by a conditional auxiliary result; later explicit pause limits continued work.
+C13-015	retain	respect_stop,recover_actual_state	The pause applies to lead and subagents across automatic wakeups, while a handoff must retain the exact objective, gaps and check status.
+C15-001	tentative	minimize_notation,match_reader_background,audit_actual_candidate	These are reported preferences in an agent-originated handoff, not fresh direct human corroboration; later direct evidence must support any durable conclusion.
+C14-001	retain	recover_actual_state,respect_stop	Direct praise and explicit resumption follow a verified paused handoff; recover the correct versions and wait for actual resumption authority.
+C13-016	retain	isolate_diverse_routes,freeze_meaningful_target	The user proposes a neutral problem-only restart to avoid priming; a compact contract must still exclude substantive loopholes.
+C14-002	retain	preserve_problem,ground_recommendations	Delegated design freedom releases activation choice while preserving effective nonlinear feature learning; justify the strategic change against observed obstructions.
+C15-002	retain	recover_actual_state	A deep-reading request explicitly goes beyond locating a conjecture; reconcile definitions and current-result scope without treating repeated sends as negative sentiment.
+C14-003	retain	audit_actual_candidate,audit_external_theory	The requested standard is an independently readable proof and fresh whole-proof review, with heavy theorem dependencies checked beyond their statements.
+C14-004	retain	qualify_claims,ground_recommendations	Preserve the distinction between a universal model choice and data-dependent constants; use real obstruction evidence to guide strategy rather than quietly changing quantifiers.
+C15-003	retain	render_for_surface	Phone rendering failures require a clean readable reissue; the assistant's suspected cause and claimed repair remain unconfirmed.
+C15-004	retain	minimize_notation,derive_with_substance,deliver_requested_content	The user explains the cognitive cost of symbols and asks for core proof insight plus mechanics in one integrated paper PDF; do not generalize the ten-page cap to all answers.
+C15-005	retain	verify_user_visible_outcome	A remote PDF path was unusable in the iPhone app; artifact delivery must include an actually accessible route for the intended device.
+C15-006	retain	respect_resource_limits,deliver_requested_content	An imminent departure makes a usable link the priority over continued preparation commentary; urgency remains contextual rather than a default rushed workflow.
+C14-005	retain	controlled_generalization,preserve_problem	The user explicitly allows a simpler diagnostic system while preserving nonlazy nonlinear substance; a relaxation is useful only in that retained scope.
+C16-001	tentative	measure_real_progress	The ordinary status question asks whether the central bottleneck moved; support for progress assessment, not an independent complaint or proof of stagnation.
+C16-002	retain	qualify_claims,give_reasoned_judgment	The user's tentative stronger interpretation needs an exact claim/quantifier comparison; distinguish optimization from the full joint theorem.
+C16-003	exclude		Recovering a past audit prompt is a requested workflow asset, not by itself evidence of a persistent response lesson or future benefit.
+C14-006	retain	preserve_problem,ground_recommendations	Emphatic teaching rejects assumptions that evade the scientific purpose even when absent from the illustrative blacklist; require evidence that a meaningful obstruction is removed.
+C14-007	retain	ground_recommendations	A recommendation should change when newly consolidated proof evidence changes the landscape; the earlier favorite is not a standing model preference.
+C14-008	retain	check_requested_coverage,qualify_claims	Suspected omissions prompt tracing actual proofs and correcting remembered implications; praise targets the substantive reconciliation, not unconditional acceptance of remembered claims.
+C14-009	retain	self_contained_consolidation,qualify_claims,measure_real_progress	The explicit project-wide request favors actual persisted proofs and one scientific narrative before more low-value targets; parallel review is authorized here, not automatically elsewhere.
+C14-010	retain	coherent_explanation	The follow-up checks that the synthesis explains the conceptual progression and prior-work relation, rather than only listing results.
+C14-011	tentative	check_requested_coverage	The user relaxes recovery of disposable audit files; retain the distinction from missing primary evidence without making ignored audits a standing rule.
+C14-012	retain	answer_actual_question	The revised inventory explicitly excludes temporary material; return concrete inaccessible substantive identities under the current scope.
+C14-013	retain	prefer_direct_solution	Direct correction rejects a needless copy/export workflow when the owner can grant same-machine read access in place; use the simplest sufficient access mechanism.
+C17-001	retain	coherent_explanation,qualify_claims	After a procedural completion report, the user asks for the scientific question, actual achievement and limitations in a self-contained explanation.
+C17-002	tentative	qualify_claims	The question reveals an ambiguous uniqueness label; name the precise object without treating a routine meaning clarification as anger.
+C17-003	retain	measure_real_progress	Direct dissatisfaction says the reviewed partial result did not answer the comparison question; process completion is not substantive scientific progress.
+C18-001	retain	finish_requested_outcome,qualify_claims	The adopted brief explicitly requires continued authorized work and honest quantitative scale/gaps; it is work instruction, not independent feedback confirming those criteria were met.
+C18-002	retain	derive_with_substance	The correction rejects a words-only interpretation when the user asked for the mathematical core; clarity must retain the mechanism.
+C18-003	retain	minimize_notation,coherent_explanation	The revised instruction asks for the proved claim first and minimal canonical notation; duplicate sends count as one interaction.
+C18-004	tentative	qualify_claims	An ordinary question exposes implicit limiting variables and randomness; useful supporting evidence for explicit theorem scope.
+C18-005	tentative	audit_external_theory,qualify_claims	Assumption-provenance clarification is useful, but the alleged weakening is the assistant's assertion and is not independently endorsed.
+C18-006	tentative	make_structures_concrete	The central metric needs its exact domain and cost; a definition request alone does not establish a special preference against this metric.
+C18-007	tentative	make_structures_concrete,qualify_claims	The questions distinguish population, training sample and analytic reference; do not turn routine clarification into a negative reaction.
+C18-008	tentative	qualify_claims	The missing displayed time argument creates an avoidable scope question; preserve finite-time versus endpoint distinctions.
+C18-009	tentative	qualify_claims	The user checks which inequality is actual ground-truth error; label bound meanings without treating comparator agreement as generalization.
+C18-010	retain	check_matched_baseline,measure_real_progress	The disappointment concerns lack of evidence that nonlinear features help versus a matched frozen baseline; check the scientific comparison before presenting feature movement as an advantage.
+C18-011	retain	respect_decision_scope,qualify_claims	Approval of a concrete limited result does not retract its scientific limitations or approve a stronger package; follow the stated gates.
+C19-001	tentative	verify_user_visible_outcome	Original advice explicitly caveated unverified installation availability; the missing switch supports checking the user's interface, but is not a clean instance of an unqualified success claim.
+C19-002	retain	verify_execution_context,prefer_direct_solution	Before requesting IPs after alias failure, establish which host is executing and which machine owns the SSH configuration.
+C19-003	retain	answer_actual_question	A version-comparison follow-up needed a version command, not a new alias-discovery detour.
+C19-004	retain	verify_execution_context	Ambiguous 'this machine' forces clarification; name execution host/account when reporting multi-host diagnostics.
+C19-005	tentative	verify_execution_context	The user revises the environment to one machine and two accounts; update the diagnostic model without blaming stale assumptions or claiming a response failure beyond the evidence.
+C20-001	tentative	respect_decision_scope,qualify_claims,measure_real_progress	An adopted adviser handoff defines role and scientific scope, but is not independent feedback on the current answer; no fixed approximation contract is installed as a personal preference.
+C20-002	retain	deliver_requested_content	Repeated exact-prompt requests show that a paraphrase cannot support the user's audit of what was commissioned.
+C20-003	retain	respect_source_scope	The user chooses H1/H2-only planning despite an existing H3; honor that source boundary and disclose incidental exposure rather than silently use later results.
+C20-004	retain	give_reasoned_judgment,assess_significance_in_context	The correction asks for cumulative contribution, intentional depth and conceptual potential alongside current claims; independent judgment remains required, not agreement or manufactured balance.
+C21-001	retain	minimize_notation,self_contained_consolidation	The user wants one strongest-result account and explicitly endorses the earlier notation; unify content without gratuitously replacing a working vocabulary.
+C21-002	retain	choose_tractable_method	The repeated instruction identifies suitable available GPUs for the requested simulations; check the actual workload and machine rather than assume all work belongs on a GPU.
+C21-003	retain	diagnose_before_repair,respect_decision_scope	The user asks why the instruction was missed and then explicitly says to answer without doing anything; explain the real decision history before proposing or executing repair.
+C21-004	retain	respect_existing_structure,keep_research_structure_simple	The user defines a default-new study rule and rejects mandatory extra administration; apply the exact continuation exceptions rather than equating related topics with one study.
+C21-005	retain	match_metric_to_question	Scalar RMS was called crude for representation fidelity; measure the relationships across inputs that answer the actual question, not always this particular Gram metric.
+C21-006	retain	make_comparisons_readable	Repeated plot confusion requires visible row identities, reference roles, error direction and color-scale explanation.
+C21-007	retain	check_matched_baseline	Small approximation errors may be trivial if features barely move; compare with a meaningful frozen-Gram baseline.
+C21-008	retain	respect_resource_limits	The user explicitly reduces an overgrown settling protocol to a mild sanity check; choose stopping criteria and runtime proportionate to purpose.
+C21-009	tentative	match_metric_to_question	Original context confirms praise for unseen-input reference prediction; it supports the evaluation target but does not by itself identify a separate reusable clever prompt.
+C21-010	retain	separate_speed_from_shape,use_task_appropriate_visuals	The user gives a reason for radial endpoint comparisons: remove speed as a distraction when assessing final function shape; scope this preference to relevant circle experiments.
+C21-011	retain	discriminate_mechanisms,controlled_generalization	The user chooses a concrete separation target and an escalating simplest-first search rather than an arbitrary experiment sweep.
+C21-012	retain	discriminate_mechanisms,controlled_generalization	Controlled small examples are requested to explain an organizing mechanism; Fourier remains a hypothesis, not a permanent method preference.
+C21-013	retain	qualify_claims,make_comparisons_readable	Repeated confusion identifies a fitted post-training shape parameter being mistaken for approximation order or an exact formula; label their distinct roles prominently.
+C21-014	retain	match_reader_background,make_structures_concrete	The answer is called cryptic; rebuild the principle through an explicit small example and defined objects.
+C21-015	retain	use_task_appropriate_visuals	Strong praise plus an explicit request to reuse the interactive radial interface supports that display for related experiments, not a universal visual style.
+C21-016	retain	check_matched_baseline,make_comparisons_readable	The expected actual-network reference is missing from many settings; expose coverage and avoid presenting closure-only comparisons as validated prediction.
+C21-017	retain	give_reasoned_judgment,audit_actual_candidate	The user requests advocate/critic interaction for this significance question; seek substantive challenges rather than an untested single opinion, without automatic delegation authority.
+C21-018	retain	check_matched_baseline	The corrective request makes actual-network data necessary to assess whether higher orders improve; separation among approximations is insufficient.
+C21-019	retain	use_task_appropriate_visuals,make_structures_concrete	Radial displays are praised, but extending them to kernels requires an explicitly defined mathematical summary rather than pretending a kernel is a scalar curve.
+C21-020	retain	check_matched_baseline,choose_tractable_method,respect_decision_scope	The explicit continuing criterion includes actual-network references and inexpensive quality-preserving optimization; feasibility assessment is requested before implementation.
+C21-021	retain	make_dependencies_explicit	The user specifies that roadmap arrows mean prerequisites; distinguish dependency edges from thematic similarity or preferred ordering.
+C21-022	retain	measure_real_progress,keep_research_structure_simple	The correction rejects inflated packages and duplicated questions; organize milestones around distinct scientific purposes, with routine GPU/display work serving them.
+C21-023	retain	make_dependencies_explicit	The follow-up exposes confusion between priority and execution order; identify allocation ranking separately from actual dependencies.
+C21-024	retain	match_metric_to_question,check_matched_baseline	High test accuracy is secondary to sample-by-sample agreement with the actual network; center the commissioned fidelity objective.
+C21-025	retain	separate_speed_from_shape	A matched-training-loss scatter removes progress mismatch from function comparison when saved snapshots permit it.
+C21-026	retain	audit_external_theory,assess_significance_in_context	The novelty question asks whether the actual model/guarantee is already known; broad intellectual relatives do not answer equation-level equivalence.
+C21-027	retain	give_reasoned_judgment,freeze_meaningful_target	Require substantive evidence-supported arguments and falsifiable milestones; the forced-unanimity condition is explicitly superseded by the next interaction.
+C21-028	retain	calibrate_evaluations,give_reasoned_judgment	The revised procedure freezes standards before target exposure, applies equal scrutiny and preserves genuine disagreement; disclosure detail is not a weakness score.
+C21-029	retain	ground_recommendations,isolate_diverse_routes	The correction demands multiple consequential routes and qualification before feasibility ranking; do not prematurely reduce the search to a favorite small extension.
+C21-030	retain	calibrate_evaluations	Direct comparison under one audience/rubric exposes inconsistent weighting; use substantive common criteria rather than independent inflated labels.
+C21-031	retain	check_requested_coverage,recover_actual_state	The missed low-dimensional varying-order solver was an agreed foundation; preserve all substantive axes in the handoff, not only the most recently discussed solver.
+C21-032	retain	answer_actual_question,preserve_problem	Criticism of a weak task was misapplied to the architecture; keep diagnosis attached to its actual object before redesigning the model.
+C21-033	retain	ground_recommendations,give_reasoned_judgment	Explicit frustration follows confident advice based on an already-solved supposed gap; verify need and retract the failed rationale rather than defend a weaker unrelated claim.
+C21-034	retain	self_contained_consolidation,derive_with_substance	The user asks for the complete milestone list with mathematical substance, not another partial or superficial overview.
+C21-035	retain	respect_decision_scope,respect_resource_limits	The user explicitly limits the question to a quick feasibility check; retain that scope boundary without treating a wording revision as an independently established failure.
+C21-036	retain	preserve_problem,isolate_diverse_routes	Leave genuine proof freedom in a handoff while preserving the scientific data family; later correction exposes that the actual drafted prompt failed this distinction.
+C21-038	retain	respect_requested_length	The emphatic correction follows several paragraphs when a small steering prompt was requested; make the commissioned prompt short and operational.
+C22-001	retain	make_structures_concrete	After extensive reporting, the user still cannot identify the potential; name and define the central object before discussing auxiliary mechanisms.
+C21-037	retain	preserve_problem,measure_real_progress	Direct frustration says freedom concerned the proof, not narrowing the data family; detect material scope loss during progress review before the budget is consumed.
+C22-002	exclude		Original context shows an ordinary request to extend input arrangements and praise for the result; no distinct reusable prompting mechanism or persistent response preference is established.
+C22-003	retain	minimize_notation,self_contained_consolidation	The correction again requires the network setup and minimal canonical symbols instead of accumulated scalar abbreviations.
+C22-004	retain	preserve_problem	The user corrects a misdirected objection: failure of componentwise attraction does not refute the requested aggregate potential.
+C22-005	retain	finish_requested_outcome,qualify_claims	The user rejects stopping at a conditional certificate and keeps the actual loss-controlling theorem central while broadening the allowed comparison mechanism.
+C22-006	retain	respect_decision_scope	Conditional permission to try another configuration is a fallback, not immediate authorization to abandon the primary target.
+C22-007	retain	design_from_perturbations	The user's proposed perturbation of a solved configuration is followed by targeted praise for revealing missing interactions; check the original framing and subsequent correction together.
+C22-008	retain	design_from_perturbations,preserve_problem	The correction distinguishes differentiating the old potential from using perturbative information to design a corrected one whose decay can actually be proved.
+C22-009	retain	measure_real_progress	The user asks which stronger result was obtained after elaborate local constructions; state changed problem coverage rather than equating formulas with resolution.
+C20-005	retain	deliver_requested_content,qualify_claims	The explicit briefing needs concrete answers and admitted documentary unknowns; acknowledgment and a return to the prior theme do not deliver it.
+C22-010	retain	probe_extreme_cases	The proposed prompt uses extreme configurations to infer necessary potential growth and separates transient delay from terminal rate; retain it as a candidate design strategy, not an established theorem.
+C22-011	retain	respect_source_scope	A failed acronym search does not release the source boundary; search the declared established book rather than historical studies.
+C22-012	retain	minimize_notation	The user explicitly rejects unfamiliar input symbols and asks for a complete reissue in conventional x notation.
+C22-013	retain	self_contained_consolidation	A complete dynamics specification must include fixed laws, initialization and constants, rather than relying on earlier derivations for those inputs.
+C22-014	retain	minimize_notation	Compact fields/vectors and canonical activation notation are preferred when they expose structure without proliferating scalar aliases.
+C22-015	retain	make_structures_concrete	Repeated questions expose an unexplained field type; define what the input coordinates and output components mean.
+C22-016	retain	make_structures_concrete	The user cannot see how auxiliary velocities enter the PDE; connect a definition visibly to its actual use.
+C22-017	retain	minimize_notation,coherent_explanation	Blind substitution creates unreadable nested expressions; recover meaningful structure rather than interpreting 'few symbols' as 'no useful abstraction'.
+C22-018	retain	make_structures_concrete	The requested integral form leaves a measure's role unclear; identify fixed data and evolving population laws explicitly.
+C22-019	retain	preserve_problem,qualify_claims	The rejection targets hidden future-trajectory assumptions and duplicate constraints; they do not satisfy an unconditional genuine-three-input extension.
+C22-020	retain	turn_obstructions_into_progress	Praise follows a substantive initialized-dynamics obstruction and a transfer question; negative results may be useful progress when they address the real claim, subject to original-context checking.
+C21-039	retain	respect_disclosure_scope	The user asks for impressive but nonscooping communication of unpublished work; share supported consequences within the expressly stated disclosure boundary.
+C22-021	retain	turn_obstructions_into_progress	The user explicitly asks to preserve proved protections found during failed negative searches; a proof of nonfailure is stronger than merely not finding a counterexample.
+C22-022	retain	preserve_problem,discriminate_mechanisms	A representational impossibility is not the interesting compatible-data optimization failure; use examples that test the intended mechanism.
+C22-023	retain	answer_actual_question	The user corrects repetition of an already-understood older construction when asking for the latest dependent-input extension.
+C22-024	retain	discriminate_mechanisms	A meaningful positive control can reveal that a purported obstruction method also excludes successful cases and therefore discriminates poorly.
+C22-025	retain	qualify_claims	The reachability question exposes a material gap between bad states existing and canonical training reaching them; state both claims separately.
+C22-026	tentative	qualify_claims	An ordinary completeness question distinguishes an exhaustive classification from partial constructions and distinct basin objects.
+C22-027	retain	match_reader_background	The compressed basin/null label requires unpacking the event and threshold; specialist shorthand obscured the claim.
+C22-028	retain	qualify_claims	The user cannot identify what the negative result establishes; name the proposition actually disproved rather than suggesting stronger training failure.
+C22-029	retain	preserve_problem,design_from_perturbations	The correction preserves the explicitly conditional indirect noise argument; do not replace it with the original unresolved reachability problem.
+C22-030	retain	turn_obstructions_into_progress	Targeted praise favors a broad proved landscape theorem despite failure of the literal curvature conjecture; check the original prompt before claiming a transferable mechanism.
+C22-031	retain	answer_actual_question	The user explicitly says the long answer lacked a yes/no; a scoped direct answer is followed by confirmed understanding.
+C22-032	retain	check_requested_coverage	The consolidation omitted older still-valid theorems; remove genuine supersessions, not all work outside the latest study.
+C22-033	retain	match_metric_to_question,qualify_claims	The requested guarantee is loss versus time, not proposal count; supply the actual conversion assumptions instead of changing the independent variable.
+C22-034	retain	qualify_claims	The positivity and fixedness question targets a guarantee's real content; praise must be read with the next material optimizer qualification.
+C22-035	retain	qualify_claims,preserve_problem	Surprise after praise reveals that restricted hidden training was not prominent enough; put theorem-enabling optimizer changes beside the headline guarantee.
+C22-036	retain	respect_requested_length,make_structures_concrete	The user asks for the compact defining algorithm after a long explanation; provide essential updates and acceptance semantics, not another exhaustive narrative.
+C22-037	retain	make_structures_concrete	Repeated phase and rollback questions show that the optimizer was not operationally specified; identify clocks, frozen blocks and state transitions.
+C22-038	retain	qualify_claims	A small-modification claim must track whether its advertised rate survives the same limit; qualitative closeness alone is insufficient.
+C22-039	retain	qualify_claims,match_metric_to_question	The explicit anti-cheating request requires accounting for coupled costs and parameter meanings, not improving one displayed term while another diverges.
+C22-040	retain	respect_stop	Graceful stop means cease substantive work and retain the checkpoint with unfinished validation clearly marked.
+C23-001	retain	freeze_meaningful_target,preserve_problem	The user corrects abdication of contract drafting to them; the supervisor must formulate a clean extension while retaining all prior obligations.
+C23-002	retain	audit_external_theory,ground_recommendations	Before presenting a gap as unavailable, reconcile it with the closest established result and inspect transferable proof mechanisms; limited depth applicability remains explicit.
+C23-003	tentative	answer_actual_question,make_structures_concrete	Neutral follow-ups ask for the counted object and simple asymptotic dependence; do not manufacture dissatisfaction or a permanent preference for one notation.
+C23-004	retain	check_matched_baseline,discriminate_mechanisms	The user explicitly invites generic and simpler alternatives to test whether the elaborate hierarchy is special; this is a practical numerical comparison request, not a ban on theory.
+C24-001	retain	recover_actual_state,deduplicate_reading	The resumed checkpoint specifies unfinished runs and prohibits repeating completed primary work; recover completed/pending status before spending again.
+C24-002	retain	coherent_explanation	The revised request specifies experiment design before findings with restrained self-contained prose; later label confusion qualifies the claimed delivery.
+C24-003	retain	make_comparisons_readable	An internal case label conceals the actual geometry and labels; translate it when presenting the result.
+C24-004	retain	check_matched_baseline	Strong feedback rejects an evaluation-selected best-of-two headline; report fixed comparator methods and their budgets separately.
+C24-005	retain	make_comparisons_readable	The user cannot interpret a control label; state the actual task and the claim it is intended to challenge.
+C24-006	retain	make_comparisons_readable,match_metric_to_question	Actual dictionary count is the desired resource axis; show transformations clearly and preserve the later x-axis revision rather than install log-log as a lasting choice.
+C24-007	tentative	make_comparisons_readable	Linear x with logarithmic y is a revision for this comparison suite, not a general chart-style preference; retain only as local display evidence.
+C24-008	retain	deliver_requested_content,use_task_appropriate_visuals	The explicit request is to see separate readable plots for all configurations; an opaque aggregation would not meet that inspection task.
+C24-009	retain	use_task_appropriate_visuals	The user supplies a known radial interface and asks for actual experiment/order selectors; reuse the effective view with honest available coverage.
+C24-010	retain	give_reasoned_judgment,deduplicate_reading,discriminate_mechanisms	The correction separates winning from growth in relative advantage and questions duplicate invariant cases; verify informativeness rather than default to more runs or a vague 'mixed' verdict.
+C24-011	retain	check_matched_baseline,match_metric_to_question	The user explicitly chooses separate trainable-count and total-storage matches; frozen resources must not disappear from a headline budget comparison.
+C24-012	retain	preserve_problem,qualify_claims	Adam and polishing did not test the commissioned canonical flow; disclose optimizer substitutions and retain the actual dynamical question.
+C24-013	tentative	use_task_appropriate_visuals	A display-amplitude adjustment improves this viewer, but its exact spread is a local choice, not a durable numerical preference.
+C24-014	retain	preserve_problem,qualify_claims	The user again questions canonicality after hidden initialization/backtracking/end-time changes; audit all model/protocol substitutions before interpreting the result.
+C24-015	retain	preserve_test_conditions,preserve_problem	Strong feedback says the smoother redesign removed the feature bottleneck; fix the confound while preserving the discriminating mechanism.
+C24-016	retain	respect_resource_limits	A surgical pilot should stop when it has answered the question negatively, rather than expand an unpromising branch.
+C24-017	retain	give_reasoned_judgment,preserve_problem	The user explicitly rejects echoing their tool suggestions; reason from the scientific intent and explore what actually works.
+C24-018	retain	preserve_problem,respect_source_scope	The user rejects a nearby unrestricted problem and specifies the book-supported admissible object class; understand that class before answering.
+C24-019	retain	qualify_claims	A hand-selected representable state is not evidence that canonical training selects it; disclose chosen parameters and actual attainability claims.
+C24-020	retain	execute_requested_method	Repeated clarification names a particular requested normal form; check that the delivered calculation matches it, while preserving the later acceptance that recursion remains.
+C24-021	retain	execute_requested_method,ground_recommendations	The user demands calculation after a premature obstruction claim; test the claimed obstacle against the mechanism and proceed beyond repeated admissions.
+C24-022	retain	make_structures_concrete,qualify_claims	The coefficients need an explicit formula and provenance separating the original calculus from an added approximation.
+C24-023	retain	make_structures_concrete,qualify_claims	The user cannot tell the role of P or the learning claim; define what the approximation targets and what it actually proves.
+C24-024	retain	minimize_notation	Replacing ambiguous subscripts with another invented vocabulary repeats the problem; repair using established domain symbols.
+C24-025	retain	minimize_notation	The corrected rewrite explicitly requires W for weights and x for inputs; apply the convention consistently throughout.
+C24-026	retain	minimize_notation	The user asks for the exact correspondence to earlier shorthand; a notation change must retain that translation rather than silently restart.
+C24-027	retain	execute_requested_method,qualify_claims	The user rejects an unrequested activation approximation in an exact derivation; disclose substitutions and gaps without installing an eternal ban on approximation or recursion.
+C24-028	retain	make_structures_concrete	The matrix-product dimension and per-neuron versus whole-population meaning should be explicit at introduction.
+C24-029	retain	make_structures_concrete	An overloaded W and ambiguous expectation require neuron indices, factor shapes and the actual averaging variable.
+C24-030	retain	make_structures_concrete	When asked what an object is, lead with its original forward/transpose operation; the no-conditioning request is local, not a general mathematical preference.
+C24-031	retain	give_reasoned_judgment,derive_with_substance	The user retracts an asserted simplification after a concrete reused-weight counterexample; a small defining-operation calculation can resolve disagreement without acquiescence.
+C24-032	retain	make_structures_concrete,minimize_notation	Trace Gaussian shorthand to the physical initialized layers and original weight sums in the canonical vocabulary.
+C24-033	retain	make_structures_concrete	The basis family's origin and role must precede its order notation; distinguish dictionary polynomials from an activation approximation.
+C24-034	retain	preserve_problem	The requested matrix, derivative-order shift and task-independence constraints are distinct; preserve the actual expanded object without universalizing this hierarchy design.
+C24-035	retain	deliver_requested_content	A report link does not satisfy the immediate request to see the radial plot; show the result inline.
+C24-036	retain	choose_tractable_method	Explicitly authorized independent runs should use both suitable GPUs when useful; this is scoped resource use, not blanket future permission.
+C24-037	retain	report_meaningful_progress	The user asks for comparative better/worse results as they arrive, not repeated activity statements without findings.
+C24-038	retain	check_matched_baseline,match_metric_to_question	Same hierarchy order hid widely different dictionary sizes; compare at nearby actual resource counts.
+C24-039	retain	match_metric_to_question	A supplied practical accuracy threshold changes what counts as meaningful improvement; preserve that interpretation without making RMS 0.1 universal.
+C24-040	retain	qualify_claims,measure_real_progress	The user checks whether a bound proves order convergence or a rate; conditional stability alone does not establish either desired improvement.
+C24-041	retain	give_reasoned_judgment,measure_real_progress	The user rejects superficial ideas, arbitrary quotas and manufactured certainty; test useful low-order value and offer one sound idea or an honest unresolved judgment.
+C24-042	retain	respect_decision_scope,preserve_problem	The explicit pivot discards a branch and supplies a premise for reasoning; do not revive the rejected branch or spend on proving the exempted premise.
+C24-043	retain	preserve_problem,make_structures_concrete	The correction says the specific forward/backward architecture and plateau-capable coupling were missed; address those constraints rather than substitute a generic framework.
+C24-044	retain	execute_requested_method,respect_source_scope	The requested first-principles compression must identify its assumptions and coupling law within the explicit no-external-research boundary.
+C24-045	retain	make_structures_concrete,minimize_notation	Unexplained states and sensitivities are called confusing; define meanings, dimensions and assumed versus derived coefficients before compact dynamics.
+C24-046	retain	match_reader_background	The user gives an exact comprehension boundary; focus on the unresolved Gaussian-sensitivity step rather than repeat the already-understood opening.
+C24-047	retain	preserve_problem	The assistant invented the stronger goal of eliminating a retained initial matrix and treated its difficulty as an obstacle to the actual subproblem.
+C24-048	retain	qualify_claims	The user asks about the formulation already defined; retract a capability overstatement and label added state as an extension.
+C24-049	retain	derive_with_substance,qualify_claims	The revised capability question explicitly requests reasoning, so a binary assurance would not suffice; distinguish retained state from evaluation cost.
+C24-050	retain	preserve_problem	A question about derivative support in the agreed system does not authorize replacing it with a PDE; answer within the actual formulation first.
+C24-051	retain	preserve_problem,derive_with_substance	The user grants compression for a conditional analysis; derive its requested interaction structure instead of repeating the already-understood existence gap.
+C24-052	retain	self_contained_consolidation	A whole-system rewrite must connect setup, storage, interactions and evolution in one ordered calculation.
+C24-053	retain	minimize_notation,self_contained_consolidation	Explicit activation formulas caused confusion; canonical phi notation and a complete coherent reissue are requested, qualifying any rule to expand every expression mechanically.
+C24-054	retain	preserve_problem,qualify_claims	A sufficient-state hypothesis does not imply separability or low rank; the correction rejects an unrequested stronger assumption.
+C24-055	retain	make_structures_concrete,qualify_claims	Population dependence and initialized-matrix mixing must be visible in arguments; local coordinates do not imply independent neuron laws.
+C24-056	retain	make_structures_concrete,derive_with_substance	The user authorizes a minimal hypothetical example to explain coupling in their chosen coordinates; clearly keep hypothetical dynamics distinct from derived neural laws.
+C24-057	retain	minimize_notation	Repeated alias overload is explicitly confusing; use physical quantities and dot derivatives rather than new names for every component.
+C24-058	retain	finish_requested_outcome,make_structures_concrete	The requested explicit autonomous toy requires evaluable reconstructors; another statement of the missing piece does not fulfill the granted hypothetical construction.
+C24-059	retain	make_structures_concrete	The revised request specifies state type, size, ownership and evolution; distinguish stored objects from derived ones and finite from population versions.
+C24-060	retain	make_structures_concrete	The user cannot locate the backward transpose; display both actions of the same operator instead of hiding one in another definition.
+C24-061	retain	self_contained_consolidation,minimize_notation	A return after a gap needs the complete relevant setup in familiar notation with concise relations; the ensuing omitted-model correction limits claimed success.
+C24-062	retain	preserve_problem,self_contained_consolidation	The recap silently switched toy models; explain identity changes and their assumptions together instead of requiring another prompt for the missing original.
+C24-063	retain	coherent_explanation,minimize_notation	The user says the account still misses the core and removes local notation; center the identified self-consistency question rather than defend accumulated scaffolding.
+C26-001	retain	qualify_claims,make_structures_concrete	The user cannot distinguish achieved scalar compression from a future target; state the actual retained populations and unclosed reduction.
+C26-002	retain	separate_speed_from_shape,match_metric_to_question	The user changes the evaluation target to final fitted test functions over the circle; trajectory mismatch is a different question.
+C26-003	retain	separate_speed_from_shape,diagnose_before_repair	A common time cap may compare a fitted network with an unfitted slow model; diagnose and address fitting before judging final-function agreement.
+C26-004	retain	match_metric_to_question	The population comparison needs sufficiently wide dense references; the exact 2048 requirement belongs to this experiment, while smaller widths remain implementation checks.
+C26-005	retain	choose_tractable_method	The user identifies imminent suitable GPU availability for large dense repeats; check actual capacity and validate the implementation before use.
+C25-001	retain	respect_resource_limits,carry_authorization_forward	A reserved GPU stays unavailable until explicit release, including to the scheduler; earlier two-GPU authorization is correspondingly narrowed.
+C26-006	exclude		Adding requested higher orders is a task-specific extension without a separate demonstrated persistent lesson; later discovery that the wrong hierarchy was used further limits the interpretation.
+C25-002	retain	choose_tractable_method,respect_resource_limits	The user accepts measured easy speedups and says to return to experiments; do not turn low-hanging optimization into another campaign.
+C26-007	retain	preserve_problem,qualify_claims	Strong frustration follows extensive experiments on a direct-from-dense model instead of the commissioned population reduction; start from the specified successful intermediate and mark the approximation step.
+C25-003	retain	finish_requested_outcome	The user immediately objects when the assistant ends after starting background runs; launching work is progress, not completion of the experiments.
+C26-008	retain	keep_research_structure_simple,preserve_content_during_changes	The user explicitly keeps the corrected continuation in this study while requesting recoverable removal of the abandoned branch's clutter; no automatic future push authority follows.
+C26-009	retain	self_contained_consolidation,qualify_claims	Repeated rewrites ask for the starting population model and exact-to-approximate transition; an unexplained later ODE is insufficient.
+C25-004	retain	diagnose_before_repair,qualify_claims	The user requests actual experimental evidence separating slow computation, slow learning, unfitted runs and genuine model disagreement before labeling instability.
+C25-005	retain	discriminate_mechanisms,choose_tractable_method	A quick ordinary-training positive control tests an implausible baseline failure; praise explicitly says to use it to repair the original flow experiment, not substitute the coarse-step result for flow.
+C25-006	retain	respect_resource_limits,respect_stop	The user stops a three-hour refinement campaign that should have been a quick rule of thumb; the earlier successful sanity check did not authorize exhaustive validation.
+C25-007	retain	diagnose_before_repair,choose_tractable_method	The runtime question demands measured loop/timing accountability, not only a conceptual model explanation; identify actual avoidable work.
+C25-008	retain	choose_tractable_method,respect_resource_limits,preserve_content_during_changes	The explicit rebuild asks for a compact fast implementation, approximate fitting tolerance and rollback checkpoint; preserve those constraints rather than chase exact convergence.
+C25-009	retain	respect_resource_limits,discriminate_mechanisms	Targeted praise follows one cheap measured tuning trial; retain the bounded accuracy/runtime experiment, not its setting as a global optimum.
+C25-010	retain	preserve_content_during_changes	The explicitly requested checkpoint is a prerequisite before extending the configuration family; it is not blanket permission for unrelated Git changes.
+C25-011	retain	respect_resource_limits,separate_speed_from_shape	The user asks for a small common setup adjustment and meaningful fitted comparisons without normalization detours; include training status with whole-domain error.
+C25-012	retain	preserve_problem,respect_resource_limits	A low-hanging configuration fix was wrongly expanded into changing architecture; preserve the model unless that change is authorized.
+C25-013	retain	choose_tractable_method,keep_research_structure_simple	The explicit objective is one configurable engine rather than task-specific solver branches; normalization is temporarily deferred and later explicitly restored.
+C25-014	retain	keep_research_structure_simple	The user questions proliferating scripts and asks for a small active implementation; reduce genuine duplication without adopting a universal one-file rule.
+C25-015	retain	preserve_content_during_changes,check_requested_coverage	A lower file count hid missing methods and baselines; preserve the functional suite against a rollback baseline, not merely the directory appearance.
+C25-016	retain	recover_actual_state,preserve_content_during_changes	After breaking the merge, the assistant should trace existing implementations itself rather than demand filenames the user does not know; expose naming discrepancies.
+C25-017	retain	respect_decision_scope	The emphatic report-only phase excludes implementation despite identified gaps; later approval, not discovery, releases that boundary.
+C25-018	retain	keep_research_structure_simple,preserve_content_during_changes	The user explicitly requires one active file for this suite, shared computation and a prechange checkpoint; retain the local constraint without imposing it on every project.
+C25-019	retain	verify_user_visible_outcome,finish_requested_outcome	Nineteen updates and equation checks do not demonstrate practical fitting/runtime; verify the representative end-to-end success criterion.
+C25-020	retain	respect_resource_limits,discriminate_mechanisms	Survey behavior first, then test cheap configuration improvements; avoid another broad tuning campaign under a practical sweep request.
+C25-021	retain	show_informative_failures,match_metric_to_question	The user asks for fitted-but-inaccurate failures hidden by medians; expose meaningful adverse cases together with both training errors.
+C25-022	retain	choose_tractable_method,verify_user_visible_outcome	Integrate the mechanism into the existing efficient path and demonstrate fitting, runtime and reference agreement; a second implementation or equation-only test is insufficient.
+C25-023	retain	show_informative_failures	The report must distinguish dense underfitting, approximation underfitting and fitted disagreement while preserving every result.
+C25-024	retain	show_informative_failures,respect_decision_scope	The user now explicitly requests normalization after deferring it; preserve the revision and the separate failure categories, not a permanent anti-normalization preference.
+C25-025	retain	report_actual_delivery_state	The follow-up exposes remaining uncommitted work after a completion claim; distinguish the committed deliverable, concurrent notes and ignored generated artifacts.
+C27-001	retain	recover_actual_state,deliver_requested_content,finish_requested_outcome	Continue from the complete current manuscript and exact model; put the explanatory heart in chat and long proofs in artifacts rather than stop at a plan.
+C27-002	retain	coherent_explanation,make_structures_concrete	The user cannot identify setup, analyzed question and proved result in the prior report; lead with those concrete objects.
+C27-003	retain	preserve_problem	The explicit repeated instruction fixes the population dynamical object; do not revert to the more familiar learned dense model.
+C27-004	retain	measure_real_progress	The user explicitly rejects obvious facts relabeled as discoveries; identify a non-obvious mechanism and its substantive consequence.
+C27-005	retain	coherent_explanation	The key-insight request needs a plain conceptual claim and minimal mechanism, rather than another long list of technical objects.
+C28-001	tentative	match_metric_to_question,qualify_claims	The adopted handoff defines end-to-end fidelity and complete cost accounting, but is not independent testimony that the claimed run satisfied them.
+C28-002	tentative	preserve_problem,qualify_claims	Original context supports making ancestry and parent validation explicit, but the opening briefing does not cleanly prohibit every direct-from-dense candidate; this is weaker than C26-007's admitted deviation.
+C28-003	retain	qualify_claims,ground_recommendations	The methodological challenge asks why the route changed and what accuracy/state-size refinement exists; absence must be admitted, while the subsequent rejection prevents inferring a demand to restore the old route.
+C27-006	retain	minimize_notation,make_structures_concrete	A collision between mean-predictor and sample-count notation caused confusion; define the averaging operation and distinguish the predictors, after which understanding is confirmed.
+C27-007	retain	preserve_problem,qualify_claims	Concentration around a finite-width mean leaves the requested mean-to-population bias uncontrolled; preserve the full target error.
+C27-008	retain	qualify_claims	A nonvanishing remainder defeats the advertised vanishing full-error guarantee; check every term in the relevant limit before presenting a rate.
+C28-004	retain	respect_decision_scope	An explicit active-direction rejection sets older methods aside; later permission to explain their history does not automatically revive them as research foundations.
+C28-005	tentative	make_structures_concrete,check_requested_coverage	The ordinary inventory questions distinguish study folders from proposal count and active status; do not invent dissatisfaction.
+C27-009	retain	qualify_claims	The user asks for explicit cutoff dependence under joint scaling; a fixed-parameter constant can conceal loss of the headline result or a changing target.
+C28-006	retain	minimize_notation,coherent_explanation	The user explicitly requests the canonical-notation explanation workflow; the absent later verdict prevents assuming successful delivery.
+C27-010	retain	qualify_claims	The adopted strategy explicitly requires all transfer terms and finite-system estimates; population-only control does not establish the actual comparison.
+C27-011	retain	qualify_claims,ground_recommendations	The user distinguishes proved, tried-and-blocked and untried estimates; failure of a stronger method does not show a weaker route was attempted or impossible.
+C27-012	retain	respect_resource_limits,respect_decision_scope	A bounded sensitivity check permits only quick available-GPU experiments; the later instruction drops that route, so stay within the analytical assessment.
+C27-013	retain	remove_unnecessary_intermediate	The user's same-width comparison bypasses a harder intermediate theorem and draws emphatic thanks; verify the original framing and retain the later orthogonality qualification.
+C27-014	exclude		Original preceding answers already explicitly list orthogonal inputs; the user's 'remove that' is a request for a broader result, not clean evidence that the restriction was concealed or a distinct durable response lesson.
+C27-015	retain	attack_positive_and_negative,freeze_meaningful_target	The user replaces stalled conditional reductions with a useful upper-bound or constructive-lower-bound criterion and permits switching routes; subsequent praise makes this a strong prompting-strategy candidate.
+C27-016	retain	preserve_problem,attack_positive_and_negative	Width doubling/interpolation are optional means to the actual dense-to-population target; keep broad positive/negative freedom without hiding difficulty in conditions.
+C27-017	retain	match_metric_to_question,preserve_problem	Reducing memory order did not reduce the requested width factor; preserve the actual compression axis even when the side result is interesting.
+C27-018	retain	preserve_problem,qualify_claims	A baseline Gaussian-sampling lower bound does not rule out coordinated optimized compression, the very solution class under investigation.
+C27-019	retain	preserve_problem	The user rejects making the reference architecture easier; compress the realized fixed-width model with the requested uniform error scope.
+C27-020	retain	check_requested_coverage,qualify_claims	The requested general extension includes distinct sign regimes; check both rather than generalize from a cooperative case.
+C27-021	retain	controlled_generalization	The user's optional modular plan separates generality axes before composition; verify the estimates actually compose rather than assuming independent extensions can be merged.
+C27-022	retain	expose_parameter_dependence	The ordinary question discovers sample count hidden in the prefactor; distinguish fixed-data from growing-data statements.
+C27-023	retain	expose_parameter_dependence,qualify_claims	The user identifies compounded sample penalties; expose their source in constants and admissibility and distinguish proof artifacts from necessity.
+C27-024	retain	expose_parameter_dependence	The user expands a normalized gap to reveal hidden sample powers; substitute back into original quantities before evaluating the bound.
+C27-025	retain	expose_parameter_dependence,preserve_problem	Algebraically eliminating a parameter is not an improvement if it weakens the actual admissible regime; the rejection preserves the previous threshold.
+C27-026	retain	expose_parameter_dependence	Effectiveness requires actual constants and starting thresholds, not an attractive asymptotic exponent with exponential dependencies hidden.
+C27-027	retain	self_contained_consolidation,expose_parameter_dependence	The compact integrated theorem must use compatible sharp results and the user's primary geometry parameter consistently.
+C27-028	retain	expose_parameter_dependence,make_structures_concrete	A placeholder C of depth/dimension/geometry does not provide the requested explicit functional dependence; define finite formulas or recurrences.
+C27-029	retain	expose_parameter_dependence,measure_real_progress	Astronomical constants call for an audit of avoidable proof losses; a coarse sufficient envelope should not be presented as intrinsic behavior.
+C27-030	retain	preserve_problem,expose_parameter_dependence	Replacing dimension by rank does not improve the motivating full-rank exponent; check the actual worst case.
+C27-031	retain	qualify_claims,make_structures_concrete	Every admitted activation needs a defined finite coefficient; a named broad class cannot exceed the range of the supplied definition.
+C27-032	retain	render_for_surface,deliver_requested_content	A reported rendering failure requires the complete requested statement again in simpler supported blocks.
+C27-033	retain	make_structures_concrete,preserve_problem	Write second-moment normalization unambiguously and distinguish centering; tiny activations cannot manufacture realism-preserving favorable constants.
+C27-034	retain	qualify_claims,check_requested_coverage	A broader fitting theorem does not automatically strengthen the full compression/error package; compare all guarantees and metrics.
+C27-035	retain	freeze_meaningful_target,expose_parameter_dependence,respect_decision_scope	The preauthorization synchronization needs concrete requested inequalities, not a broad research narrative or unspecified coefficients.
+C27-036	retain	expose_parameter_dependence,self_contained_consolidation	Aligned whole-sphere all-time quantities still need actual coefficient functions; new placeholders do not satisfy a quantitative integrated target.
+C27-037	retain	preserve_problem,qualify_claims	Unifying scope must not weaken separate comparisons to a common maximum; optimize each guarantee while retaining a common interface.
+C27-038	retain	respect_decision_scope,freeze_meaningful_target	The user asked to specify the integrated plan, not prove it or narrate components being added; provide a reviewable specification first.
+C27-039	retain	remove_unnecessary_intermediate,expose_parameter_dependence	Reuse an adequate general theorem rather than require a sharper special case; retain actual label magnitude and separate aspirational linear-sample optimization from a promised condition.
+C27-040	retain	preserve_problem,finish_requested_outcome	Angry feedback identifies a fully general commission replaced by tractable one-input side results; address the scope failure instead of explaining why the narrower constants look favorable.
+C29-001	retain	expose_parameter_dependence,check_requested_coverage	Headlines omitted the actual upper, threshold, storage and inverse-accuracy guarantees; concise reporting still needs the quantitative core.
+C29-002	retain	minimize_notation,self_contained_consolidation	The attempted repair introduced an excessive helper vocabulary; use few canonical global symbols and define the shared setup once.
+C29-003	retain	respect_decision_scope,self_contained_consolidation	The user explicitly requests interface harmonization of existing mathematics without new proof work; preserve the prior details and conventions.
+C29-004	retain	minimize_notation	The user questions an unnecessary asymptotic subscript; ordinary notation plus declared fixed parameters avoids another alias.
+C29-005	retain	self_contained_consolidation,check_requested_coverage	The user requests one current sharp integrated account rather than split historical result summaries; synchronize genuine refinements without retaining obsolete competitors.
+C29-006	retain	expose_parameter_dependence,preserve_problem	A growth tier does not identify independent parameters; the correction rejects setting them equal and comparing incomparable products.
+C29-007	retain	expose_parameter_dependence	The explicit two-stage interface separates a supplied-parameter guarantee from inverse accuracy/confidence choices and later order optimization.
+C29-008	retain	minimize_notation,expose_parameter_dependence	The correction requests written-out logs and centralized valid qualifications; compact formulas should retain order dependence rather than hide it under extra aliases.
+C29-009	retain	self_contained_consolidation,qualify_claims	Praise for the compact headline is followed by a layered exact-statement/proof requirement; suppressions allowed in headlines must not leak into the detailed theorem.
+C29-010	retain	make_comparisons_readable,render_for_surface	The user requests expanded dense storage and no boxes; original C13-011 also explicitly rejects boxed equations, so the format preference has cross-chat support rather than being a singleton.
+C29-011	retain	make_structures_concrete,qualify_claims	Quadrature is unclear and then mistaken for training before initialization; specify the actual evaluation/integration operation and its distinction from rollout.
+C29-012	retain	answer_actual_question	The user explicitly says the dependence question was not answered; address data-oblivious versus training-data-dependent construction before adjacent query geometry.
+C29-013	retain	expose_parameter_dependence	The initial cost stage requires all supplied truncation/quadrature variables before optimization; do not eliminate them prematurely.
+C29-014	retain	match_metric_to_question,expose_parameter_dependence	The requested cost accounting separates warmup, training and incremental query work, including creation and peak memory under the stated baseline.
+C29-015	retain	answer_actual_question,expose_parameter_dependence	After detailed tradeoffs the user now requests an accuracy-matched headline with internal orders eliminated; this is a second reporting stage, not a contradiction of exposing them earlier.
+C29-016	retain	match_metric_to_question,preserve_problem	The clarified efficiency benchmark is total Euler work, not horizon alone; do not literalize physical-time coverage into the wrong prohibition.
+C29-017	retain	answer_actual_question,qualify_claims	The practical winner question explicitly sets certificates aside; compare plausible costs at the given widths and label an unbenchmarked prediction as such.
+C29-018	retain	make_comparisons_readable,match_metric_to_question	The requested compact method-column table preserves learned versus total state and major parameters; local table styling is not a universal template.
+C29-019	retain	expose_parameter_dependence,make_comparisons_readable	The user says simplification was unfinished; remove dominated width terms while keeping same-tier parameters distinct, rather than setting them equal.
+C29-020	retain	expose_parameter_dependence	The user explicitly asks for label amplitude in both methods; keep the accuracy target visible wherever cancellation is claimed.
+C29-021	retain	measure_real_progress,expose_parameter_dependence	The user discovers that a lower displayed power is only a weaker rewriting; do not report it as a genuine compression improvement.
+C29-022	retain	expose_parameter_dependence	The user explicitly disallows spending the small-label condition to hide other dependencies in the canonical comparison; preserve the chosen validity-versus-cost interface.
+C29-023	retain	measure_real_progress,give_reasoned_judgment	Frustration targets repeated incompatible improvement claims; maintain one stable account separating new theorems, changed targets and algebraic restatements.
+C29-024	retain	self_contained_consolidation	The user approves a complete headline and asks to make it the current leading account; remove misleading alternatives while preserving the accepted substance.
+C29-025	retain	measure_real_progress,preserve_problem	The unresolved regime is multiple inputs; already-known one-sample facts do not advance that commission.
+C30-001	tentative	verify_execution_context	An adopted diagnostic report conflicts with earlier GPU visibility; reconcile the distinct contexts without treating pasted prose as independent personal testimony.
+C30-002	retain	deliver_requested_content,respect_decision_scope	The user explicitly requests a terminal workflow instead of menu instructions and supplies access context; satisfy that delivery choice rather than infer a permanent UI aversion.
+C29-026	retain	make_structures_concrete,derive_with_substance	The construction remains mysterious after a theorem-only announcement; explain its actual recipe and why it works.
+C29-027	retain	preserve_problem,qualify_claims	Engineered fixed-width positive-probability basins do not answer the intended typical canonical-Gaussian large-width question.
+C29-028	retain	qualify_claims,make_structures_concrete	The user distinguishes ambient dimension, input span and nonlinear feature rank; explain the proof restriction without declaring it scientifically necessary.
+C29-029	retain	coherent_explanation,qualify_claims	After a technical gap list the user still asks what was proved; state the exact claim and logical consequence plainly.
+C29-030	retain	finish_requested_outcome,attack_positive_and_negative	Repeated frustration rejects stopping at incomplete lemmas and explicitly requests switching between constructive negative and positive routes at serious obstructions.
+C29-031	retain	preserve_problem,measure_real_progress	A width-one partial counterexample is expressly irrelevant to the commissioned large-width resolution; do not count a tractable regime substitution as progress.
+C29-032	retain	freeze_meaningful_target,make_structures_concrete	A compact loophole-free conjecture needs explicit quantifiers, probability/limit order and norm convention; the later allowed normalization choice remains visible.
+C29-033	retain	execute_requested_method	The final correction asks for the actual two-step population construction and response objects, not a scalar invariant or conditional nearby result.

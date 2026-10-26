@@ -1,0 +1,251 @@
+{
+  "sample": "C04",
+  "packet_sha256": "26fabdd6b759dddc2cad386a4a0696fc1a62030362a77ced152b2914d9e36a40",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "substantive_user_indices": [
+      2,
+      6,
+      10,
+      13,
+      16,
+      20,
+      24,
+      26,
+      29,
+      32,
+      35,
+      38,
+      41,
+      44,
+      48,
+      51,
+      54,
+      57
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      11,
+      12,
+      14,
+      15,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      25,
+      27,
+      28,
+      30,
+      31,
+      33,
+      34,
+      36,
+      37,
+      39,
+      40,
+      42,
+      43,
+      45,
+      46,
+      49,
+      50,
+      52,
+      53,
+      55,
+      56,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "Setup messages 1, 5, and 47 were excluded by the supplied reading view, as required. All non-setup discussion text was read in four complete, bounded outputs, including messages split across page boundaries. Historical product, pricing, storage, and execution claims were not independently verified."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C04-001",
+      "signal_indices": [
+        6
+      ],
+      "context_before_indices": [],
+      "initial_user_index": 2,
+      "assistant_answer_indices": [
+        3,
+        4,
+        7,
+        8,
+        9
+      ],
+      "followup_user_index": 6,
+      "other_context_indices": [],
+      "signal_type": [
+        "clarification",
+        "explicit_motive"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asked why weekly usage was repeatedly reset without their action. The first answer offered several possible explanations and an account-security check. The user then supplied the successive refill/reset-date timeline, repeated that they had not requested resets, and said they were happy about the benefit but wanted to understand its cause and whether they qualified for more usage. The next answer used the timeline to explain automatic refills and distinguished them from a permanent entitlement increase. There is no later user evaluation of that explanation.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For an unexpected favorable account change, this user may be seeking a causal explanation and eligibility rules rather than remediation; preserve their stated exclusions and motive when framing the answer.",
+          "future_trigger": "The user reports an unsolicited benefit or quota change, rules out their own action, or says they are pleased but want to know why it happened.",
+          "response_change": "Lead with the plausible mechanism, use the concrete timeline to discriminate explanations, and distinguish an automatic bonus from a lasting plan change before expanding into troubleshooting.",
+          "persistence_reason": "The clarification explicitly separates liking the outcome from wanting to understand the mechanism, which could recur in explanations of account or service behavior.",
+          "scope": "Unexpected beneficial service/account behavior; it does not establish that the user generally dislikes security checks or troubleshooting.",
+          "uncertainty": "Low-confidence transfer beyond this episode: the user was adding diagnostic facts and did not explicitly criticize the first answer or reject its security advice. The factual cause asserted by the assistant is unverified."
+        }
+      ],
+      "availability_after_index": 6,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": [
+        "The exchange supports a tentative framing lesson, not a durable preference against troubleshooting. No subsequent user confirmation establishes that the revised explanation was correct or satisfactory."
+      ]
+    },
+    {
+      "local_id": "C04-002",
+      "signal_indices": [
+        20
+      ],
+      "context_before_indices": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "initial_user_index": 16,
+      "assistant_answer_indices": [
+        17,
+        18,
+        19,
+        21,
+        22,
+        23
+      ],
+      "followup_user_index": 20,
+      "other_context_indices": [
+        24,
+        25
+      ],
+      "signal_type": [
+        "clarification",
+        "explicit_sourcing_request"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After asking about buying extra capacity and resets, the user requested an official or unofficial exchange rate between credits and Pro weekly-usage percentage points. The assistant gave a conversion range, tables, and source caveats. The user clarified the real decision: whether about $50 per week could buy something comparable to their full weekly allowance or much less, and explicitly requested unofficial head-to-head measurements because an official comparison might not exist. The revised answer led with the small fraction of a weekly allowance, then showed the calculation and comparisons. The user reacted with surprise at the economics, not explicit praise or criticism of the answer.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When this user asks about a technical usage or price conversion, identify the concrete purchasing comparison and answer its order of magnitude directly before presenting detailed accounting.",
+          "future_trigger": "The user compares a subscription allowance with metered top-ups or asks whether a stated budget buys comparable usable capacity.",
+          "response_change": "Express the proposed spend as a fraction of the existing allowance and give a plain-language magnitude comparison first; use the unit conversion and caveats to substantiate that decision.",
+          "persistence_reason": "The user explicitly restated the underlying practical question after receiving technically relevant conversions, suggesting that decision-oriented framing could prevent similar restatements.",
+          "scope": "Budget-versus-capacity comparisons, especially when abstract credit units obscure how much work a purchase buys.",
+          "uncertainty": "This may be a clarification of this particular question rather than a general personal preference. The earlier answer already contained related cost equivalents; the record does not establish that the user disliked its detail."
+        },
+        {
+          "lesson": "For an undisclosed commercial conversion, this user is willing to use unofficial empirical head-to-head comparisons when the official sources do not answer the practical question.",
+          "future_trigger": "An account allowance or pricing denominator is unpublished and the user needs a real-world comparison rather than only the published rate card.",
+          "response_change": "Look for measurements tracking both quantities, explain how they map to the user’s question, and label the resulting estimate as unofficial instead of stopping at the absence of official disclosure.",
+          "persistence_reason": "The user expressly names the evidentiary alternative they want, with a reason for using it, which could apply to future opaque product-limit comparisons.",
+          "scope": "Empirical product-usage estimates with clear uncertainty; this does not authorize replacing authoritative sources generally or treating anecdotes as established facts.",
+          "uncertainty": "The sourcing instruction is explicit but context-specific. No sources or numerical claims in the historical response were independently checked, and the user’s subsequent surprise concerns the economics rather than source quality."
+        }
+      ],
+      "availability_after_index": 20,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "Message 24 is preserved as the subsequent reaction but is not interpreted as praise of the response method. This record extracts response framing and evidence selection, not the historical conversion figures."
+      ]
+    },
+    {
+      "local_id": "C04-003",
+      "signal_indices": [
+        44,
+        48
+      ],
+      "context_before_indices": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "initial_user_index": 44,
+      "assistant_answer_indices": [
+        45,
+        46,
+        49,
+        50
+      ],
+      "followup_user_index": 48,
+      "other_context_indices": [],
+      "signal_type": [
+        "correction",
+        "repeated_clarification"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user initially asked whether local project chats were part of Git. The discussion expanded into worktrees, branches, detached commits, and which working directory particular threads used. The user then explicitly corrected the referent: they meant the text of this very chat and whether that text was in the repository. After the assistant answered that repository-storage question, the user asked whether this meant the text was stored only on OpenAI servers. The assistant corrected that implication and reported a separate local session record. The follow-up is treated as a question exposing an ambiguity, not evidence of anger or dissatisfaction.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When this user asks where a chat/thread is stored, keep the conversation text distinct from the repository, branch, and working environment associated with it.",
+          "future_trigger": "A question about a chat or thread being in Git, saved locally, transferable, backed up, or available to another account/agent.",
+          "response_change": "State where the transcript itself lives first, then separately explain its pointer to a project or checkout; do not let worktree/branch topology displace the transcript-storage question.",
+          "persistence_reason": "The user returned explicitly to the literal conversation after several technically relevant environment explanations, making the intended referent especially clear for similar future questions.",
+          "scope": "Codex/chat storage and project-association explanations; it does not mean Git explanations are generally unwelcome, since the user also asked genuine follow-up questions about worktrees.",
+          "uncertainty": "The intervening Git questions were real user questions, so the entire branch/worktree discussion should not be classified as unwanted. The clear correction concerns the return to transcript storage at message 44."
+        },
+        {
+          "lesson": "In storage explanations for this user, distinguish outside the Git repository, elsewhere on the executing machine, and on service servers; absence from Git does not answer local-versus-remote storage.",
+          "future_trigger": "The user asks whether chat data is in a project, only in the cloud, or locally accessible, particularly in an SSH/remote-host setup.",
+          "response_change": "Give a location-by-location answer, specify which computer “local” means, and verify available session storage before making a solely-server-side claim or implication.",
+          "persistence_reason": "The user immediately tested the inference from “not in the repository” to “only on servers,” showing that the storage layers matter to their understanding and later cross-account/agent-access questions.",
+          "scope": "Data-location and remote-host explanations. Exact paths and storage architecture must be rechecked in a future environment.",
+          "uncertainty": "Message 48 is a normal follow-up, not an explicit negative evaluation. The local-file claim is the historical assistant’s report, not independently verified evidence of the app’s current storage architecture."
+        }
+      ],
+      "availability_after_index": 50,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        48,
+        49,
+        50
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The first request and intervening answers are kept as context; no dissatisfaction is inferred from ordinary Git questions. Message 50 supplies an assistant correction, not independent human feedback or independently verified storage facts."
+      ]
+    }
+  ]
+}

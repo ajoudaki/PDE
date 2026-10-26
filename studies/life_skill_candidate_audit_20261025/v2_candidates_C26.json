@@ -1,0 +1,590 @@
+{
+  "sample": "C26",
+  "packet_sha256": "5084a5d996f8c76367c3e6ff14893c759e18b5994f5405f636181b299cacdcfa",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "substantive_user_indices": [
+      2,
+      10,
+      12,
+      19,
+      27,
+      30,
+      34,
+      41,
+      43,
+      45,
+      51,
+      65,
+      68,
+      71,
+      78,
+      82,
+      84
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      31,
+      32,
+      33,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      42,
+      44,
+      46,
+      47,
+      48,
+      49,
+      50,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      66,
+      67,
+      69,
+      70,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      79,
+      80,
+      81,
+      83,
+      85
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "All six complete reading pages were read with bounded, nontruncated outputs, including continuations across page boundaries. Page byte lengths and hashes were checked against the manifest.",
+      "M1 is automatic setup and was excluded as instructed. No linked study artifacts, code, images, attachments, external scientific sources, or other conversations were read.",
+      "Scientific assertions, numerical results, claimed executions, and archive/push success are historical assistant claims rather than independently verified outcomes. Behavioral lessons below are candidates, not accepted persistent memories."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C26-001",
+      "signal_indices": [
+        10
+      ],
+      "context_before_indices": [],
+      "initial_user_index": 2,
+      "assistant_answer_indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "followup_user_index": 10,
+      "other_context_indices": [
+        11
+      ],
+      "signal_type": [
+        "clarification",
+        "possible_conceptual_confusion"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After an assessment mixing the existing population closure with a proposed further aggregate reduction, the user asks whether the new compression actually has only scalars or still retains populations. The assistant clarifies that scalar-only evolution was a target, while the existing construction still retained neurons and no closed scalar law had yet been derived.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When describing a proposed compression, explicitly distinguish the state actually retained by the current implementation from the state a future reduction is intended to retain.",
+          "future_trigger": "A proposal changes a model from neuron populations to aggregate-only dynamics, especially when the discussion contains both an existing model and a new target.",
+          "response_change": "State early whether neurons, population vectors, dense matrices, or only width-independent scalar coordinates remain at initialization and during evolution; say whether the scalar evolution law has actually been derived.",
+          "persistence_reason": "The user immediately requested this distinction after a long answer, suggesting that concrete retained-state accounting can prevent an otherwise plausible but ambiguous model explanation.",
+          "scope": "Compression and reduced-dynamics discussions; this does not establish a preference for scalar models in unrelated tasks.",
+          "uncertainty": "The follow-up is an ordinary clarification, not evidence of frustration or a general writing complaint. It could reflect only the novelty of this particular construction."
+        }
+      ],
+      "availability_after_index": 10,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "No later human reaction specifically validates the clarification in M11."
+      ]
+    },
+    {
+      "local_id": "C26-002",
+      "signal_indices": [
+        19
+      ],
+      "context_before_indices": [
+        12,
+        18
+      ],
+      "initial_user_index": 19,
+      "assistant_answer_indices": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "followup_user_index": 27,
+      "other_context_indices": [
+        28,
+        29
+      ],
+      "signal_type": [
+        "evaluation_criterion_change",
+        "explicit_methodological_request"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "Following a negative comparison based on training trajectories, the user asks to define compressed predictions on every circle input and judge the RMS difference of final fitted test functions instead of loss-curve mismatch. The assistant implements a passive-test-output comparison and reports that the criterion changes the assessment. The next user asks why the eight-point compressed runs have not fitted.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For this user's approximation studies, distinguish reproducing training-time dynamics from reproducing the trained function; the latter may be the decision-relevant target even when learning speeds differ.",
+          "future_trigger": "Evaluating a compressed learner when the intended observable is its final prediction function and an initial analysis emphasizes trajectory or loss-curve error.",
+          "response_change": "Define the test function over the relevant input domain and compare final functions using a domain-wide RMS metric, with models allowed their own stopping times at comparable low training loss; report trajectory error separately.",
+          "persistence_reason": "The user explicitly redirected the scientific success criterion after seeing the trajectory-based result. This reveals a reusable decision about choosing evaluation metrics to match the intended observable.",
+          "scope": "Compressed-versus-reference learning experiments, particularly the circle-input setting. It does not imply that trajectory fidelity is never relevant.",
+          "uncertainty": "The concrete full-circle RMS metric is task-specific; a durable preference for that exact metric on other input domains is not established."
+        }
+      ],
+      "availability_after_index": 19,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        30,
+        34
+      ],
+      "confidence": "medium",
+      "limitations": [
+        "M27 is a follow-up about unfinished fitting, not praise or an explicit verdict on the new metric. Later M30/M34 refine how to obtain comparable fitted endpoints and are retained as a separate interaction."
+      ]
+    },
+    {
+      "local_id": "C26-003",
+      "signal_indices": [
+        30,
+        34
+      ],
+      "context_before_indices": [
+        19,
+        26,
+        27,
+        28,
+        29
+      ],
+      "initial_user_index": 30,
+      "assistant_answer_indices": [
+        31,
+        32,
+        33
+      ],
+      "followup_user_index": 34,
+      "other_context_indices": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "signal_type": [
+        "correction",
+        "clarification",
+        "explicit_methodological_request"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After the assistant explains that compressed runs remain unfitted at a time cap, the user proposes that their physical timescale may be much slower than dense training. While the longer runs are being prepared, the user clarifies that the computational task is to diagnose and counter the slowdown in a principled way so the compressed model reaches comparably low loss before test performance is assessed. The assistant later reports efficient implicit-solver fits and then evaluates the test functions.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Do not let a common physical-time cap stand in for a final-function comparison when the compressed model may simply train on a much slower timescale.",
+          "future_trigger": "A compressed model misses a reference model's training-loss target while residuals are still decaying, especially when the intended comparison is after fitting.",
+          "response_change": "Check whether failure to fit reflects conditioning or slower dynamics, allow model-specific horizons, and seek an efficient principled numerical method to reach comparable loss before judging the final test function.",
+          "persistence_reason": "The user gives a direct correction and then restates the computational objective, separating practical solver work from the scientific endpoint question.",
+          "scope": "Endpoint comparisons with potentially stiff or poorly conditioned compressed dynamics. A true instability or impossible target still requires separate diagnosis.",
+          "uncertainty": "The user did not prescribe a particular solver or require unconditional monotone loss. The successful solver and preservation of the model's path are assistant-reported choices, not independently endorsed standing preferences."
+        },
+        {
+          "lesson": "Treat unexplained slow loss decay as a mechanism to diagnose and address, rather than merely an obstacle to reporting the requested comparison.",
+          "future_trigger": "An experiment cannot yet compare test performance because one model has not reached the agreed fitting criterion.",
+          "response_change": "Identify the slow directions or numerical restrictions, explain the diagnosis, and test a principled computational remedy before closing the comparison as unavailable.",
+          "persistence_reason": "M34 explicitly frames the desired work as finding the causes of slowdown and countering them to complete the comparison.",
+          "scope": "Numerical training and comparison workflows; it is not authorization to change the mathematical model silently.",
+          "uncertainty": "This could be local research steering rather than a broad general preference; no particular numerical remedy is mandated."
+        }
+      ],
+      "availability_after_index": 34,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "The report of eventual fitting is assistant evidence only. There is no explicit human reaction to M40's solver or endpoint result."
+      ]
+    },
+    {
+      "local_id": "C26-004",
+      "signal_indices": [
+        41,
+        43
+      ],
+      "context_before_indices": [
+        18,
+        40
+      ],
+      "initial_user_index": 41,
+      "assistant_answer_indices": [
+        42
+      ],
+      "followup_user_index": 43,
+      "other_context_indices": [
+        44,
+        47,
+        48,
+        49,
+        50
+      ],
+      "signal_type": [
+        "correction",
+        "frustration",
+        "revised_requirement"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user objects that dense widths 128 and 256 are too small, first requesting 1024 or 2048 at least and then tightening the requirement to at least 2048 because the intended comparison concerns populations. The assistant agrees to repeat at width 2048.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For this population-scale neural comparison, use dense widths of at least 2048 for the reported scientific experiment and label smaller widths as implementation checks.",
+          "future_trigger": "Selecting dense reference widths for population-closure or scalar-compression experiments in the same research setting.",
+          "response_change": "Choose at least 2048 neurons per hidden layer for the main dense comparison and make any feasibility pilot's smaller scale explicit before treating it as evidence about population behavior.",
+          "persistence_reason": "The user repeats the objection and makes the intended population scale explicit, giving a concrete future experimental design constraint.",
+          "scope": "This neural population-model investigation. Width 2048 is a user-imposed empirical scale and does not itself prove convergence to an infinite-width population limit.",
+          "uncertainty": "The minimum was revised from 1024-or-2048 to 2048 within the exchange. It should not be generalized to all architectures or future numerical tasks."
+        }
+      ],
+      "availability_after_index": 43,
+      "duplicate_or_revision_indices": [
+        43
+      ],
+      "later_update_indices": [
+        43
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The repeated request is one revised interaction, not two independent demonstrations. No subsequent human verification of the rerun is present."
+      ]
+    },
+    {
+      "local_id": "C26-005",
+      "signal_indices": [
+        45
+      ],
+      "context_before_indices": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "initial_user_index": 45,
+      "assistant_answer_indices": [
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "followup_user_index": null,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_resource_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "During preparation of width-2048 repeats, the user says a GPU is or will soon be available and explicitly asks to run the dense experiments on GPU. The assistant reports waiting for availability, validating the GPU implementation, and beginning the runs.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For large dense-network experiments in this working environment, check available GPU capacity and use it when the user indicates that a device is becoming available.",
+          "future_trigger": "Planning costly dense training runs on the same project infrastructure, with GPU availability known or anticipated.",
+          "response_change": "Inspect device availability, prepare the GPU path, and place dense experiments on a suitable available GPU rather than overlooking the indicated compute resource.",
+          "persistence_reason": "The user explicitly specifies the compute placement at the point when larger experiments are being planned; remembering this can affect subsequent practical execution choices.",
+          "scope": "Dense training on the current compute environment. The statement gives no permission to disrupt other GPU jobs or assume a GPU is permanently free.",
+          "uncertainty": "This may be only a temporary resource instruction for the current runs. It is a low-confidence durable-memory candidate, not evidence of a universal GPU preference."
+        }
+      ],
+      "availability_after_index": 45,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "low",
+      "limitations": [
+        "There is no GPU-specific subsequent user reaction. Device availability and actual execution were only claimed by the assistant."
+      ]
+    },
+    {
+      "local_id": "C26-006",
+      "signal_indices": [
+        51
+      ],
+      "context_before_indices": [
+        40,
+        47,
+        50
+      ],
+      "initial_user_index": 51,
+      "assistant_answer_indices": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "followup_user_index": null,
+      "other_context_indices": [
+        65,
+        67,
+        68
+      ],
+      "signal_type": [
+        "explicit_methodological_request",
+        "priority_emphasis"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "The user asks to add orders 5 and 6 to the eight-point comparison because earlier order 4 improved circle-test RMS over order 2, calling this an important test. The assistant runs the higher orders and reports mixed or unstable results. Later the user discovers that all these orders belonged to a different direct-from-dense construction, so their scientific relevance to the intended population reduction is restricted.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When a higher approximation order has improved the target observable, include the next meaningful orders in the empirical assessment before ending the investigation of that improvement axis.",
+          "future_trigger": "An approximation study reports better final test-function fidelity at a higher retained order and is deciding which comparisons to run next.",
+          "response_change": "Propose or run an order-dependence comparison at matched fitting criteria and common references, checking whether improvement continues rather than extrapolating from two orders.",
+          "persistence_reason": "The user identifies a promising numerical trend and explicitly elevates systematic testing of it as important, suggesting a reusable experimental-design behavior.",
+          "scope": "Approximation hierarchies with a meaningful order parameter. The lesson is not a standing request for literal orders 5 and 6, nor an assumption that higher order must improve accuracy.",
+          "uncertainty": "This is an inferred methodological lesson from a one-time experiment request. Moreover, the later provenance correction means the requested order comparison was applied to the wrong scientific model."
+        }
+      ],
+      "availability_after_index": 51,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        65,
+        68
+      ],
+      "confidence": "medium",
+      "limitations": [
+        "No user reaction directly endorses the higher-order results. M65/M68 later reject the underlying starting model; that qualification must accompany any reuse of this interaction."
+      ]
+    },
+    {
+      "local_id": "C26-007",
+      "signal_indices": [
+        65,
+        68
+      ],
+      "context_before_indices": [
+        2,
+        9,
+        11,
+        12,
+        18,
+        64
+      ],
+      "initial_user_index": 65,
+      "assistant_answer_indices": [
+        66,
+        67
+      ],
+      "followup_user_index": 68,
+      "other_context_indices": [
+        69,
+        70,
+        75,
+        77
+      ],
+      "signal_type": [
+        "correction",
+        "frustration",
+        "explicit_methodological_preference"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "After extensive scalar experiments, the user asks whether the scalar system was actually derived from the population closure. The assistant admits it instead used an independent hierarchy from dense equations. The user objects that this skips the already successful intermediate model and asks for a principled population-to-aggregate reduction, identifying new variables, exact closure conditions, and precisely which step is approximate.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When asked to compress a specified successful intermediate model, start from that model's actual equations and preserve its scientific role; do not silently replace it with a convenient approximation built directly from the original system.",
+          "future_trigger": "A request proposes an additional reduction or extension of an existing tested closure, surrogate, or research construction.",
+          "response_change": "Verify the requested source model before coding, trace the new variables and equations back to it, and disclose any proposed change of scientific target before investing in experiments.",
+          "persistence_reason": "The user explicitly identifies the deviation as the central methodological failure after substantial work and explains why the intermediate model must remain the starting point.",
+          "scope": "Research extensions of specified models. It does not forbid alternative approaches when those are requested or their changed target is made explicit.",
+          "uncertainty": "The user's claim that the population closure works very well is their scientific premise in this conversation, not independently verified evidence."
+        },
+        {
+          "lesson": "For a new reduced dynamical model, make the exact-to-approximate transition explicit and assess closure from the retained observables, rather than presenting an autonomous ODE as automatically faithful.",
+          "future_trigger": "Deriving global aggregate dynamics from a population model and deciding whether new state variables or closure assumptions are needed.",
+          "response_change": "Differentiate the chosen observables using the reference equations, identify the additional quantities required, state whether finite exact closure or a limiting exactness argument exists, and isolate the replacement or truncation responsible for any additional approximation.",
+          "persistence_reason": "The user lists these specific reasoning obligations as what makes the desired approach principled, giving actionable guidance for future model-reduction explanations and derivations.",
+          "scope": "Observable-focused compression of population dynamics, including loss or final test functions. It is not a request to assert exactness when no theorem is available.",
+          "uncertainty": "The desired theoretical closure may not exist; the reusable lesson concerns how to expose the mathematical status, not which scientific result to claim."
+        }
+      ],
+      "availability_after_index": 68,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [
+        71,
+        84
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The assistant's admission is relevant to the interaction but the underlying implementation was not inspected. Later M71 addresses cleanup; M84 repeats the exact-versus-approximate explanatory requirement."
+      ]
+    },
+    {
+      "local_id": "C26-008",
+      "signal_indices": [
+        71
+      ],
+      "context_before_indices": [
+        65,
+        67,
+        68,
+        69,
+        70
+      ],
+      "initial_user_index": 71,
+      "assistant_answer_indices": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "followup_user_index": null,
+      "other_context_indices": [
+        78
+      ],
+      "signal_type": [
+        "frustration",
+        "explicit_workflow_preference",
+        "cleanup_request"
+      ],
+      "signal_attribution": "direct human",
+      "interaction_summary": "While the corrected population-derived work is underway, the user asks to push the abandoned direct-from-dense compression to an experimental Git branch so it stops occupying and cluttering the active study, and explicitly says to continue the current work in the same study. The assistant reports pushing code and reports, archiving generated data locally, and removing the abandoned files from the active study.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Keep an active research study focused when an approach is rejected: preserve the abandoned experiment recoverably on an experimental branch while removing its clutter from the working study.",
+          "future_trigger": "A substantial experimental detour has been rejected and the intended investigation is continuing in an existing study.",
+          "response_change": "Prepare a concrete recoverable archive for the discarded code and reports, move generated products out of the active working set using the project's data policy, and leave the ongoing study focused on the accepted investigation.",
+          "persistence_reason": "The user explicitly ties the archival action to study organization and expresses frustration about the abandoned work making the study messy.",
+          "scope": "Rejected experimental detours, with archive or removal authorization obtained from the active task. M71 specifically authorizes continuing in the same study; it is not a global exception to new-study rules.",
+          "uncertainty": "Only this one archival request is observed. It does not establish permission to delete unrelated work, rewrite shared history, or push to arbitrary remotes in later tasks."
+        }
+      ],
+      "availability_after_index": 71,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "The later user asks for explanation rather than explicitly confirming the archive. The reported push, file counts, archive checks, and preservation of shared Git state were not independently verified."
+      ]
+    },
+    {
+      "local_id": "C26-009",
+      "signal_indices": [
+        82,
+        84
+      ],
+      "context_before_indices": [
+        77
+      ],
+      "initial_user_index": 78,
+      "assistant_answer_indices": [
+        79,
+        80,
+        81
+      ],
+      "followup_user_index": 82,
+      "other_context_indices": [
+        83,
+        84,
+        85
+      ],
+      "signal_type": [
+        "repeated_clarification",
+        "explanation_preference",
+        "scope_refinement"
+      ],
+      "signal_attribution": "direct human; M78 also contains pasted prior request text as context, which is not counted as an independent feedback event",
+      "interaction_summary": "The user asks for an explanation of the corrected scalar compression. After the first explanation, they ask for a self-contained clear version. After the rewrite, they repeat that request with a more precise structure: briefly start from the population closure using Legendre polynomials, then address whether loss alone permits exact scalar compression, and crystallize which steps are exact and which are approximate.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When explaining a new construction built on an earlier one, make the explanation self-contained by rebuilding the requested starting model briefly before introducing the next reduction.",
+          "future_trigger": "Explaining the aggregate compression or a similar layered research construction whose earlier population/history model is required to understand the new step.",
+          "response_change": "Begin with the Legendre population closure, explain what its retained variables represent and why they are still population vectors, and then derive the scalar-aggregate step from that setup instead of assuming the prerequisite model is already clear.",
+          "persistence_reason": "The user asks twice for self-contained clarity and then specifies the missing starting point, making the desired explanation structure directly observable.",
+          "scope": "Explanations that build on the Legendre population closure, with a broader plausible lesson about stating prerequisites. This does not require an elementary recap of all background in every answer.",
+          "uncertainty": "The user never explicitly says which individual formulas in the earlier answers were unclear; the requested structure is better evidenced than any diagnosis of mathematical ability or preferred length."
+        },
+        {
+          "lesson": "Organize model-compression explanations around the exactness question and mark every approximation at the point where it enters.",
+          "future_trigger": "A user asks whether an observable such as loss can evolve in a closed reduced ODE and how the reduction relates to an already approximate reference model.",
+          "response_change": "Separate exact history representation, finite-history projection, exact aggregate differentiation, and unresolved-aggregate closure; state what is proved, what is only a construction, and what remains unknown about exact finite reduction.",
+          "persistence_reason": "M84 explicitly asks to crystallize exact versus approximate steps after earlier explanations failed to meet the requested self-contained structure, reinforcing an actionable presentation requirement.",
+          "scope": "Mathematical explanations of approximations and multi-stage reductions. Do not infer that the user expects an exact finite closure to exist.",
+          "uncertainty": "The last answer has no subsequent user reaction, so its success is unknown. The evidence supports the requested explanatory obligations rather than a validated best final format."
+        }
+      ],
+      "availability_after_index": 84,
+      "duplicate_or_revision_indices": [
+        84
+      ],
+      "later_update_indices": [
+        84
+      ],
+      "confidence": "high",
+      "limitations": [
+        "M82 and M84 are grouped as one escalating explanation interaction. The final M85 answer ends the packet, with no human assessment of the resulting explanation."
+      ]
+    }
+  ]
+}

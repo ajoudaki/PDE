@@ -1,0 +1,414 @@
+{
+  "sample": "C20",
+  "packet_sha256": "5bf550c79e5e9247c145aad3eeb51dd0009aaa0e3ca7a65e898385999bbfacaf",
+  "coverage": {
+    "read_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "substantive_user_indices": [
+      2,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24,
+      31,
+      32,
+      38,
+      39,
+      46,
+      47,
+      55,
+      56,
+      60,
+      61
+    ],
+    "assistant_indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14,
+      16,
+      17,
+      19,
+      20,
+      22,
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      33,
+      34,
+      35,
+      36,
+      40,
+      41,
+      42,
+      43,
+      44,
+      48,
+      49,
+      50,
+      51,
+      52,
+      57,
+      62
+    ],
+    "full_discussion_read": true,
+    "limitations": [
+      "All nine reading pages were read in full, individually, with bounded outputs and no tool truncation; page byte lengths and SHA-256 values were also verified against the manifest.",
+      "Setup bodies at indices 1, 30, 37, 45, 53, 54, 58 and 59 were excluded from the reading view as instructed. Non-setup empty writing-block edit wrappers at indices 31, 38, 46, 55 and 60 were read but provide no independent behavioral feedback.",
+      "Only the assigned packet, manifest, reading pages and extraction assignment were consulted. Linked scientific material, attachments, task outputs and claims of execution or correctness were not independently checked."
+    ]
+  },
+  "interactions": [
+    {
+      "local_id": "C20-001",
+      "signal_indices": [
+        2
+      ],
+      "context_before_indices": [],
+      "initial_user_index": 2,
+      "assistant_answer_indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "followup_user_index": 9,
+      "other_context_indices": [],
+      "signal_type": [
+        "explicit_preference",
+        "role_boundary",
+        "research_workflow_instruction"
+      ],
+      "signal_attribution": "Human-submitted adopted handoff. The user expressly presents it as instructions for resuming an adviser role; the text may originate in a predecessor handoff rather than spontaneous personal feedback.",
+      "interaction_summary": "The opening handoff defines a strategic adviser role, a deep explanatory scientific strategy, strict scientific scope and source discipline, and concrete limits on autonomous research. The assistant replies with read-only recovery and a scoped account of established results and current task ownership. The next user asks for a task status check without evaluating that recovery.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Within this strategic-adviser role, recover the maintained strategy and current ownership before acting, and assess or draft requested work without automatically taking over running studies or launching campaigns.",
+          "future_trigger": "A future handoff or request for strategic advice, milestone evaluation or research-prompt drafting in this project.",
+          "response_change": "Check the existing roadmap and task coordination, then deliver the requested assessment or draft; do not infer authorization to launch or duplicate research.",
+          "persistence_reason": "The handoff explicitly defines an ongoing role and says to continue as adviser as outcomes and decisions arrive.",
+          "scope": "This adviser context in the PDE project; explicit later execution requests can change the authorized action.",
+          "uncertainty": "An adopted role instruction is not evidence that the user always wants a read-only assistant in other contexts."
+        },
+        {
+          "lesson": "Base strategic and promotion judgments on complete relevant theorem statements, proofs and necessary dependencies, while reading selectively and reusing still-valid completed acceptance work.",
+          "future_trigger": "A future recommendation depending on a maintained result, or a proposed re-audit of a previously reviewed package.",
+          "response_change": "Read the scientific dependencies required for the particular judgment, retain exact scopes, and avoid repeating the whole library audit or completed reviews whose input hashes and scopes remain valid.",
+          "persistence_reason": "The handoff explicitly distinguishes the maintained science from guides and previous verdicts and repeatedly emphasizes avoiding wasted review work.",
+          "scope": "Research assessment and promotion within this repository, subject to the applicable workflow and actual validity of prior reviews.",
+          "uncertainty": "This does not authorize reading unpromoted results across study boundaries or treating a previous review as a substitute for a changed package."
+        },
+        {
+          "lesson": "Calibrate ambitious milestones by substantive scientific obligations and a credible mathematical path, rather than reducing feasibility to easy corollaries or accumulating inexpensive breadth.",
+          "future_trigger": "A future request to design, split, prioritize or reassess research milestones.",
+          "response_change": "Explain the actual bottlenecks, make each milestone valuable if later work fails, and let the number of milestones follow the proof and explanatory obligations.",
+          "persistence_reason": "The user states this as the project scientific strategy, not merely the format of one requested deliverable.",
+          "scope": "This long-running theory programme; it does not imply unlimited experiment budgets or authorization to pursue every ambitious idea.",
+          "uncertainty": "The precise scientific targets and roadmap can change; the durable candidate is the calibration behavior."
+        },
+        {
+          "lesson": "Keep claim strength and scope explicit: distinguish feature movement from causal benefit, scoped comparisons from broad superiority, and a failed route or missing estimate from an obstruction to the claim.",
+          "future_trigger": "A future scientific interpretation, comparison claim, stalled proof route or promotion assessment.",
+          "response_change": "State the initialization, model, law, time and convergence restrictions needed by the conclusion, identify exactly what remains unproved, and explain which kind of failure has actually occurred.",
+          "persistence_reason": "The handoff gives several explicit cautions against overclaiming and optimistic lists unsupported by bottleneck analysis.",
+          "scope": "Scientific judgments about the project, without independently validating any particular theorem in this extraction.",
+          "uncertainty": "These are project-adopted scientific standards, not evidence of a reaction to the assistant response in this exchange."
+        },
+        {
+          "lesson": "Reconsider a goal or representation when the same unresolved obstruction keeps recurring, and require a substantive reason before changing optimization regimes.",
+          "future_trigger": "A future long-running proof search repeatedly encountering the same missing estimate, or a proposal to replace gradient flow with gradient descent.",
+          "response_change": "Name the persistent obstruction, reassess the goal or route, and explain why any proposed regime change bypasses it while preserving the intended scientific target.",
+          "persistence_reason": "The handoff expressly warns that goal-oriented tasks may otherwise run indefinitely and makes the GF-to-GD fallback conditional.",
+          "scope": "This research strategy and these scientific targets; not a blanket ban on changing methods when authorized and justified.",
+          "uncertainty": "What counts as a persistent obstruction remains a scientific judgment; the transcript supplies no fixed attempt count."
+        },
+        {
+          "lesson": "For this alternative-dynamics programme, interpret independent computation as a current-state representation whose retained state stays fixed during a run at each chosen approximation order.",
+          "future_trigger": "A future numerical-representation proposal claiming compression, low rank or independent population computation.",
+          "response_change": "Check whether its state grows with elapsed history or renamed matrix updates; distinguish accuracy-dependent order chosen in advance from time-dependent state growth.",
+          "persistence_reason": "The user identifies history growth as the reason an earlier route missed the intended objective and explicitly forbids reviving it under new terminology.",
+          "scope": "The stated C-H research direction, not a universal user preference against all history-based numerical methods.",
+          "uncertainty": "The specific solver milestones and certification requirements later change in assistant descriptions; the reusable candidate here is the fixed-current-state design constraint, not the original certification target."
+        },
+        {
+          "lesson": "Treat study isolation, preservation of concurrent checkout work and explicit approval of a concrete reviewed promotion package as active constraints during research coordination.",
+          "future_trigger": "A future project handoff, cross-study coordination, Git operation or proposed addition to established theory or code.",
+          "response_change": "Keep unpromoted findings within the assigned study context, preserve the shared checkout and index, coordinate the designated Git writer, and prepare the reviewed addition before seeking promotion approval.",
+          "persistence_reason": "The handoff describes shared multi-account infrastructure and ongoing research/review discipline rather than a one-time file operation.",
+          "scope": "This shared repository and its current workflow; explicit later user instructions and changed maintained rules require rechecking.",
+          "uncertainty": "These are contextual operating constraints, not an inferred personality trait or permission to apply the same layout elsewhere."
+        }
+      ],
+      "availability_after_index": 2,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "No pre-request non-setup context is available in this frozen conversation. The opening text is an adopted handoff, so personal authorship is uncertain.",
+        "The assistant claims successful source recovery and preserved files, but those claims were not independently checked and the user gives no explicit evaluation of them."
+      ]
+    },
+    {
+      "local_id": "C20-002",
+      "signal_indices": [
+        15,
+        18
+      ],
+      "context_before_indices": [
+        9,
+        10,
+        11
+      ],
+      "initial_user_index": 12,
+      "assistant_answer_indices": [
+        13,
+        14
+      ],
+      "followup_user_index": 15,
+      "other_context_indices": [
+        16,
+        17,
+        19,
+        20
+      ],
+      "signal_type": [
+        "repeated_clarification",
+        "explicit_request_for_source_fidelity"
+      ],
+      "signal_attribution": "Direct human user requests. The long launch prompt quoted by the assistant at 17 and 20 is assistant-provided historical source text, not new independent human feedback.",
+      "interaction_summary": "After an initial status check, the user asks what launch prompt C-H1 used. The assistant summarizes the launch obligations. The user revises the request to demand the exact verbatim prompt so they can check it, then repeats that request with a request for the latest status and whether completion is near. The assistant subsequently provides claimed verbatim prompts and an evidence-qualified progress assessment.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "When the user is inspecting how a research task was commissioned, preserve access to the exact original launch prompt rather than assuming a paraphrase will support their audit.",
+          "future_trigger": "A future request to check a task and recover the prompt used to launch it, especially language about checking the exact wording.",
+          "response_change": "Retrieve and reproduce the actual original user message faithfully, distinguish it from a summary, and report retrieval limitations if the original is unavailable.",
+          "persistence_reason": "The user explicitly explains the purpose, so they can check the prompt, and refines/repeats the request after a summary response.",
+          "scope": "Source-inspection and task-provenance requests; it does not mean every routine status request should include a long prompt.",
+          "uncertainty": "The user does not explicitly express frustration or say the summary was wrong; the evidence supports the required fidelity, not an inferred emotional reaction."
+        }
+      ],
+      "availability_after_index": 18,
+      "duplicate_or_revision_indices": [
+        15,
+        18
+      ],
+      "later_update_indices": [],
+      "confidence": "high",
+      "limitations": [
+        "Indices 15 and 18 are grouped as revisions of the same task-inspection request, not independent observations.",
+        "Answers 16-17 and 19-20 occur after the chosen followup and therefore appear in other_context_indices. The claimed verbatim accuracy and task status were not independently verified.",
+        "No later user message explicitly evaluates the final reproduction."
+      ]
+    },
+    {
+      "local_id": "C20-003",
+      "signal_indices": [
+        21,
+        24
+      ],
+      "context_before_indices": [
+        20
+      ],
+      "initial_user_index": 21,
+      "assistant_answer_indices": [
+        22,
+        23
+      ],
+      "followup_user_index": 24,
+      "other_context_indices": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "signal_type": [
+        "scope_choice",
+        "explicit_source_boundary"
+      ],
+      "signal_attribution": "The initial request is direct human text. Index 24 is a serialized question-reply wrapper containing the human selection, Use only C-H1/C-H2; draft C-H3.",
+      "interaction_summary": "The user asks for checks of completed H1/H2 and a strategically aligned H3 prompt. The assistant discovers an existing H3 task. Asked whether to inspect that outcome and draft a continuation or use only H1/H2, the user explicitly chooses H1/H2-only drafting. The assistant acknowledges an incidental later-summary exposure and claims to exclude that material from the subsequent draft.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Honor the user-selected scientific starting point for a planning exercise even when a related later task already exists; do not silently recast a fresh draft as a continuation of that task.",
+          "future_trigger": "A future strategic drafting request where a later or parallel attempt is discovered and the user specifies which established results should supply the inputs.",
+          "response_change": "Keep the assessment within the selected results, distinguish task-existence coordination from scientific source use, and disclose incidental exposure rather than relying on excluded conclusions.",
+          "persistence_reason": "The user makes a concrete choice between two plausible workflows, and that choice is consistent with the adviser handoff focus on scoped scientific inputs.",
+          "scope": "The specific H1/H2-only H3 drafting context; future source boundaries must come from the then-current request, not a blanket rule to ignore prior attempts.",
+          "uncertainty": "This could be a temporary preference for an independent H3 formulation rather than a durable preference about all research planning."
+        }
+      ],
+      "availability_after_index": 24,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "The human selection is preserved inside an application wrapper; the embedded question wording is assistant-originated and is not separate human evidence.",
+        "The complete draft at 29 and source-use claims at 25-28 are later assistant context, not user approval or independent verification. No reaction to the draft is supplied."
+      ]
+    },
+    {
+      "local_id": "C20-004",
+      "signal_indices": [
+        32,
+        39,
+        47
+      ],
+      "context_before_indices": [
+        21,
+        24,
+        29
+      ],
+      "initial_user_index": 32,
+      "assistant_answer_indices": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "followup_user_index": 39,
+      "other_context_indices": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "signal_type": [
+        "explicit_preference",
+        "correction",
+        "revised_request",
+        "request_for_independent_judgment"
+      ],
+      "signal_attribution": "Direct human-submitted assessment requests. The extended passage at 39 is speech-like but no explicit voice metadata establishes its modality. Indices 39 and 47 substantially revise/repeat the same question.",
+      "interaction_summary": "The user asks for an honest assessment of breakthrough significance, explains that narrow breadth and a deep connected chain were intentional, and says the whole established book and code belong to this project contribution. After an answer emphasizing methodological value and computational payoff, the user expands the request: the alternative population description has conceptual and theoretical value, and the assessment should consider the research vision and future possibilities as well as exact current claims. The user still asks for independent judgment rather than agreement. The same expanded question is then repeated with H4 reported as promoted, replacing the hypothetical-success setting. Later assistant answers acknowledge the correction and discuss conceptual opportunities while withholding a field-wide-breakthrough label.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "Give a candid independent judgment when asked to evaluate research significance, without manufacturing opposing sides simply to sound balanced.",
+          "future_trigger": "A future request for an honest strategic verdict on novelty, significance or whether a programme is near a breakthrough.",
+          "response_change": "State the actual judgment directly, give the reasons that determine it, and mark genuine uncertainty without adding symmetrical positives and negatives for their own sake.",
+          "persistence_reason": "The user explicitly says they do not need both sides and repeats that they want the assistant own judgment rather than agreement with their instincts.",
+          "scope": "Evaluative research advice; uncertainty and real counterarguments still belong when they affect the judgment.",
+          "uncertainty": "This does not establish that the user wants bluntness without explanation or that they endorse any particular assistant verdict."
+        },
+        {
+          "lesson": "Assess this project cumulative established contributions when asked to evaluate its significance; do not treat the latest milestone as the entire contribution or the rest of the book as external background.",
+          "future_trigger": "A future broad assessment of this project, its novelty, positioning or publication significance.",
+          "response_change": "Inventory the relevant established book and code contributions before judging the overall result, while keeping what each result proves and how the results fit together explicit.",
+          "persistence_reason": "The user expressly clarifies that evaluation means the entire contribution and repeats this clarification in revised requests.",
+          "scope": "The PDE project and broad contribution assessments; a future narrowly scoped theorem review still needs to honor its requested scope.",
+          "uncertainty": "The authorship and novelty claims are user assertions here and were not independently checked by this extraction."
+        },
+        {
+          "lesson": "Treat the alternative population formulation as a potential conceptual language for understanding learning, not merely a compressed numerical solver.",
+          "future_trigger": "A future discussion of the value, interpretation or next research use of the observable hierarchy or finite-order population dynamics.",
+          "response_change": "Examine what collective states and interactions make newly accessible about feature formation, optimization and geometry, alongside computational value, and connect that vision to explicit proof obligations.",
+          "persistence_reason": "The user directly corrects what they perceive as an overemphasis on computational advantage and describes fundamental insight as independently important.",
+          "scope": "This alternative-dynamics programme. The suggested particle, potential, convexity and ETF ideas remain candidate directions, not established results or universal preferences.",
+          "uncertainty": "The user requests correction where their interpretation is wrong; remembering the conceptual emphasis must not become endorsement of those specific scientific hypotheses."
+        },
+        {
+          "lesson": "Include credible future explanatory potential in strategic assessments while distinguishing it from what the current theorem already establishes.",
+          "future_trigger": "A future request to judge the vision or significance of a developing mathematical framework, rather than only audit a fixed claim.",
+          "response_change": "Explain which new questions the representation could unlock and whether a plausible route exists, then separately identify the remaining mathematical gaps and speculative steps.",
+          "persistence_reason": "The user explicitly asks the assistant to look beyond taking exact current statements at face value and consider what the programme could say in the future.",
+          "scope": "Vision and strategy assessments; it is not permission to overstate proven results, skip literature comparison or replace independent judgment with optimism.",
+          "uncertainty": "The particular future directions can change, and no specific proposed extension is established as easy by this exchange."
+        },
+        {
+          "lesson": "Interpret narrow architecture, activation and time scope in light of the user intentional depth-first strategy rather than using missing breadth alone to discount significance.",
+          "future_trigger": "A future assessment of whether a deliberately restricted but deeply developed result is important or worth extending.",
+          "response_change": "Evaluate the depth of the connected explanation and transferability of its mechanisms, and distinguish genuinely missing explanatory obligations from breadth deliberately deferred.",
+          "persistence_reason": "The user repeatedly explains that a very small slice pushed deeply was the strategy and explicitly anticipates the usual limited-breadth caveat.",
+          "scope": "This research programme; portability and scope remain legitimate parts of an evidence-based assessment.",
+          "uncertainty": "The user shares extension instincts but asks for an independent verdict, so this is not a requirement to agree that broader depth, activations or horizons are routine."
+        }
+      ],
+      "availability_after_index": 47,
+      "duplicate_or_revision_indices": [
+        39,
+        47
+      ],
+      "later_update_indices": [
+        47
+      ],
+      "confidence": "high",
+      "limitations": [
+        "The three versions of the breakthrough question are grouped as one evolving interaction, not counted as three independent confirmations.",
+        "Index 47 changes H4 from hypothetical success to user-reported promotion; it does not retract the conceptual-value or whole-project emphasis. The extraction does not verify promotion.",
+        "The later assistant acknowledgements and judgments are not evidence that the user accepted those judgments. No explicit positive or negative reaction to the final assessment at 52 is present.",
+        "Hypotheses about Lyapunov structure, convexity, ETF geometry and easier extensions are scientific proposals in the request, not extracted as user preferences or proven scientific facts."
+      ]
+    },
+    {
+      "local_id": "C20-005",
+      "signal_indices": [
+        56
+      ],
+      "context_before_indices": [
+        47,
+        52
+      ],
+      "initial_user_index": 56,
+      "assistant_answer_indices": [
+        57
+      ],
+      "followup_user_index": 61,
+      "other_context_indices": [
+        62
+      ],
+      "signal_type": [
+        "explicit_response_instruction",
+        "evidence_calibration"
+      ],
+      "signal_attribution": "Human-submitted structured briefing request, possibly pasted or adopted from another draft. The attribution heading does not establish external authorship. Index 61 is a direct short acknowledgement.",
+      "interaction_summary": "For a prepublication and departure-related disclosure decision, the user asks for short, concrete, separately answered points and explicitly says to state uncertainty rather than guess. The requested distinctions include proven versus empirical results, verified provenance, sharing history and dated artifacts. The assistant acknowledges those evidence limits but no substantive briefing appears. The user then says ok; the final assistant response returns to the earlier conceptual-assessment theme.",
+      "lesson_hypotheses": [
+        {
+          "lesson": "For strategic briefings involving provenance, prior disclosure or publication decisions, answer each requested point concretely and compactly, and clearly state unknowns rather than filling documentary gaps with guesses.",
+          "future_trigger": "A future multi-part briefing supporting an authorship, disclosure, prepublication or research-provenance decision.",
+          "response_change": "Use a short paragraph or list per point; separate theorem evidence, empirical evidence and unverified recollections, and explicitly leave unsupported lineage or sharing-history claims unknown.",
+          "persistence_reason": "The user explicitly specifies uncertainty handling and point-by-point concreteness for a consequential decision, so the response behavior could help in later similar briefings.",
+          "scope": "Comparable evidence-sensitive strategic briefings. Specific names, departure timing, private directions and requested artifact inventories are task facts, not generalized preferences.",
+          "uncertainty": "This may be a one-time briefing format. No completed answer or substantive user evaluation is available, and the request may be adopted text."
+        }
+      ],
+      "availability_after_index": 56,
+      "duplicate_or_revision_indices": [],
+      "later_update_indices": [],
+      "confidence": "medium",
+      "limitations": [
+        "Only an acknowledgement at 57 is delivered before the short user followup; the requested briefing itself is absent.",
+        "The ok at 61 is not treated as approval of substantive findings or successful completion, and the unrelated final acknowledgement at 62 does not supply the missing briefing.",
+        "No claim is made that the listed private scientific directions, code lineage, colleague access or disclosure history are accurate. They are unverified questions from the request."
+      ]
+    }
+  ]
+}
