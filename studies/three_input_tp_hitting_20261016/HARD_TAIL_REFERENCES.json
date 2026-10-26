@@ -1,0 +1,735 @@
+{
+  "schema_version": 1,
+  "scope": "Extracted accepted population prediction references through Euler update three for three existing hard circle cases and four physical step sizes; no new experiment.",
+  "scientific_status": "Polynomial-degree-exact Gaussian quadrature in floating arithmetic, independently reproduced; not interval-certified and not full-geometry or later-time certification.",
+  "loss_definition": "sum((f_a-y_a)^2 for a=1,2,3)/3 (unhalved mean squared error)",
+  "update_coefficient": "tau=2*h/3",
+  "angles_unit": "radians",
+  "angles_convention": "Saved binary64 values are preserved from the prescribed grid theta=(0,0.2*i,0.2*j).",
+  "prediction_axes": [
+    "Euler update k=0,1,2,3",
+    "sample a=1,2,3"
+  ],
+  "sources": {
+    "raw": {
+      "path": "data/generated/three_input_tp_hitting_20261016/circle_three_float64_20261017/cases.jsonl",
+      "sha256": "b9ac047a080f575f7f16d61fff6732e6191a9916e320eaaf12344a26b4f864f5"
+    },
+    "accepted": {
+      "path": "data/generated/three_input_tp_hitting_20261016/circle_validated_20261017/validated_cases.jsonl",
+      "sha256": "806f585a2ec71b7c463dc2e5f4a77a6ad8d498d51e252d0c5265f009614684d6"
+    },
+    "summary": {
+      "path": "data/generated/three_input_tp_hitting_20261016/circle_validated_20261017/summary.json",
+      "sha256": "74157eda17c8a0b262a394a6a52b5045a411a7564332d62255ad320b23e2f835"
+    },
+    "reproduction": {
+      "path": "data/generated/three_input_tp_hitting_20261016/circle_three_reproduced_20261017/comparisons.json",
+      "sha256": "9685e09213ba7ce31c87ade95cca9f9abbc3b2ed0d24b2a44a76ab5a58888743"
+    }
+  },
+  "source_hashes_recorded_by_finalizer": {
+    "/home/amir/Codes/PDE/studies/three_input_tp_hitting_20261016/CIRCLE_GRID_FINALIZE.py": "9bb04e479a07d0df767d34b4c201c1e2e03b8945b1b4b0d556f01eec5f4ef82f",
+    "data/generated/three_input_tp_hitting_20261016/circle_three_float64_20261017/cases.jsonl": "b9ac047a080f575f7f16d61fff6732e6191a9916e320eaaf12344a26b4f864f5",
+    "data/generated/three_input_tp_hitting_20261016/circle_three_reproduced_20261017/comparisons.json": "9685e09213ba7ce31c87ade95cca9f9abbc3b2ed0d24b2a44a76ab5a58888743",
+    "data/generated/three_input_tp_hitting_20261016/circle_precision_final_20261017/summary.json": "41f6e2ae447b4e2d9852d95eee48b7bedd23cb9888695182bf298a49e8b44b71"
+  },
+  "records": [
+    {
+      "case": "grid_worst",
+      "grid_indices": [
+        14,
+        28
+      ],
+      "angles": [
+        0.0,
+        2.8000000000000003,
+        5.6000000000000005
+      ],
+      "labels": [
+        1,
+        -1,
+        1
+      ],
+      "h": 0.1,
+      "tau": 0.06666666666666667,
+      "steps": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "predictions": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.05258994806942567,
+          0.053864355021732147,
+          0.05258994806942567
+        ],
+        [
+          0.10388592289012825,
+          0.10632712938961227,
+          0.10388592289012828
+        ],
+        [
+          0.16200219059725277,
+          0.16565409126936412,
+          0.16200219059725138
+        ]
+      ],
+      "losses": [
+        1.0,
+        0.9686005639278529,
+        0.9433335318708046,
+        0.9210767058735384
+      ],
+      "accepted_mode": "higher_order_reproduced",
+      "raw_row_1based": 1302,
+      "accepted_row_1based": 1302,
+      "reproduction_index_0based": 1301,
+      "reproduction_status": "replicated"
+    },
+    {
+      "case": "grid_worst",
+      "grid_indices": [
+        14,
+        28
+      ],
+      "angles": [
+        0.0,
+        2.8000000000000003,
+        5.6000000000000005
+      ],
+      "labels": [
+        1,
+        -1,
+        1
+      ],
+      "h": 0.05,
+      "tau": 0.03333333333333333,
+      "steps": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "predictions": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.026294974034712836,
+          0.026932177510866073,
+          0.026294974034712836
+        ],
+        [
+          0.05142212234119299,
+          0.05260903433418934,
+          0.05142212234119299
+        ],
+        [
+          0.07712218974852834,
+          0.0788819053823728,
+          0.07712218974852847
+        ]
+      ],
+      "losses": [
+        1.0,
+        0.9835975507957766,
+        0.9691952530431095,
+        0.9557976903568672
+      ],
+      "accepted_mode": "higher_order_reproduced",
+      "raw_row_1based": 3162,
+      "accepted_row_1based": 3162,
+      "reproduction_index_0based": 3161,
+      "reproduction_status": "replicated"
+    },
+    {
+      "case": "grid_worst",
+      "grid_indices": [
+        14,
+        28
+      ],
+      "angles": [
+        0.0,
+        2.8000000000000003,
+        5.6000000000000005
+      ],
+      "labels": [
+        1,
+        -1,
+        1
+      ],
+      "h": 0.025,
+      "tau": 0.016666666666666666,
+      "steps": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "predictions": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.013147487017356418,
+          0.013466088755433037,
+          0.013147487017356418
+        ],
+        [
+          0.025871900524568735,
+          0.02647612872692708,
+          0.025871900524568735
+        ],
+        [
+          0.038445983490034204,
+          0.03932330657254019,
+          0.03844598349003436
+        ]
+      ],
+      "losses": [
+        1.0,
+        0.9916230926058508,
+        0.9838347837404834,
+        0.9764550629725911
+      ],
+      "accepted_mode": "higher_order_reproduced",
+      "raw_row_1based": 5022,
+      "accepted_row_1based": 5022,
+      "reproduction_index_0based": 5021,
+      "reproduction_status": "replicated"
+    },
+    {
+      "case": "grid_worst",
+      "grid_indices": [
+        14,
+        28
+      ],
+      "angles": [
+        0.0,
+        2.8000000000000003,
+        5.6000000000000005
+      ],
+      "labels": [
+        1,
+        -1,
+        1
+      ],
+      "h": 0.0125,
+      "tau": 0.008333333333333333,
+      "steps": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "predictions": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.006573743508678209,
+          0.006733044377716518,
+          0.006573743508678209
+        ],
+        [
+          0.01302353050936304,
+          0.013332253635526327,
+          0.01302353050936304
+        ],
+        [
+          0.01938761865991437,
+          0.019838941370073658,
+          0.019387618659914407
+        ]
+      ],
+      "losses": [
+        1.0,
+        0.995767625604916,
+        0.9916957863048198,
+        0.9877575837365932
+      ],
+      "accepted_mode": "higher_order_reproduced",
+      "raw_row_1based": 6882,
+      "accepted_row_1based": 6882,
+      "reproduction_index_0based": 6881,
+      "reproduction_status": "replicated"
+    },
+    {
+      "case": "clustered",
+      "grid_indices": [
+        2,
+        4
+      ],
+      "angles": [
+        0.0,
+        0.4,
+        0.8
+      ],
+      "labels": [
+        1,
+        -1,
+        1
+      ],
+      "h": 0.1,
+      "tau": 0.06666666666666667,
+      "steps": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "predictions": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.04993495035387383,
+          0.049602242728276735,
+          0.04993495035387383
+        ],
+        [
+          0.09805722072891646,
+          0.09665967380366643,
+          0.09805722072891646
+        ],
+        [
+          0.15178912388370944,
+          0.14787558076101734,
+          0.15178912388370885
+        ]
+      ],
+      "losses": [
+        1.0,
+        0.9689706883528069,
+        0.9432213314352191,
+        0.918847243210458
+      ],
+      "accepted_mode": "higher_order_reproduced",
+      "raw_row_1based": 126,
+      "accepted_row_1based": 126,
+      "reproduction_index_0based": 125,
+      "reproduction_status": "replicated"
+    },
+    {
+      "case": "clustered",
+      "grid_indices": [
+        2,
+        4
+      ],
+      "angles": [
+        0.0,
+        0.4,
+        0.8
+      ],
+      "labels": [
+        1,
+        -1,
+        1
+      ],
+      "h": 0.05,
+      "tau": 0.03333333333333333,
+      "steps": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "predictions": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.024967475176936916,
+          0.024801121364138368,
+          0.024967475176936916
+        ],
+        [
+          0.0487828520249294,
+          0.048271869577363666,
+          0.048782852024929414
+        ],
+        [
+          0.07291537897082909,
+          0.0718789223741563,
+          0.07291537897082925
+        ]
+      ],
+      "losses": [
+        1.0,
+        0.9838647290916233,
+        0.969500679250292,
+        0.9559654044425283
+      ],
+      "accepted_mode": "higher_order_reproduced",
+      "raw_row_1based": 1986,
+      "accepted_row_1based": 1986,
+      "reproduction_index_0based": 1985,
+      "reproduction_status": "replicated"
+    },
+    {
+      "case": "clustered",
+      "grid_indices": [
+        2,
+        4
+      ],
+      "angles": [
+        0.0,
+        0.4,
+        0.8
+      ],
+      "labels": [
+        1,
+        -1,
+        1
+      ],
+      "h": 0.025,
+      "tau": 0.016666666666666666,
+      "steps": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "predictions": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.012483737588468458,
+          0.012400560682069184,
+          0.012483737588468458
+        ],
+        [
+          0.024572274085375125,
+          0.024358773319300038,
+          0.024572274085375125
+        ],
+        [
+          0.03649179021608537,
+          0.036106378264980726,
+          0.0364917902160854
+        ]
+      ],
+      "losses": [
+        1.0,
+        0.9917772107746167,
+        0.9840764644807248,
+        0.976737522574461
+      ],
+      "accepted_mode": "higher_order_reproduced",
+      "raw_row_1based": 3846,
+      "accepted_row_1based": 3846,
+      "reproduction_index_0based": 3845,
+      "reproduction_status": "replicated"
+    },
+    {
+      "case": "clustered",
+      "grid_indices": [
+        2,
+        4
+      ],
+      "angles": [
+        0.0,
+        0.4,
+        0.8
+      ],
+      "labels": [
+        1,
+        -1,
+        1
+      ],
+      "h": 0.0125,
+      "tau": 0.008333333333333333,
+      "steps": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "predictions": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.006241868794234229,
+          0.006200280341034592,
+          0.006241868794234229
+        ],
+        [
+          0.01237015264611731,
+          0.012274653313519063,
+          0.01237015264611731
+        ],
+        [
+          0.018416324320054942,
+          0.018255705380441026,
+          0.018416324320054914
+        ]
+      ],
+      "losses": [
+        1.0,
+        0.9958498169445095,
+        0.9918418015031708,
+        0.9879525687541744
+      ],
+      "accepted_mode": "higher_order_reproduced",
+      "raw_row_1based": 5706,
+      "accepted_row_1based": 5706,
+      "reproduction_index_0based": 5705,
+      "reproduction_status": "replicated"
+    },
+    {
+      "case": "near",
+      "grid_indices": [
+        16,
+        31
+      ],
+      "angles": [
+        0.0,
+        3.2,
+        6.2
+      ],
+      "labels": [
+        1,
+        -1,
+        1
+      ],
+      "h": 0.1,
+      "tau": 0.06666666666666667,
+      "steps": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "predictions": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.06646019016448422,
+          0.06529266214246518,
+          0.06743079674183618
+        ],
+        [
+          0.1397005249982626,
+          0.13672886562476325,
+          0.14232588926752854
+        ],
+        [
+          0.24355891930520782,
+          0.23694197289225133,
+          0.24984168704947907
+        ]
+      ],
+      "losses": [
+        1.0,
+        0.9586767838092927,
+        0.922624193617854,
+        0.888322015784684
+      ],
+      "accepted_mode": "higher_order_reproduced",
+      "raw_row_1based": 1438,
+      "accepted_row_1based": 1438,
+      "reproduction_index_0based": 1437,
+      "reproduction_status": "replicated"
+    },
+    {
+      "case": "near",
+      "grid_indices": [
+        16,
+        31
+      ],
+      "angles": [
+        0.0,
+        3.2,
+        6.2
+      ],
+      "labels": [
+        1,
+        -1,
+        1
+      ],
+      "h": 0.05,
+      "tau": 0.03333333333333333,
+      "steps": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "predictions": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.03323009508224211,
+          0.03264633107123259,
+          0.03371539837091809
+        ],
+        [
+          0.06596364963536884,
+          0.06471896209905562,
+          0.06702798929131383
+        ],
+        [
+          0.10268850618295336,
+          0.10055650086581516,
+          0.10456568890513537
+        ]
+      ],
+      "losses": [
+        1.0,
+        0.978236141825014,
+        0.9588290482738597,
+        0.9393983780067071
+      ],
+      "accepted_mode": "higher_order_reproduced",
+      "raw_row_1based": 3298,
+      "accepted_row_1based": 3298,
+      "reproduction_index_0based": 3297,
+      "reproduction_status": "replicated"
+    },
+    {
+      "case": "near",
+      "grid_indices": [
+        16,
+        31
+      ],
+      "angles": [
+        0.0,
+        3.2,
+        6.2
+      ],
+      "labels": [
+        1,
+        -1,
+        1
+      ],
+      "h": 0.025,
+      "tau": 0.016666666666666666,
+      "steps": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "predictions": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.016615047541121055,
+          0.016323165535616295,
+          0.016857699185459044
+        ],
+        [
+          0.03277742526805672,
+          0.03218525525090297,
+          0.03327654258855068
+        ],
+        [
+          0.04916025998687695,
+          0.048239860350433705,
+          0.049946739495574204
+        ]
+      ],
+      "losses": [
+        1.0,
+        0.9888425083925988,
+        0.9784933844460025,
+        0.9685014046036035
+      ],
+      "accepted_mode": "higher_order_reproduced",
+      "raw_row_1based": 5158,
+      "accepted_row_1based": 5158,
+      "reproduction_index_0based": 5157,
+      "reproduction_status": "replicated"
+    },
+    {
+      "case": "near",
+      "grid_indices": [
+        16,
+        31
+      ],
+      "angles": [
+        0.0,
+        3.2,
+        6.2
+      ],
+      "labels": [
+        1,
+        -1,
+        1
+      ],
+      "h": 0.0125,
+      "tau": 0.008333333333333333,
+      "steps": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "predictions": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.008307523770560528,
+          0.008161582767808147,
+          0.008428849592729522
+        ],
+        [
+          0.016456654265476264,
+          0.01616409678189317,
+          0.016701537155693415
+        ],
+        [
+          0.024541097147967067,
+          0.024098669998360907,
+          0.02491394587504737
+        ]
+      ],
+      "losses": [
+        1.0,
+        0.9943523635663224,
+        0.9889409505197326,
+        0.9836969899982245
+      ],
+      "accepted_mode": "higher_order_reproduced",
+      "raw_row_1based": 7018,
+      "accepted_row_1based": 7018,
+      "reproduction_index_0based": 7017,
+      "reproduction_status": "replicated"
+    }
+  ]
+}

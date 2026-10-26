@@ -1,0 +1,328 @@
+diff --git a/studies/three_input_tp_hitting_20261016/CIRCLE_POPULATION_QMC.py b/studies/three_input_tp_hitting_20261016/CIRCLE_POPULATION_WEIGHTED.py
+index b7754e4..055d60e 100644
+--- a/studies/three_input_tp_hitting_20261016/CIRCLE_POPULATION_QMC.py
++++ b/studies/three_input_tp_hitting_20261016/CIRCLE_POPULATION_WEIGHTED.py
+@@ -1,39 +1,10 @@
+-"""Approximate Gaussian integration of the full population Euler recursion.
+-
+-Scientific input: three_input_explicit_tp_geometry_20261016/RESULT.md,
+-equations (17)--(22), with the exactly repeated step-one forward call cached.
+-This is NOT a finite-width neural network: no neuron weight matrix is drawn
+-or trained. Each of two independent scrambled-Sobol designs integrates one
+-Gaussian population space. Integration resolution N is not network width.
+-
+-All old lower H1 and upper Delta2 fields are retained. Their sample products
+-give the complete source Gram extensions. Every matrix reuse response and
+-every trained-matrix history term is retained. The approximation starts at
+-replacing Gaussian expectations by equal-weight quadrature averages.
+-
+-Formal source derivatives are first-order forward-mode Jacobians with
+-respect to the NAMED, potentially correlated Gaussian source coordinates.
+-Numerical source values are injected as independent formal leaves, even when
+-their Gaussian law is singular. Residuals, covariance entries, and already
+-computed response coefficients are held fixed in these derivatives. We do
+-NOT differentiate the Gaussian sampler, pseudoinverse, or quadrature means.
+-No derivatives of finite-network parameters are evaluated.
+-
+-The two initial lower coordinates are independent standard Gaussians, and
+-X_a=cos(angle_a)*g_1+sin(angle_a)*g_2 exactly implements the planar root law.
+-Source extensions use full historical empirical Grams, a scale-normalized
+-pseudoinverse, and a PSD square root of the empirical projection residual.
+-A rank loss beyond an exactly zero new field is reported as inconclusive;
+-no ridge, history truncation, response clipping, or finite-tail cutoff occurs.
+-
+-Finite quadrature output is approximate and never self-certifies fitting.
+-Early-step oracle agreement, resolution/scramble replication, and tail/rank
+-checks specified by CIRCLE_GRID_PLAN.md must be performed externally.
+-In particular high-degree Gaussian tails may be missed by all sampled nodes.
+-
+-Storage for the two triangular historical Jacobian lists is O(N K^2);
+-their full-history contractions cost O(N K^3) over a fixed horizon K
+-(three inputs are fixed). Dense parameter matrices are never allocated.
++"""Weighted integration repair of the unchanged full-history population program.
++
++Preserved baseline: CIRCLE_POPULATION_QMC.py, SHA256
++5c3505f5fcffa48de5ee53de237d10dd13a4c3a0e517f495972d471bef625843.
++All expectations and source projections use positive weights; no
++self-normalization, feature clipping or history truncation is introduced.
++See CIRCLE_REPAIR_PLAN.md for the bounded acceptance protocol.
+ """
+ 
+ from __future__ import annotations
+@@ -51,7 +22,7 @@ import time
+ 
+ import numpy as np
+ import scipy
+-from scipy.special import ndtri
++from scipy.special import ndtri, roots_genlaguerre, gammaln, logsumexp
+ from scipy.stats import qmc
+ 
+ 
+@@ -87,9 +58,11 @@ def add_transformed_jacobian(result, previous, coefficients):
+             "nbd,ab->nad", previous, coefficients, optimize=True)
+ 
+ 
+-def concentration(values):
++def concentration(values, weights=None):
+     """Observed contribution concentration, not a bound on unsampled tails."""
+     mass = np.sum(np.abs(values).reshape(values.shape[0], -1), axis=1)
++    if weights is not None:
++        mass = mass * weights
+     total = float(np.sum(mass))
+     if not math.isfinite(total):
+         raise NumericalGate("nonfinite_tail_diagnostic")
+@@ -131,8 +104,9 @@ def psd_square_root(covariance, name):
+ class GaussianSourceHistory:
+     """Conditionally append Gaussian triples with opposite-cloud input Grams."""
+ 
+-    def __init__(self, standard, name):
++    def __init__(self, standard, name, input_weights):
+         self.standard = standard
++        self.input_weights = input_weights
+         self.name = name
+         self.inputs = []
+         self.samples = []
+@@ -141,24 +115,26 @@ class GaussianSourceHistory:
+     def extend(self, new_input):
+         require_finite(self.name + "_input", new_input)
+         sample_count = new_input.shape[0]
+-        new_gram = new_input.T @ new_input / sample_count
++        weights = self.input_weights
++        sqrt_weights = np.sqrt(weights)
++        new_gram = (new_input.T * weights) @ new_input
+         info = {"orientation": self.name, "old_dimension": self.offset,
+                 "new_dimension": 3}
+         if self.inputs:
+             old_input = np.concatenate(self.inputs, axis=1)
+             old_samples = np.concatenate(self.samples, axis=1)
+-            gram = old_input.T @ old_input / sample_count
+-            cross = old_input.T @ new_input / sample_count
++            gram = (old_input.T * weights) @ old_input
++            cross = (old_input.T * weights) @ new_input
+             scale = np.sqrt(np.diag(gram))
+             if np.any(scale <= 0):
+                 raise NumericalGate(self.name + "_zero_historical_variance", info)
+             # SVD of the rectangular normalized input computes the same
+             # Gram pseudoinverse without first squaring its condition number.
+-            normalized_input = old_input / scale[None, :]
++            normalized_input = (old_input / scale[None, :]) * sqrt_weights[:, None]
+             left, singular, right = np.linalg.svd(normalized_input, full_matrices=False)
+-            values = singular ** 2 / sample_count
++            values = singular ** 2
+             singular_tolerance = 64 * EPS * len(singular) * float(np.max(singular))
+-            tolerance = singular_tolerance ** 2 / sample_count
++            tolerance = singular_tolerance ** 2
+             retained = singular > singular_tolerance
+             info.update({
+                 "history_min_correlation_eigenvalue": float(np.min(values)),
+@@ -175,11 +151,11 @@ class GaussianSourceHistory:
+             if not np.all(retained):
+                 raise NumericalGate(self.name + "_historical_rank_gate", info)
+             coefficients = ((right[retained].T / singular[retained])
+-                            @ (left[:, retained].T @ new_input)) / scale[:, None]
++                            @ (left[:, retained].T @ (new_input * sqrt_weights[:, None]))) / scale[:, None]
+             projected_input = old_input @ coefficients
+             residual = new_input - projected_input
+-            innovation_covariance = residual.T @ residual / sample_count
+-            generated_cross = old_input.T @ projected_input / sample_count
++            innovation_covariance = (residual.T * weights) @ residual
++            generated_cross = (old_input.T * weights) @ projected_input
+             cross_error = float(np.max(np.abs(generated_cross - cross)))
+             denominator = max(1.0, float(np.max(np.abs(cross))))
+             info["relative_cross_error"] = cross_error / denominator
+@@ -187,7 +163,7 @@ class GaussianSourceHistory:
+             if info["relative_cross_error"] > 1e-8:
+                 raise NumericalGate(self.name + "_regression_residual_gate", info)
+             mean = old_samples @ coefficients
+-            reconstructed = projected_input.T @ projected_input / sample_count + innovation_covariance
++            reconstructed = (projected_input.T * weights) @ projected_input + innovation_covariance
+             info["relative_new_covariance_error"] = (
+                 float(np.max(np.abs(reconstructed - new_gram)))
+                 / max(1.0, float(np.max(np.abs(new_gram)))))
+@@ -201,6 +177,8 @@ class GaussianSourceHistory:
+         if root_info["rank"] < 3 and not root_info["exactly_zero"]:
+             raise NumericalGate(self.name + "_innovation_rank_gate", info)
+         new_samples = mean + self.standard[:, self.offset:self.offset + 3] @ root.T
++        self.last_mean = mean
++        self.last_covariance = innovation_covariance
+         require_finite(self.name + "_source", new_samples)
+         self.inputs.append(new_input)
+         self.samples.append(new_samples)
+@@ -218,11 +196,53 @@ def standard_design(power, dimension, seed):
+     return normal
+ 
+ 
++def weighted_design(power, dimension, seed, design, scales, initial_dimension, radial_order):
++    """Positive quadrature for the SAME standard Gaussian measure.
++
++    Mixtures broaden only the initial Gaussian coordinates. Density-ratio
++    weights are not self-normalized. Radial designs integrate the chi radius
++    by Gauss-Laguerre and sample antipodal directions on the full D-sphere.
++    """
++    if design == "normal":
++        nodes = standard_design(power, dimension, seed)
++        return nodes, np.full(len(nodes), 1.0 / len(nodes))
++    if design == "mixture":
++        count = len(scales)
++        if count not in (2, 4) or any(scale < 1 for scale in scales):
++            raise ValueError("Use two or four mixture scales at least one.")
++        blocks = []
++        for j, scale in enumerate(scales):
++            z = standard_design(power-int(math.log2(count)), dimension, seed+104729*j)
++            z[:, :initial_dimension] *= scale
++            blocks.append(z)
++        nodes = np.concatenate(blocks)
++        radius2 = np.sum(nodes[:, :initial_dimension]**2, axis=1)
++        log_ratios = np.array([-initial_dimension*math.log(scale)
++                              + .5*(1-scale**-2)*radius2 for scale in scales])
++        log_proposal_ratio = logsumexp(log_ratios, axis=0)-math.log(count)
++        weights = np.exp(-log_proposal_ratio) / len(nodes)
++        return nodes, weights
++    if design == "radial":
++        if radial_order not in (16, 32, 64):
++            raise ValueError("Radial orders are 16, 32, 64 in this pilot.")
++        # power counts directions, INCLUDING the antipodal partner.
++        z = standard_design(power-1, dimension, seed)
++        direction = z / np.linalg.norm(z, axis=1)[:, None]
++        direction = np.concatenate((direction, -direction))
++        radius2_half, weights = roots_genlaguerre(radial_order, dimension/2-1)
++        weights = weights / math.exp(gammaln(dimension/2))
++        nodes = (np.sqrt(2*radius2_half)[:, None, None] * direction[None]).reshape(-1, dimension)
++        weights = np.repeat(weights / len(direction), len(direction))
++        return nodes, weights
++    raise ValueError("Unknown Gaussian integration design.")
++
++
+ def population_euler(angles, labels, h=0.1, power=12, seed=20261017,
+-                     max_steps=12, time_limit=120.0):
++                     max_steps=12, time_limit=120.0, design="mixture",
++                     scales=(1.0, 2.0), radial_order=32):
+     """Return approximate per-step predictions plus all numerical diagnostics."""
+-    if not 12 <= power <= 18:
+-        raise ValueError("Preregistered integration powers are 12 through 18.")
++    if not 10 <= power <= 19:
++        raise ValueError("Weighted-design powers must be between 10 and 19.")
+     if not 1 <= max_steps <= 12:
+         raise ValueError("Preregistered maximum update count is 12.")
+     angle = np.asarray((0.0, *angles), dtype=float)
+@@ -240,10 +260,15 @@ def population_euler(angles, labels, h=0.1, power=12, seed=20261017,
+     n = 2 ** power
+     tau = 2 * h / 3
+     lower_seed, upper_seed = seed, seed + 1000003
+-    lower_standard = standard_design(power, 2 + 3 * max_steps, lower_seed)
+-    upper_standard = standard_design(power, 3 * max_steps, upper_seed)
+-    forward_sources = GaussianSourceHistory(upper_standard, "forward")
+-    reverse_sources = GaussianSourceHistory(lower_standard[:, 2:], "reverse")
++    lower_standard, lower_weights = weighted_design(
++        power, 2 + 3 * max_steps, lower_seed, design, scales, 2, radial_order)
++    upper_standard, upper_weights = weighted_design(
++        power, 3 * max_steps, upper_seed, design, scales, 3, radial_order)
++    if len(lower_standard) != len(upper_standard):
++        raise ValueError("This implementation requires equal node counts, not equal weights.")
++    n = len(lower_standard)
++    forward_sources = GaussianSourceHistory(upper_standard, "forward", lower_weights)
++    reverse_sources = GaussianSourceHistory(lower_standard[:, 2:], "reverse", upper_weights)
+     inputs = np.column_stack((np.cos(angle), np.sin(angle)))
+     C = inputs @ inputs.T
+     z1 = lower_standard[:, :2] @ inputs.T
+@@ -266,6 +291,10 @@ def population_euler(angles, labels, h=0.1, power=12, seed=20261017,
+         "scientific_evidence_validated": False,
+         "angles": angle.tolist(), "labels": y.tolist(), "h": h, "tau": tau,
+         "integration_power": power, "integration_count": n,
++        "integration_design": design, "mixture_scales": list(scales),
++        "radial_order": radial_order,
++        "weight_sums": [float(lower_weights.sum()), float(upper_weights.sum())],
++        "effective_weight_counts": [float(1/np.sum(lower_weights**2)), float(1/np.sum(upper_weights**2))],
+         "scramble_seed": seed, "lower_seed": lower_seed, "upper_seed": upper_seed,
+         "max_steps_requested": max_steps, "records": [],
+         "stop_reason": "maximum_steps",
+@@ -310,15 +339,17 @@ def population_euler(angles, labels, h=0.1, power=12, seed=20261017,
+                     upper_dimension = forward_sources.offset
+                     jw_new = pad_jacobian(jw_new, upper_dimension)
+                     z2_new = new_forward.copy()
++                    conditional_z2_mean = forward_sources.last_mean.copy()
+                     jz2_new = np.zeros((n, 3, upper_dimension))
+                     jz2_new[:, :, -3:] = np.eye(3)
+                     for old_time in range(1, step):
+-                        response = np.mean(
+-                            jH1_new[:, :, 3 * (old_time - 1):3 * old_time], axis=0)
+-                        pairing = H1_new.T @ H1_history[old_time] / n
++                        response = np.einsum("n,nad->ad", lower_weights,
++                            jH1_new[:, :, 3 * (old_time - 1):3 * old_time])
++                        pairing = (H1_new.T * lower_weights) @ H1_history[old_time]
+                         coefficient = (response - tau * pairing
+                                        * residual_history[old_time][None, :])
+                         z2_new += delta2_history[old_time] @ coefficient.T
++                        conditional_z2_mean += delta2_history[old_time] @ coefficient.T
+                         add_transformed_jacobian(
+                             jz2_new, jdelta2_history[old_time], coefficient)
+                 H2_new = z2_new ** 2 / SQRT3
+@@ -326,8 +357,16 @@ def population_euler(angles, labels, h=0.1, power=12, seed=20261017,
+                 delta2_new = (2 / SQRT3) * w_new[:, None] * z2_new
+                 jdelta2_new = (2 / SQRT3) * (
+                     jw_new * z2_new[:, :, None] + w_new[:, None, None] * jz2_new)
+-                integrand = w_new[:, None] * H2_new
+-                prediction = np.mean(integrand, axis=0)
++                # The new upper innovation is independent of the old-source
++                # readout w_new. Integrate it exactly for the prediction;
++                # retain sampled fields and formal derivatives for later steps.
++                if step >= 2:
++                    conditional_H2 = (conditional_z2_mean**2
++                        + np.diag(forward_sources.last_covariance)[None, :]) / SQRT3
++                    integrand = w_new[:, None] * conditional_H2
++                else:
++                    integrand = w_new[:, None] * H2_new
++                prediction = upper_weights @ integrand
+                 loss = float(np.mean((prediction - y) ** 2))
+                 require_finite("upper_fields_and_predictions", H2_new, jH2_new,
+                                delta2_new, jdelta2_new, prediction, loss)
+@@ -335,9 +374,9 @@ def population_euler(angles, labels, h=0.1, power=12, seed=20261017,
+                 jdelta2_history.append(jdelta2_new)
+                 residual_history.append(prediction - y)
+                 tail = {
+-                    "prediction": concentration(integrand),
+-                    "lower_feature_energy": concentration(H1_new ** 2),
+-                    "upper_backward_energy": concentration(delta2_new ** 2),
++                    "prediction": concentration(integrand, upper_weights),
++                    "lower_feature_energy": concentration(H1_new ** 2, lower_weights),
++                    "upper_backward_energy": concentration(delta2_new ** 2, upper_weights),
+                 }
+                 record = {
+                     "step": step, "prediction": prediction.tolist(), "loss": loss,
+@@ -368,13 +407,13 @@ def population_euler(angles, labels, h=0.1, power=12, seed=20261017,
+                 jB = np.zeros((n, 3, lower_dimension))
+                 jB[:, :, -3:] = np.eye(3)
+                 for query_index, query_time in enumerate(forward_times):
+-                    coefficient = np.mean(
+-                        jdelta2_new[:, :, 3 * query_index:3 * (query_index + 1)], axis=0)
++                    coefficient = np.einsum("n,nad->ad", upper_weights,
++                        jdelta2_new[:, :, 3 * query_index:3 * (query_index + 1)])
+                     B += H1_history[query_time] @ coefficient.T
+                     add_transformed_jacobian(
+                         jB, jH1_history[query_time], coefficient)
+                 for old_time in range(1, step):
+-                    pairing = delta2_new.T @ delta2_history[old_time] / n
++                    pairing = (delta2_new.T * upper_weights) @ delta2_history[old_time]
+                     coefficient = (-tau * pairing
+                                    * residual_history[old_time][None, :])
+                     B += H1_history[old_time] @ coefficient.T
+@@ -413,6 +452,9 @@ def main():
+     parser.add_argument("--labels", type=int, nargs=3, required=True)
+     parser.add_argument("--h", type=float, default=0.1)
+     parser.add_argument("--power", type=int, default=12)
++    parser.add_argument("--design", choices=["normal", "mixture", "radial"], default="mixture")
++    parser.add_argument("--scales", type=float, nargs="+", default=[1, 2])
++    parser.add_argument("--radial-order", type=int, default=32)
+     parser.add_argument("--seed", type=int, default=20261017)
+     parser.add_argument("--max-steps", type=int, default=12)
+     parser.add_argument("--time-limit", type=float, default=120.0)
+@@ -426,7 +468,7 @@ def main():
+         args.output_dir.mkdir(parents=True, exist_ok=False)
+     result = population_euler(
+         args.angles, args.labels, args.h, args.power, args.seed,
+-        args.max_steps, args.time_limit)
++        args.max_steps, args.time_limit, args.design, args.scales, args.radial_order)
+     if args.compare_exact_two:
+         from CIRCLE_GRID_EXACT import two_steps
+         angles = np.asarray((0.0, *args.angles), dtype=np.longdouble)
+
