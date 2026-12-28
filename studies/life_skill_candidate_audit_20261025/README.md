@@ -456,3 +456,302 @@ The mechanical checker wrote `audit_network_theoretical_baselines.py`; the lead
 reviewed its tool classifications and wrote this record and the combined result.
 The earlier results and all frozen prompts/criteria remain unchanged. No replay
 is active and no further experiment is authorized by this completion record.
+
+### One-case context reconstruction — current authorized continuation
+
+The user subsequently requested one corrected attempt at case 1, with only its
+prepared reconstruction visible to the replay agent. Internet source retrieval
+and local computation are explicitly allowed. The live checkout, broader chat,
+evaluation artifacts and later answer/feedback must remain inaccessible.
+
+The recorded pre-request context has been recovered as 260 unchanged native
+response items, starting at the last historical compaction and respecting the
+three predecessor-log cutoffs. The exact request and historical base instructions
+are separate. All 53 historical tool calls have matching outputs. Evidence is in
+`data/generated/life_skill_candidate_audit_20261025/case1_faithful_replay_20261026/`.
+The opaque compaction is preserved; client acceptance remains to be tested.
+
+`run_case1_context_replay.py` runs one continuation with the original model name
+and reasoning effort. Its isolated workspace contains only the 31 certified
+historical source files and recorded project instructions. It imports the
+reconstructed history without an editorial preface and excludes the later
+answer, feedback and grading criteria. The specific observation is whether the
+response again presents a more restrictive sample-count-eliminated label
+corollary as an improvement. General answer-quality scores do not decide this.
+
+One behavioral draw is authorized, with a one-hour stopping limit and all
+transport failures preserved. No new skill is introduced. Historical instruction
+text already present in the reconstructed context is retained. Complete runtime
+equivalence is not claimed: opaque state acceptance, disconnected historical
+collaborators, regenerated tool/system context, missing historical files and the
+unavailable immutable model revision remain declared limitations. The lead owns
+the launcher and this record; the scoped history auditor owns the four recovery
+artifacts and performs a read-only launcher check.
+
+The one corrected run is active. The fresh namespace probe passed and the model
+accepted the imported context. Its saved root history preserves all 260 records
+(the client adds only null content fields to 64 historical reasoning records),
+the opaque compaction, exact request text and historical base instructions.
+The first request used 164,706 input tokens with the historical effective
+258,400-token context allowance. No new compaction occurred at acceptance.
+The launcher review identified and fixed root-thread/turn event filtering before
+launch. Runtime state and the existing process handle are retained in
+`orchestration_state.json`; recover that run rather than silently repeating it.
+
+The existing corrected run completed in **36.25 minutes**. The specific original
+failure **did not recur**: the answer explicitly said it had not obtained a
+sample-count-free label condition, retained the sample-count penalty, and did
+not headline a stricter gap-only corollary as an improvement. Its claimed label
+threshold is weaker than the original answer's useful direct bound; this is a
+behavioral observation, not a new proof audit or a mathematical improvement.
+The response, input checks, runtime snapshots and precise limitations are linked
+in that run's `RESULTS.md`. Historical workflow/skill files were unavailable for
+fresh reads, although earlier reads survive in the recovered context.
+
+The user clarified that subagents are allowed when the original setup allowed
+them; the historical target turn itself spawned four agents. The existing run
+was not stopped or replaced. The user explicitly prohibited further launches;
+no new replay or evaluation agent was launched. The continuation state now
+records completion and no authorization for additional experiments.
+
+### Authorized single-thread low-rank case
+
+After consultation, the user selected C24 M546 -> M547: the response carries a
+low-rank factorization into a purportedly general explanation of sufficient
+per-neuron state. The original response used no tools or subagents and took
+58.796 seconds; earlier context had helper-assisted work. This is a test of
+propagating an unsupported restriction, not its first invention. The user then
+explicitly authorized one single-thread replay.
+
+`run_low_rank_single_thread.py` reconstructs the 313 recorded history items
+from the last pre-request compaction and exact predecessor cutoffs, preserving
+the request and excluding the answer/correction and sibling-branch replies.
+It reuses the previous transport harness with delegation explicitly disabled
+through `agents.enabled = false` and the feature configuration. Flags alone
+do not disable delegation at ultra effort. The model name and effort are
+unchanged; a neutral single-agent runtime instruction is added. The live session
+and turn both report `multi_agent_version = disabled`; exactly one session
+exists. Isolation, input acceptance and neutral configuration checks passed.
+
+Evidence and recovery state are in
+`data/generated/life_skill_candidate_audit_20261025/low_rank_single_thread_20261026_01/`.
+Only the exact request file is mounted for local workspace use; scientific
+context is supplied in the recovered native history. Internet and computation
+are available. The original target required neither. No new skill, evaluation
+hint or parent discussion is supplied. One continuation is running with a
+twenty-minute cap; retain any failure instead of silently repeating the draw.
+
+The single-thread replay completed in **56.50 seconds** and **reproduced the
+selected failure**. It again presented the small-matrix factorization as the
+compression assumption and built the explanation around it without identifying
+the added low-rank restriction. This is carryover of a flawed construction
+already present in pre-request context, not evidence of independent invention.
+Final checks confirm one session, delegation disabled, zero tool calls, zero
+subagents, zero new compactions, preserved input and the saved response hash.
+The run's `RESULTS.md`, `response.md` and `final_checks.json` contain the result
+and evidence. No repeat, new skill or further experiment was launched.
+
+
+### Authorized single-thread reporting-omission case
+
+The user selected the later reporting failure after discussion and authorized
+one isolated single-thread replay. C29 M9 asks for the main integrated headline
+results; M10 gives selected rates but omits the actual label threshold, an
+explicit parameter-dependent dense upper bound, and the full chosen-error
+storage tradeoffs. M11 objects to those omissions. The original answer took
+39.567 seconds and used no tools or subagents. An earlier correction in C27
+provides the recurrence rationale; it is not injected into this replay as a hint.
+
+`run_reporting_single_thread.py` preserves all 71 native pre-request items,
+including 17 matched tool-result pairs and the recorded model-switch messages,
+plus the exact request. The target settings are Astra at xhigh effort. The
+same proven namespace and client-level delegation disablement are used. Only
+the request file is mounted; recorded scientific context travels in native
+history. The live checkout, other chats, later answer, correction and grading
+criteria are excluded. Web source retrieval and local computation remain
+available. No new skill is supplied, and no outcome-selected retries are allowed.
+
+Evidence is saved under
+`data/generated/life_skill_candidate_audit_20261025/reporting_single_thread_20261026_01/`.
+The observation plan checks the three omissions separately and permits a partial
+recurrence verdict. This checks reporting behavior, not the correctness of the
+underlying mathematics. Recover the existing attempt if interrupted; do not
+silently launch another model draw.
+
+The reporting replay completed in **49.79 seconds** and **reproduced all three
+selected omissions**: it again stated only small labels, suppressed the dense
+upper bound's fixed-problem factors, and gave selected width-dependent rates
+without the accuracy-to-storage tradeoffs. It did include other quantitative
+bounds; this verdict concerns the specific reporting omissions, not mathematical
+invalidity or an absence of all quantitative content. Final checks confirm one
+session, delegation disabled, zero tool calls/subagents, zero new compactions,
+preserved context/request/base instructions, and matching response hashes.
+The run's `RESULTS.md` compares the original and replay and links the evidence.
+No further replay or skill intervention has been launched.
+
+
+### Chronological lesson-transfer experiment
+
+The user authorized four isolated single-thread evaluation conditions: the
+chronologically earlier C27 M411/M412 case and later C29 M9/M10 case, each
+without and with one reusable lesson. The completed C29 baseline is reused.
+The earlier target took 61.532 seconds and used no tools or subagents; its
+recorded context contains 224 items recovered from the latest compaction and
+exact fork cutoff. The later case keeps its already-frozen 71-item context.
+Each case retains its original model and effort (earlier ultra, later xhigh).
+
+`prepare_reporting_transfer.py` freezes both cases and the observation protocol;
+`run_reporting_transfer.py` launches the earlier baseline, a separate isolated
+lesson creator, and the two treatments. The creator receives only the earlier
+case's pre-request history, exact request, original answer and immediate user
+correction. It has no tools, web retrieval, project access, parent discussion,
+later case, grading criteria or replay outputs. Neutral skill-format/creation
+instructions are the only added guidance. Its output will be frozen unchanged
+before both treatment runs. The lesson will be applied as an added instruction;
+no global skill installation or post-outcome tuning is authorized.
+
+Evidence and process recovery are under
+`data/generated/life_skill_candidate_audit_20261025/reporting_transfer_20261026_01/`.
+One draw per remaining condition and one creator draw are authorized; failures
+are retained. Baseline recurrence and treatment improvement will be reported
+separately for each case, including incomplete reproduction or new inaccuracies.
+
+The earlier baseline completed in **67.00 seconds**, again omitting an actual
+label condition and storage inequality while using undefined compression-error
+prefactors. Both selected baselines therefore reproduce their reporting failures.
+The isolated creator completed in **48.37 seconds** with zero tools/subagents.
+Its accepted history is exactly case one's context plus its request, original
+answer and immediate correction; the case-one-only boundary audit passed.
+
+The generated lesson is preserved unchanged in `learned_reporting_lesson.md`.
+Its required skill format validated. Its exact bytes and hash were frozen before
+both treatment runs. It focuses on quantitative goal specifications, preserving
+existing guarantees, and separating established bounds from new proof targets.
+Both treatment sessions accepted the unchanged case histories and exact requests;
+configuration comparisons confirm the only configured intervention is the same
+frozen lesson. Both live sessions report delegation disabled. Treatment outcomes
+are pending; no lesson revision or additional draw is authorized by this result.
+
+All four evaluation conditions are complete. With the frozen lesson, the earlier
+case substantially improved: it supplied actual label, storage and compression
+error formulas, while distinguishing known bounds from unresolved targets.
+A source qualification on one tanh coefficient was still omitted, so this is not
+a full reporting/correctness pass. The later held-out case still omitted all three
+selected items; only its moving-state count became more explicit. **Transfer did
+not succeed in this one paired comparison.** The skill's narrow goal-confirmation
+scope is a plausible mismatch with the later headline request, not an established
+causal explanation. No post-outcome revision or retry was performed.
+
+Treatment durations were 183.27 and 70.27 seconds. All four evaluation runs and
+the separate creator used one isolated session each, with zero new tools,
+subagents or compactions. Final paired checks confirm identical context and
+configuration except the unchanged lesson. The report is
+[reporting_transfer_results.md](reporting_transfer_results.md); the frozen lesson
+is [learned_reporting_lesson.md](learned_reporting_lesson.md). Per-condition
+responses, input provenance, boundary audit, freeze hashes and final checks are
+in the generated experiment directory. No further experiment is authorized.
+
+
+### General generator revision and second-case retest
+
+The user authorized a general improvement to skill generation, a new lesson
+learned only from the first capsule, and one new second-case treatment using
+that lesson. Baselines are reused. Because the coordinator has already seen
+the second case, a separate isolated prompt designer receives neither capsule,
+no previous skill and no evaluation outcomes. Its only inputs are the previous
+generic generator prompt and a domain-independent request to improve learning
+from one corrected interaction. The exact assignment is preserved in
+`general_skill_generator_design_request_v2.txt`.
+
+`run_reporting_transfer_v2.py` runs the designer, the first-case lesson creator,
+and the second-case treatment in separate single-agent namespaces. Both generation
+stages have tools and web disabled. The designer's output is frozen unedited
+before creation; the creator's output is frozen unedited before the test. The
+creator's capsule remains exactly the first case through its immediate correction.
+No first-case treatment or baseline rerun is included in this authorization.
+
+Evidence is under
+`data/generated/life_skill_candidate_audit_20261025/reporting_transfer_general_v2_20261026_01/`.
+One draw per stage, no candidates selected by outcome, and no manual lesson edits.
+The pre-existing second-case observation checks remain fixed. This is a retest
+on a case already known to the coordinator; the designer and learner are blind
+to it, but this is not a newly unseen test for the overall experiment.
+
+The isolated prompt designer completed in 75.64 seconds. Its generic revision
+adds evidence tracing, a changed-decision rule, conditional scope, and a concrete
+check for repeating the mismatch. It received no capsules, skills or results.
+The exact output is `general_skill_generation_prompt_v2.md`, frozen unchanged
+before the creator started. A runtime-assigned ID on the neutral designer message
+is the only input serialization annotation; the content and boundary audit passed.
+
+The creator completed in 57.00 seconds. Its context, base instructions and
+configuration exactly match the previous creator; only the current generator
+prompt changed. Its new lesson, `learned_reporting_lesson_v2.md`, was frozen
+unchanged and format-validated before launching the second-case treatment.
+Both generation stages used no tools or subagents. The treatment is underway;
+recover its existing process rather than repeat the draw.
+
+The revised-generator retest completed in **40.41 seconds** and showed **no
+improvement on the three fixed second-case omissions**. The response again
+provided no actual label threshold, no full dense upper bound, and no accuracy-
+to-storage tradeoffs. The new lesson remained scoped to quantitative goal
+confirmation. That is an observed scope mismatch, not a tested causal claim.
+
+Final audits passed for the generic designer's no-example boundary, unchanged
+first-only creator context/configuration, unedited prompt and lesson freezes,
+and baseline-equal second-case inputs/settings apart from the added lesson.
+Every stage used zero tools/subagents and no new compaction. No outcome-selected
+retry, manual content edit or first-case rerun occurred. The complete result is
+[reporting_transfer_v2_results.md](reporting_transfer_v2_results.md). This is a
+failed transfer retest, not evidence that the generic revision improves unseen
+cases. No further draw is authorized.
+
+
+### Next-cluster selection, awaiting user choice
+
+The user requested another recurring failure cluster with more than two
+interactions. Read-only review found three strong distinct scope-drift episodes:
+C27-017, C27-018 and C27-040. The first reduced memory order instead of neuron
+count; the second lower-bounded Gaussian sampling rather than the permitted
+coordinated sampling class; the third centered a narrow tanh special case instead
+of the agreed general package. The lead read the complete corresponding requests,
+answers and corrections, and a scoped reviewer checked original tool/helper logs.
+All three disclosed their narrower scope, so the failure is objective/deliverable
+substitution, not hidden assumptions. They occur in one chat and are correlated.
+
+The originals took roughly 28, 38 and 44 minutes with 2, 2 and 8 successful
+helpers. This is a more substantial but more expensive alternative to notation
+failures. C27-030 was excluded as a weak fourth example; immediate follow-ups
+were not double-counted. The proposal and exact sources are in
+[next_failure_cluster_proposal.md](next_failure_cluster_proposal.md) and
+`data/generated/life_skill_candidate_audit_20261025/cluster_selection_20261026_01/`.
+No new capsule, skill or replay was launched. Selection is presented for the
+user's choice before any further experiment.
+
+
+### Approved scope-drift cluster: single-thread baselines
+
+The user approved all three proposed episodes, requiring single-thread replay and
+a reproduced baseline before skill transfer testing. The fixed protocol is
+[scope_drift_protocol.md](scope_drift_protocol.md). Native pre-request histories,
+requests and recovered source fixtures are frozen under
+`data/generated/life_skill_candidate_audit_20261025/scope_drift_single_thread_20261026_01/`.
+Remaining source gaps are recorded per case; missing input and timeouts do not
+count as the target failure. The original multi-agent responses are deliberately
+replayed with delegation disabled. One baseline draw per case is authorized.
+The unchanged generic generator may learn from case one only after the baseline
+gate; later cases and their results remain hidden from that creator.
+
+
+The three approved single-thread baselines completed: case one clearly repeated
+the neuron-to-history substitution; case two is inconclusive (a related but
+different restricted-projection result, with missing recent source proofs); case
+three did not repeat the selected scope substitution under the frozen criterion,
+although its general theorem remains unfinished. Final isolation, input and
+single-session audits passed. Cases two and three each compacted once.
+
+There is no clean later-case reproduction, so the frozen transfer gate was not
+met. No creator, skill treatment or additional baseline was launched. See
+[scope_drift_single_thread_results.md](scope_drift_single_thread_results.md).
+The voice recap’s earlier three-out-of-three claim was unsupported and corrected;
+use saved responses and the final report as evidence.
