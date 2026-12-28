@@ -1,0 +1,19 @@
+# Arbitrary-label fitting under refinement of population gradient descent
+
+Opened 2026-11-19 to formulate a self-contained discrete-time conjecture and stress-test it by independent proof attempts. The width limit is taken for each fixed positive step and finite iteration. The scientific target is fitting under every sufficiently small constant step after a sufficient amount of physical time, starting from canonical Gaussian initialization and zero readout, with every block trained.
+
+For a fresh attempt, use the [conjecture and proof assignment](CONJECTURE.md). The assignment starts with the history at an arbitrary trained step and asks for repeatable loss control after substantial feature evolution.
+
+The independent routes are algebraic control of the response history (HISTORY.md), a canonical counterexample search (OBSTRUCTION.md), and uniformity over data (UNIFORMITY.md). Each has a fresh prompt-only context and owns only its named file. The lead owns the present record and formulation. Budget: one bounded theory round per route, followed by reconstruction and quantifier checks, without numerical training. Initial HEAD 85a7e0b. The shared index was empty. Unrelated working changes are outside this study.
+
+The [standalone conjecture](CONJECTURE.md) fixes depth, sample count, dimension, and activations. The step threshold and physical-time threshold are common across each prescribed positive angular separation and finite label bound. They may depend on accuracy. The [framing checks](FRAMING_CHECKS.md) give the precise negation, derive realizability and a uniform initial Gram gap, and exhibit the one-step eigenvector-label coincidence that motivates the refinement requirement.
+
+| Independent attempt | Outcome and remaining issue |
+|---|---|
+| [Response evolution](HISTORY.md) | The exact simultaneous readout and feature update gives geometric decay for sufficiently small labels. For general labels the feature-change term can no longer be absorbed using this norm estimate. |
+| [Canonical counterexample search](OBSTRUCTION.md) | Bounds uniform over variable sample count or variable activations fail even on orthogonal data. Even zero loss permits arbitrarily large tangent curvature at artificial interpolants. A counterexample under the fixed architecture and separated-data quantifiers would require a failure along actual Gaussian-start trajectories. |
+| [Uniformity over inputs](UNIFORMITY.md) | Nearly coincident inputs with opposite labels disprove a common horizon over all distinct inputs. Positive separation removes this obstruction. Initial Gram positivity and fixed-iterate continuity alone do not give a common late-time estimate. |
+
+The lead reconstructed the finite-iterate input sensitivity bound, realizability argument, first-step identity and its normalization independently, and read the three routes, including the bootstrap for small labels. All arguments are theoretical and can be checked directly in the named files. The bounded-strip fixed-depth finite-step population definition uses the fixed-program convergence statement of the maintained Gaussian-reuse chapter: the first-layer columns are Gaussian roots, each hidden matrix increment is a finite sum of normalized rank-one writes, and real coordinate maps and all derivatives have polynomial growth by the strip bounds. The conjecture requires no convergence theorem in the step size. No research artifacts from other studies were consulted for this new investigation.
+
+The all-step, arbitrary-label fitting statement remains open in this investigation. At large label magnitude the unresolved obligation is to control the trained responses for the full trajectory, including sufficiently late Euler iterates. Finite width fitting at infinite time, physical gradient flow, and compression have distinct quantifiers. This formulation and its stress tests are research notes. No numerical experiments or shared book changes were made.
