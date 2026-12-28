@@ -1,0 +1,44 @@
+# Transport of observable errors across the trained suffix
+
+## Test fixed before evaluation
+
+On the original unit-scale width-512 seed-47 trajectory, condition through response and derivative queries at step 24. Interpolate the missing middle-matrix block with amplitude 0, 1/2 or 1. Evolve all blocks at effective step 0.15 for 36 more steps. Differentiate all three predictions and all six distinct entries of their tangent Gram at step 60 with respect to the starting middle matrix. Compare their sensitivity to the omitted block against the terminal test's 0.0001 residual scale and a 0.05 Gram-operator allowance. Use twice the comparator residual as an additional diagnostic if the 0.0001 gate is too coarse. Before execution set the more demanding budget for changes of the predictions at 0.000003 in Euclidean norm. For each component bound its derivative by the nuclear norm of its gradient projected on both prefix complements times an operator bound of 6.00001. A smaller value at all three sample amplitudes motivates a uniform interpolation proof. Three derivative samples give no control between them. Check the original prefix against the stored width-512 predictions, and compare the directional derivative at 1/2 against a centered difference with increment 0.001. If the budget fails, report which observable and by how much. No scan over widths, step sizes or horizons.
+
+## The exact inequality and how to evaluate it using response geometry
+
+Fix a width and the true parameters through step 24. Let $P$ and $B$ project onto the spaces of lower and upper columns queried against the initial Gaussian middle matrix and its transpose through that state. Include the derivative columns at step 24 as explicit queries. For the trained middle matrix $W_c$ at that state write $D=(I-B)W_c(I-P)$ and $\widehat W=W_c-D$. The middle update through the prefix has row space contained in $P$, so $D=(I-B)W_0(I-P)$ for exact query spans. For a numerically truncated span, its small omitted trained term also belongs in the operator bound.
+
+For $0\le a\le1$ start the suffix with middle matrix $\widehat W+aD$ and identical lower weights and readout, and use the **full simultaneous Euler map** for a fixed finite number of updates. Let $z$ be any scalar terminal observable smooth in these parameters, for example one prediction or one entry of the terminal tangent Gram. Let $G(a)$ be its matrix gradient with respect to the **starting** middle matrix, differentiating through every subsequent training update. With $\|C\|_*$ denoting the sum of the singular values of $C$, one has
+\[
+ |z(1)-z(0)|\le \|D\|_{\rm op}\int_0^1\|(I-B)G(a)(I-P)\|_*\,da.          \tag{1}
+\]
+Indeed the derivative is the Frobenius inner product of $G(a)$ with $D$. Projecting on both sides preserves that pairing. In a singular-value expansion of the projected gradient, pairing each unit dyad with $D$ costs at most $\|D\|_{\rm op}$. Integration gives (1). This needs no stochastic independence. It retains the effect of changes in all three trained blocks on the terminal observable.
+
+The norm in (1) can be formed from finite response Grams. Expand the trained middle matrix as its starting matrix plus the sum of the explicit rank-three increments since that time. The remaining occurrences of the starting matrix are in forward or transpose applications. Differentiate the resulting finite program in reverse order, using ordinary unnormalized row inner products at finite width. Each occurrence $h=Wv$ contributes a dyad $g v^\top$ where $g$ is its output adjoint, and each $u=W^\top b$ a dyad $b k^\top$ where $k$ is its adjoint. This accounts for dependence of the query vectors on all preceding updates by the chain rule. If the resulting signed sum of dyads is $UV^\top$, then the square roots of the eigenvalues of
+\[
+ [U^\top(I-B)U]^{1/2}\,[V^\top(I-P)V]\,[U^\top(I-B)U]^{1/2}
+\]
+are precisely the nonzero singular values of the projected gradient, padded with zeros. This follows by comparing nonzero eigenvalues of matrix products in reverse order. The number of columns is bounded in terms of the fixed program length, independently of width. The claim identifies which scalar moments need bounds; finite-width limits at separate amplitudes alone would not justify a bound on their integral. A uniform envelope or an integrated estimate is needed. The study's [earlier terminal test](suffix.md) additionally needs upper bounds on the variation of the Jacobian near the endpoint, including a clipped tail of the backward response. The terminal tangent Gram alone does not supply that local variation.
+
+## Results
+
+At width 512 and $s=1$, the step-60 projected-model residual norm was $9.01516\,10^{-5}$ rounded up. Across the three sampled amplitudes the Euclidean bound on the prediction derivative was at most $7.09\,10^{-9}$; the Frobenius bound on the derivative of the tangent Gram was at most $4.89\,10^{-4}$. The smallest and largest tangent eigenvalues were about 1.287 and 5.391. The centered difference agreed with all nine signed scalar derivatives at the middle amplitude to $2.75\,10^{-12}$. Omitting either the input or output projection from the proof could discard the small scale of the projected response. Across the nine observables and all three amplitudes the ratio of doubly projected to unprojected nuclear norms was below $2.0\,10^{-5}$. These are measurements of an analytic upper bound on derivative magnitude at three finite-width states. The three samples alone give no upper bound on the integral in (1).
+
+To reproduce from the checkout root choose a fresh JSON filename:
+~~~sh
+OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 /home/amir/miniconda3/bin/python -B studies/coarse-euler-response-geometry/observable_transfer.py /tmp/pde-observable-transfer.json
+~~~
+[Program](observable_transfer.py) and [measurements](../../data/generated/coarse-euler-response-geometry/observable-transfer.json).
+
+## Direct full-history Gaussian experiment fixed before evaluation
+
+Independently of the dense tests, evaluate the original unit-scale Gaussian program through step 96 at effective step 0.15 with 8,192 and 16,384 scrambled Sobol rows per layer (source seeds 28003 and 29009, target seed one greater). Normalize the backward queries by using the readout-weighted derivative columns before multiplication by the three residuals. The stored trained increments still include those residuals. Reorthogonalize twice and for queries with residual RMS below 1e-12 use their conditional mean including the opposite previously revealed basis. Report this numerical truncation. Record the first 1% crossing and the population-compatible capture test at steps 24, 60, 72, 84 and 96. Keep the conservative middle operator bound of six plus the sum of the Frobenius norms of past three-sample increments. As a simple additional target test the ceilings at step 96 of 32 for that operator bound, 50 for the readout supremum by its residual history, 0.02 for the RMS adjoint tail clipped at 100, tangent spectrum in [1,7] and residual norm below 1.4e-7. Flag any failure. Check the step-24 output against the archived 65,536-point design within 0.03 in Euclidean norm, and the basis and adjoint defects below 1e-8. Even a positive result from both designs would still need a deterministic enclosure of the underlying Gaussian moments.
+
+Both direct Gaussian designs first crossed one percent at step 20. Of the scheduled capture checks, step 72 was the first with positive slack on both designs. Residual norm divided by permitted capacity at that step was 0.882 and 0.939 rounded up. At 96 the residual norms were $5.10\cdot10^{-8}$ and $5.53\cdot10^{-8}$ rounded up, with respective capacities above $9.24\cdot10^{-6}$ and $9.14\cdot10^{-6}$. The common, more conservative numerical ceilings specified above passed in both cases. The full recursion grew to 106 forward and 115 backward orthonormal directions on both designs. The remaining 182 and 173 scalar queries respectively were evaluated by their projected means at the relative tolerance stated above. No deterministic accumulated bound on that omission or on integration was established. The independently computed basis and adjoint defects were below $1.2\cdot10^{-15}$. The new [relative-error proof](normalized-suffix.md) gives a route to the local test that avoids resolving the fit by subtracting nearly equal numbers.
+~~~sh
+study=studies/coarse-euler-response-geometry
+out=data/generated/coarse-euler-response-geometry
+OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python3 -B "$study/gaussian_capture.py" "$out/gaussian-capture-8192.json" 13
+OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python3 -B "$study/gaussian_capture.py" "$out/gaussian-capture-16384.json" 14
+~~~
+[Program](gaussian_capture.py) and [larger direct design](../../data/generated/coarse-euler-response-geometry/gaussian-capture-16384.json).
